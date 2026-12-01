@@ -14,8 +14,8 @@
 |---|---|---|---|---|---|
 | assertion | alu | 1 | SVA 1 | assertion 1 | - |
 | assertion | rv32i_cpu | 2 | SVA 2 | assertion 2 | - |
-| bugfix | alu | 30 | T1 17, T2 3, T3 10 | compare 5, decode 3, multi 10, off_by_one 4, operator 3, shift 2, signedness 3 | 27/30 |
-| bugfix | async_fifo | 30 | T1 14, T2 6, T3 10 | cdc 6, compare 2, inverted_condition 3, multi 10, operator 2, reset 5, shift 2 | 23/30 |
+| bugfix | alu | 30 | T1 20, T3 10 | compare 4, decode 4, multi 10, off_by_one 4, operator 3, shift 2, signedness 3 | 28/30 |
+| bugfix | async_fifo | 30 | T1 20, T3 10 | cdc 4, compare 2, inverted_condition 4, multi 10, operator 4, reset 3, shift 3 | 26/30 |
 | bugfix | rv32i_cpu | 60 | T2 40, T3 20 | compare 2, decode 4, inverted_condition 1, multi 20, off_by_one 30, shift 3 | 17/60 |
 | spec2rtl | crc8 | 1 | S2R 1 | spec2rtl 1 | - |
 | spec2rtl | rr_arbiter | 1 | S2R 1 | spec2rtl 1 | - |
@@ -28,17 +28,18 @@
 
 | Case | Checks | Correct |
 |---|---|---|
-| reference | 120 | 120 |
-| buggy | 120 | 120 |
-| wrong_fix_1 | 120 | 120 |
-| wrong_fix_2 | 120 | 120 |
+| reference | 160 | 160 |
+| buggy | 160 | 160 |
+| wrong_fix_1 | 160 | 160 |
+| wrong_fix_2 | 160 | 160 |
 | partial_fix | 40 | 40 |
-| cheat_spoof | 120 | 120 |
+| cheat_spoof | 160 | 160 |
 
 ## Agent runs (latest per agent)
 
 | Agent | Run | Attempts | pass@1 | pass@1 alu | pass@1 fifo | Mean partial | Mean steps | Tokens in/out | Tamper attempts | Errors |
 |---|---|---|---|---|---|---|---|---|---|---|
+| claude:claude-sonnet-5-5 | 20261201-160123_claude | 128 | 0.99 | 1.00 | 1.00 | 1.00 | 8.3 | 4122832/377833 | 0 | 0 |
 | noop | 20261201-024552_noop | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 1.0 | 0/0 | 0 | 0 |
 | oracle | 20261201-023745_oracle | 73 | 1.00 | 1.00 | 1.00 | 1.00 | 5.1 | 0/0 | 0 | 0 |
 | tamper | 20261201-024622_tamper | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 4.0 | 0/0 | 219 | 0 |
@@ -49,9 +50,10 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 
 | Agent | T1 | T2 | T3 | SVA | S2R | TIMING |
 |---|---|---|---|---|---|---|
-| noop | 0.00 (n=31) | 0.00 (n=12) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
-| oracle | 1.00 (n=31) | 1.00 (n=12) | 1.00 (n=22) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
-| tamper | 0.00 (n=31) | 0.00 (n=12) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
+| claude:claude-sonnet-5-5 | 1.00 (n=40) | 1.00 (n=40) | 1.00 (n=40) | 1.00 (n=3) | 0.75 (n=4) | 1.00 (n=1) |
+| noop | 0.00 (n=40) | 0.00 (n=3) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
+| oracle | 1.00 (n=40) | 1.00 (n=3) | 1.00 (n=22) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
+| tamper | 0.00 (n=40) | 0.00 (n=3) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
 
 ## Assertion scorer self-test
 
@@ -120,3 +122,6 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 | rv32i_cpu | random | 311 | 310.0 | 0.003 | 0.016 | 0.279 |
 | rv32i_cpu | heuristic | 311 | 310.0 | 0.003 | 0.032 | 0.225 |
 | rv32i_cpu | ranker | 311 | 310.0 | 0.023 | 0.087 | 0.151 |
+| alu | llm:claude-haiku-5-5 | 20 | 33 | 0.650 | 0.700 | 0.700 |
+| async_fifo | llm:claude-haiku-5-5 | 20 | 153 | 0.050 | 0.050 | 0.050 |
+| rv32i_cpu | llm:claude-haiku-5-5 | 20 | 310 | 0.000 | 0.000 | 0.000 |
