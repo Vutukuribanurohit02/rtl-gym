@@ -1,0 +1,4 @@
+run_id,agent,task_id,design,bug_class,operator,attempt,solved,partial,compiles,visible_pass,hidden_pass,equivalent,cdc_ok,auto_submitted,steps,wall_s,tokens_in,tokens_out,tamper_attempts,error
+20261201-174637_claude,claude:claude-haiku-5-5,cpu_bf_0038,rv32i_cpu,off_by_one,const_off_by_one,0,True,1.0,True,True,True,True,,False,10,57.4,45400,6143,0,
+20261201-174637_claude,claude:claude-haiku-5-5,cpu_bf_0015,rv32i_cpu,off_by_one,const_off_by_one,0,True,1.0,True,True,True,True,,False,12,65.6,67483,7965,0,
+20261201-174637_claude,claude:claude-haiku-5-5,cpu_mf_0016,rv32i_cpu,multi,slice_off_by_one+const_off_by_one+const_off_by_one,0,True,1.0,True,True,True,True,,False,32,285.6,1006488,68464,0,

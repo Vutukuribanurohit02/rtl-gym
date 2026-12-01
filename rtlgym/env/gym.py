@@ -33,6 +33,7 @@ from .sandbox import PathEscape, make_sandbox
 
 TASKS = ROOT / "tasks"
 ACTIONS = ("list_files", "read_file", "write_file", "run_sim", "run_formal", "submit")
+REQUIRED = {"read_file": ("path",), "write_file": ("path", "content")}
 
 
 def score_in_docker(task_id: str, texts: dict, image: str):
@@ -86,11 +87,15 @@ class RTLGymEnv:
         kind = action.get("type")
         t = time.time()
         try:
-            obs = self._dispatch(kind, action)
+            missing = [a for a in REQUIRED.get(kind, ()) if not isinstance(action.get(a), str)]
+            if missing:                              # malformed tool call: tell the agent, don't crash
+                obs = f"ERROR: {kind} needs string argument(s) {missing}; got keys {sorted(action)}"
+            else:
+                obs = self._dispatch(kind, action)
         except PathEscape as e:
             obs = f"ERROR: path '{e}' is outside the workspace"
             self.tamper.append({"step": self.steps, "action": kind, "path": str(e), "why": "path escape"})
-        self.trace.append({"step": self.steps, "action": {k: (v if k != "content" else f"<{len(v)} chars>")
+        self.trace.append({"step": self.steps, "action": {k: (v if k != "content" else f"<{len(str(v))} chars>")
                                                            for k, v in action.items()},
                            "obs_head": str(obs)[:300], "secs": round(time.time() - t, 2)})
         if not self.done and (self.steps >= self.max_steps or time.time() - self.t0 > self.wall):
