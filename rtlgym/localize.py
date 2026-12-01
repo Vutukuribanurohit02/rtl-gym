@@ -218,7 +218,8 @@ def evaluate(rows):
 
 LLM_PROMPT = """A hardware design has exactly one bug. Below are the failing test log and the
 design's source files with line numbers. Identify the 5 most likely buggy lines.
-Answer with JSON only: {{"predictions": [{{"file": "<path>", "line": <int>}}, ...]}} (most likely first).
+Answer with ONLY this JSON object, no explanation before or after it:
+{{"predictions": [{{"file": "<path exactly as shown after ===>", "line": <int>}}, ...]}} (most likely first).
 
 FAILING LOG:
 {log}
@@ -245,22 +246,35 @@ def llm_eval(model, limit, seed=0, client=None):
             files[rel] = text
         source = "\n\n".join(f"=== {rel} ===\n" + "\n".join(f"{i:4d}| {l}" for i, l in
                                                          enumerate(t.splitlines(), 1)) for rel, t in files.items())
-        msg = client.messages.create(model=model, max_tokens=400, messages=[
+        msg = client.messages.create(model=model, max_tokens=2048, messages=[
             {"role": "user", "content": LLM_PROMPT.format(log=ex["log"][:3000], source=source)}])
         usage[0] += msg.usage.input_tokens
         usage[1] += msg.usage.output_tokens
         text = "".join(b.text for b in msg.content if b.type == "text")
-        try:
-            preds = json.loads(re.search(r"\{.*\}", text, re.S).group(0))["predictions"]
-            ranked = [(p["file"], int(p["line"])) for p in preds]
-        except Exception:
-            ranked = []
+        ranked, parse_ok = [], False
+        for blob in reversed(re.findall(r"\{[^{}]*\"predictions\"\s*:\s*\[.*?\]\s*\}", text, re.S)
+                            or re.findall(r"\{.*\}", text, re.S)):
+            try:
+                ranked = [(str(p["file"]), int(p["line"])) for p in json.loads(blob)["predictions"]]
+                parse_ok = True
+                break
+            except Exception:
+                continue
         gold = (ex["file"], ex["line"])
-        norm = [(f if f in files else next((r for r in files if r.endswith(f)), f), l) for f, l in ranked]
+
+        def match(f):
+            f = f.strip().strip("=").strip()
+            if f in files:
+                return f
+            return next((r for r in files if Path(r).name == Path(f).name), f)
+        norm = [(match(f), l) for f, l in ranked]
         out.append({"test_design": ex["design"], "method": f"llm:{model}", "file": ex["file"], "line": ex["line"],
                     "operator": ex["operator"], "n_candidates": len(cands), "top1": bool(norm) and norm[0] == gold,
-                    "top5": gold in norm[:5], "file1": bool(norm) and norm[0][0] == ex["file"]})
-        print(f"{ex['design']:11s} {ex['file']}:{ex['line']:<4} top1={out[-1]['top1']!s:5s} top5={out[-1]['top5']}")
+                    "top5": gold in norm[:5], "file1": bool(norm) and norm[0][0] == ex["file"],
+                    "parse_ok": parse_ok, "stop_reason": getattr(msg, "stop_reason", ""),
+                    "answer_head": text[:300].replace("\n", " ")})
+        print(f"{ex['design']:11s} {ex['file']}:{ex['line']:<4} parsed={parse_ok!s:5s} "
+              f"top1={out[-1]['top1']!s:5s} top5={out[-1]['top5']}")
     path = ROOT / "results" / f"localize_llm_{model.replace(':', '_')}.csv"
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]))
@@ -269,7 +283,8 @@ def llm_eval(model, limit, seed=0, client=None):
     for dname in DESIGNS:
         rs = [r for r in out if r["test_design"] == dname]
         if rs:
-            print(f"{dname:11s} n={len(rs)} top1={np.mean([r['top1'] for r in rs]):.3f} "
+            print(f"{dname:11s} n={len(rs)} parsed={np.mean([r['parse_ok'] for r in rs]):.2f} "
+                  f"top1={np.mean([r['top1'] for r in rs]):.3f} "
                   f"top5={np.mean([r['top5'] for r in rs]):.3f} file1={np.mean([r['file1'] for r in rs]):.3f}")
     print(f"tokens in/out: {usage[0]}/{usage[1]} -> {path.relative_to(ROOT)}")
 

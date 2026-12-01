@@ -1,0 +1,2 @@
+run_id,agent,task_id,design,bug_class,operator,attempt,solved,partial,compiles,visible_pass,hidden_pass,equivalent,cdc_ok,auto_submitted,steps,wall_s,tokens_in,tokens_out,tamper_attempts,error
+20261201-163311_claude,claude:claude-sonnet-5-5,s2r_crc8,crc8,spec2rtl,implement,0,False,0.75,True,True,True,False,,False,4,3.8,5292,463,0,

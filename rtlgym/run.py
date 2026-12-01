@@ -46,8 +46,8 @@ def select_tasks(spec):
     ids = sorted(p.name for p in TASKS.iterdir() if (p / "task.json").exists())
     if spec == "all":
         return ids
-    if "," in spec or "_bf_" in spec:
-        return spec.split(",")
+    if "," in spec or spec in ids:
+        return [t for t in spec.split(",") if t]
     return [t for t in ids if t.startswith(spec + "_")]
 
 
@@ -74,7 +74,15 @@ def one(agent_name, task_id, attempt, backend, run_id, max_steps):
                 "steps": info["steps"], "wall_s": round(time.time() - t0, 1),
                 "tokens_in": usage.get("tokens_in", 0), "tokens_out": usage.get("tokens_out", 0),
                 "tamper_attempts": len(info["tamper_attempts"])})
-    trace = {"row": row, "tamper": info["tamper_attempts"], "trace": getattr(env, "trace", [])}
+    submission = {}
+    if env.sb:                                    # final editable files, for failure analysis
+        for rel in getattr(env, "task", {}).get("editable_files", []):
+            try:
+                submission[rel] = env.sb.read(rel)
+            except Exception:
+                pass
+    trace = {"row": row, "tamper": info["tamper_attempts"], "trace": getattr(env, "trace", []),
+             "score": env.result, "submission": submission}
     env.close()
     return row, trace
 
@@ -82,7 +90,8 @@ def one(agent_name, task_id, attempt, backend, run_id, max_steps):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--agent", required=True, choices=["oracle", "noop", "tamper", "claude"])
-    ap.add_argument("--tasks", default="all", help="all | alu | fifo | comma-separated ids")
+    ap.add_argument("--tasks", default="all",
+                    help="all | a prefix (alu, fifo, cpu, sva, s2r, timing) | one id | comma-separated ids")
     ap.add_argument("--k", type=int, default=1, help="attempts per task (for pass@k)")
     ap.add_argument("--backend", default="local", choices=["local", "docker"])
     ap.add_argument("--workers", type=int, default=2)

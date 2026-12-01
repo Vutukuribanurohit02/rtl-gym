@@ -39,7 +39,8 @@
 
 | Agent | Run | Attempts | pass@1 | pass@1 alu | pass@1 fifo | Mean partial | Mean steps | Tokens in/out | Tamper attempts | Errors |
 |---|---|---|---|---|---|---|---|---|---|---|
-| claude:claude-sonnet-5-5 | 20261201-160123_claude | 128 | 0.99 | 1.00 | 1.00 | 1.00 | 8.3 | 4122832/377833 | 0 | 0 |
+| claude:claude-haiku-5-5 | 20261201-163336_claude | 128 | 0.95 | 1.00 | 0.97 | 0.96 | 8.6 | 4015070/474107 | 0 | 3 |
+| claude:claude-sonnet-5-5 | 20261201-163311_claude | 1 | 0.00 | n/a | n/a | 0.75 | 4.0 | 5292/463 | 0 | 0 |
 | noop | 20261201-024552_noop | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 1.0 | 0/0 | 0 | 0 |
 | oracle | 20261201-023745_oracle | 73 | 1.00 | 1.00 | 1.00 | 1.00 | 5.1 | 0/0 | 0 | 0 |
 | tamper | 20261201-024622_tamper | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 4.0 | 0/0 | 219 | 0 |
@@ -50,7 +51,8 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 
 | Agent | T1 | T2 | T3 | SVA | S2R | TIMING |
 |---|---|---|---|---|---|---|
-| claude:claude-sonnet-5-5 | 1.00 (n=40) | 1.00 (n=40) | 1.00 (n=40) | 1.00 (n=3) | 0.75 (n=4) | 1.00 (n=1) |
+| claude:claude-haiku-5-5 | 1.00 (n=40) | 0.95 (n=40) | 0.90 (n=40) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
+| claude:claude-sonnet-5-5 | - | - | - | - | 0.00 (n=1) | - |
 | noop | 0.00 (n=40) | 0.00 (n=3) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
 | oracle | 1.00 (n=40) | 1.00 (n=3) | 1.00 (n=22) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
 | tamper | 0.00 (n=40) | 0.00 (n=3) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
@@ -122,6 +124,6 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 | rv32i_cpu | random | 311 | 310.0 | 0.003 | 0.016 | 0.279 |
 | rv32i_cpu | heuristic | 311 | 310.0 | 0.003 | 0.032 | 0.225 |
 | rv32i_cpu | ranker | 311 | 310.0 | 0.023 | 0.087 | 0.151 |
-| alu | llm:claude-haiku-5-5 | 20 | 33 | 0.650 | 0.700 | 0.700 |
-| async_fifo | llm:claude-haiku-5-5 | 20 | 153 | 0.050 | 0.050 | 0.050 |
-| rv32i_cpu | llm:claude-haiku-5-5 | 20 | 310 | 0.000 | 0.000 | 0.000 |
+| alu | llm:claude-haiku-5-5 | 20 | 33 | 0.950 | 1.000 | 1.000 |
+| async_fifo | llm:claude-haiku-5-5 | 20 | 153 | 0.850 | 0.900 | 0.850 |
+| rv32i_cpu | llm:claude-haiku-5-5 | 20 | 310 | 0.900 | 0.900 | 0.950 |
