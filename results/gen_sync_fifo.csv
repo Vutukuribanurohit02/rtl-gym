@@ -1,0 +1,375 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+sync_fifo,rtl/sync_fifo.sv,6082fffe53,arith_swap,operator,33,+ -> -,killed,T1,tests,160,6192,,,,"MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=9 dout got=xx exp=05
+MISMATCH cyc=10 dout got=xx exp=67
+MISMATCH cyc=11 dout got=xx exp=67
+MISMATCH cyc=12 dout got=xx exp=67
+MISMATCH cyc=13 dout got=xx exp=67
+MISMATCH cyc=14 dout got=xx exp=67
+MISMATCH cyc=15 dout got=xx exp=67
+RTLGYM_RESULT errors=160 total=200","MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=3 dout got=xx exp=dc
+MISMATCH cyc=4 dout got=xx exp=55
+MISMATCH cyc=5 dout got=xx exp=43
+MISMATCH cyc=6 dout got=xx exp=43
+MISMATCH cyc=7 dout got=xx exp=43
+MISMATCH cyc=8 dout got=xx exp=00
+RTLGYM_RESULT errors=1567 total=2000",
+sync_fifo,rtl/sync_fifo.sv,e51db7e812,arith_swap,operator,36,+ -> -,killed,T1,tests,160,6192,,,,"MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=9 dout got=xx exp=05
+MISMATCH cyc=10 dout got=xx exp=67
+MISMATCH cyc=11 dout got=xx exp=67
+MISMATCH cyc=12 dout got=xx exp=67
+MISMATCH cyc=13 dout got=xx exp=67
+MISMATCH cyc=14 dout got=xx exp=67
+MISMATCH cyc=15 dout got=xx exp=67
+RTLGYM_RESULT errors=160 total=200","MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=3 dout got=xx exp=dc
+MISMATCH cyc=4 dout got=xx exp=55
+MISMATCH cyc=5 dout got=xx exp=43
+MISMATCH cyc=6 dout got=xx exp=43
+MISMATCH cyc=7 dout got=xx exp=43
+MISMATCH cyc=8 dout got=xx exp=00
+RTLGYM_RESULT errors=1567 total=2000",
+sync_fifo,rtl/sync_fifo.sv,78dab0544a,arith_swap,operator,38,+ -> -,killed,T1,tests,319,15251,,,,"MISMATCH cyc=6 count got=1f exp=01
+MISMATCH cyc=7 count got=1e exp=02
+MISMATCH cyc=8 count got=1e exp=02
+MISMATCH cyc=9 count got=1e exp=02
+MISMATCH cyc=10 count got=1e exp=02
+MISMATCH cyc=11 count got=1e exp=02
+MISMATCH cyc=12 count got=1e exp=02
+MISMATCH cyc=13 count got=1e exp=02
+RTLGYM_RESULT errors=319 total=200","MISMATCH cyc=0 count got=1f exp=01
+MISMATCH cyc=1 count got=1f exp=01
+MISMATCH cyc=2 count got=1e exp=02
+MISMATCH cyc=3 count got=1e exp=02
+MISMATCH cyc=4 count got=1e exp=02
+MISMATCH cyc=5 count got=1e exp=02
+MISMATCH cyc=6 count got=1d exp=03
+MISMATCH cyc=7 count got=1c exp=04
+RTLGYM_RESULT errors=3832 total=2000",
+sync_fifo,rtl/sync_fifo.sv,4d892666ab,arith_swap,operator,39,- -> +,killed,T1,tests,309,15014,,,,"MISMATCH cyc=16 count got=04 exp=02
+MISMATCH cyc=17 count got=04 exp=02
+MISMATCH cyc=18 count got=04 exp=02
+MISMATCH cyc=19 count got=04 exp=02
+MISMATCH cyc=20 count got=05 exp=01
+MISMATCH cyc=21 count got=05 exp=01
+MISMATCH cyc=22 count got=06 exp=02
+MISMATCH cyc=23 count got=07 exp=03
+RTLGYM_RESULT errors=309 total=200","MISMATCH cyc=8 count got=05 exp=03
+MISMATCH cyc=9 count got=06 exp=02
+MISMATCH cyc=10 count got=07 exp=01
+MISMATCH cyc=11 empty got=0 exp=1
+MISMATCH cyc=11 count got=08 exp=00
+MISMATCH cyc=12 empty got=0 exp=1
+MISMATCH cyc=12 count got=09 exp=00
+MISMATCH cyc=13 empty got=0 exp=1
+RTLGYM_RESULT errors=3797 total=2000",
+sync_fifo,rtl/sync_fifo.sv,86478cbbcc,rel_swap,compare,43,== -> !=,killed,T1,tests,779,29889,,,,"MISMATCH cyc=0 full got=1 exp=0
+MISMATCH cyc=1 full got=1 exp=0
+MISMATCH cyc=2 full got=1 exp=0
+MISMATCH cyc=3 full got=1 exp=0
+MISMATCH cyc=4 full got=1 exp=0
+MISMATCH cyc=5 full got=1 exp=0
+MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=6 full got=1 exp=0
+RTLGYM_RESULT errors=779 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=0 full got=1 exp=0
+MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=1 full got=1 exp=0
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+RTLGYM_RESULT errors=7453 total=2000",
+sync_fifo,rtl/sync_fifo.sv,9808185959,rel_swap,compare,44,== -> !=,killed,T1,tests,742,28644,,,,"MISMATCH cyc=0 empty got=0 exp=1
+MISMATCH cyc=1 empty got=0 exp=1
+MISMATCH cyc=2 empty got=0 exp=1
+MISMATCH cyc=3 empty got=0 exp=1
+MISMATCH cyc=4 count got=1f exp=00
+MISMATCH cyc=5 count got=1f exp=00
+MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=6 count got=00 exp=01
+RTLGYM_RESULT errors=742 total=200","MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=02 exp=01
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=2 empty got=1 exp=0
+MISMATCH cyc=2 count got=03 exp=02
+MISMATCH cyc=3 dout got=00 exp=dc
+RTLGYM_RESULT errors=7118 total=2000",
+sync_fifo,rtl/sync_fifo.sv,3d7d2b5e23,const_off_by_one,off_by_one,33,1'b1 -> 1'b0,killed,T1,tests,193,7376,,,,"MISMATCH cyc=7 dout got=05 exp=4a
+MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=9 dout got=xx exp=05
+MISMATCH cyc=10 dout got=xx exp=67
+MISMATCH cyc=11 dout got=xx exp=67
+MISMATCH cyc=12 dout got=xx exp=67
+MISMATCH cyc=13 dout got=xx exp=67
+MISMATCH cyc=14 dout got=xx exp=67
+RTLGYM_RESULT errors=193 total=200","MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=3 dout got=xx exp=dc
+MISMATCH cyc=4 dout got=xx exp=55
+MISMATCH cyc=5 dout got=xx exp=43
+MISMATCH cyc=6 dout got=xx exp=43
+MISMATCH cyc=7 dout got=xx exp=43
+MISMATCH cyc=8 dout got=xx exp=00
+RTLGYM_RESULT errors=1852 total=2000",
+sync_fifo,rtl/sync_fifo.sv,16dd4de34e,const_off_by_one,off_by_one,36,1'b1 -> 1'b0,killed,T1,tests,180,6568,,,,"MISMATCH cyc=8 dout got=4a exp=05
+MISMATCH cyc=9 dout got=4a exp=05
+MISMATCH cyc=10 dout got=4a exp=67
+MISMATCH cyc=11 dout got=4a exp=67
+MISMATCH cyc=12 dout got=4a exp=67
+MISMATCH cyc=13 dout got=4a exp=67
+MISMATCH cyc=14 dout got=4a exp=67
+MISMATCH cyc=15 dout got=4a exp=67
+RTLGYM_RESULT errors=180 total=200","MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=3 dout got=00 exp=dc
+MISMATCH cyc=4 dout got=00 exp=55
+MISMATCH cyc=5 dout got=00 exp=43
+MISMATCH cyc=6 dout got=00 exp=43
+MISMATCH cyc=7 dout got=00 exp=43
+MISMATCH cyc=10 dout got=00 exp=ef
+RTLGYM_RESULT errors=1655 total=2000",
+sync_fifo,rtl/sync_fifo.sv,2ed695ae4f,const_off_by_one,off_by_one,38,1'b1 -> 1'b0,killed,T1,tests,571,22054,,,,"MISMATCH cyc=6 empty got=1 exp=0
+MISMATCH cyc=6 count got=00 exp=01
+MISMATCH cyc=7 empty got=1 exp=0
+MISMATCH cyc=7 count got=00 exp=02
+MISMATCH cyc=8 dout got=4a exp=05
+MISMATCH cyc=8 empty got=1 exp=0
+MISMATCH cyc=8 count got=00 exp=02
+MISMATCH cyc=9 dout got=4a exp=05
+RTLGYM_RESULT errors=571 total=200","MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=2 empty got=1 exp=0
+MISMATCH cyc=2 count got=00 exp=02
+RTLGYM_RESULT errors=5574 total=2000",
+sync_fifo,rtl/sync_fifo.sv,d1d49a804f,const_off_by_one,off_by_one,39,1'b1 -> 1'b0,killed,T1,tests,427,20423,,,,"MISMATCH cyc=16 count got=03 exp=02
+MISMATCH cyc=17 count got=03 exp=02
+MISMATCH cyc=18 count got=03 exp=02
+MISMATCH cyc=19 count got=03 exp=02
+MISMATCH cyc=20 count got=03 exp=01
+MISMATCH cyc=21 count got=03 exp=01
+MISMATCH cyc=22 count got=04 exp=02
+MISMATCH cyc=23 count got=05 exp=03
+RTLGYM_RESULT errors=427 total=200","MISMATCH cyc=8 count got=04 exp=03
+MISMATCH cyc=9 count got=04 exp=02
+MISMATCH cyc=10 count got=04 exp=01
+MISMATCH cyc=11 empty got=0 exp=1
+MISMATCH cyc=11 count got=04 exp=00
+MISMATCH cyc=12 empty got=0 exp=1
+MISMATCH cyc=12 count got=04 exp=00
+MISMATCH cyc=13 empty got=0 exp=1
+RTLGYM_RESULT errors=5171 total=2000",
+sync_fifo,rtl/sync_fifo.sv,7abfb8de90,invert_cond,inverted_condition,26,if (!rst_n) -> if (!(...)),killed,T1,tests,585,22798,,,,"MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=6 empty got=1 exp=0
+MISMATCH cyc=6 count got=00 exp=01
+MISMATCH cyc=7 dout got=xx exp=4a
+MISMATCH cyc=7 empty got=1 exp=0
+MISMATCH cyc=7 count got=00 exp=02
+MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=8 empty got=1 exp=0
+RTLGYM_RESULT errors=585 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=2 empty got=1 exp=0
+RTLGYM_RESULT errors=5750 total=2000",
+sync_fifo,rtl/sync_fifo.sv,a4235de8e6,invert_cond,inverted_condition,31,if (do_push) -> if (!(...)),killed,T1,tests,194,7243,,,,"MISMATCH cyc=6 dout got=00 exp=4a
+MISMATCH cyc=7 dout got=00 exp=4a
+MISMATCH cyc=8 dout got=86 exp=05
+MISMATCH cyc=9 dout got=c3 exp=05
+MISMATCH cyc=10 dout got=5d exp=67
+MISMATCH cyc=11 dout got=5d exp=67
+MISMATCH cyc=12 dout got=5d exp=67
+MISMATCH cyc=13 dout got=5d exp=67
+RTLGYM_RESULT errors=194 total=200","MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=3 dout got=xx exp=dc
+MISMATCH cyc=4 dout got=xx exp=55
+MISMATCH cyc=5 dout got=xx exp=43
+MISMATCH cyc=6 dout got=xx exp=43
+MISMATCH cyc=7 dout got=xx exp=43
+MISMATCH cyc=8 dout got=xx exp=00
+RTLGYM_RESULT errors=1838 total=2000",
+sync_fifo,rtl/sync_fifo.sv,f439b4392c,invert_cond,inverted_condition,35,if (do_pop) -> if (!(...)),killed,T1,tests,170,6498,,,,"MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=7 dout got=xx exp=4a
+MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=9 dout got=xx exp=05
+MISMATCH cyc=10 dout got=xx exp=67
+MISMATCH cyc=11 dout got=xx exp=67
+MISMATCH cyc=12 dout got=xx exp=67
+MISMATCH cyc=13 dout got=xx exp=67
+RTLGYM_RESULT errors=170 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=3 dout got=55 exp=dc
+MISMATCH cyc=5 dout got=55 exp=43
+MISMATCH cyc=7 dout got=00 exp=43
+MISMATCH cyc=10 dout got=00 exp=ef
+MISMATCH cyc=20 dout got=xx exp=c9
+RTLGYM_RESULT errors=1623 total=2000",
+sync_fifo,rtl/sync_fifo.sv,892402bb75,invert_cond,inverted_condition,38,if (do_push && !do_pop) -> if (!(...)),killed,T1,tests,404,15627,,,,"MISMATCH cyc=0 empty got=0 exp=1
+MISMATCH cyc=0 count got=02 exp=00
+MISMATCH cyc=1 empty got=0 exp=1
+MISMATCH cyc=1 count got=03 exp=00
+MISMATCH cyc=2 empty got=0 exp=1
+MISMATCH cyc=2 count got=04 exp=00
+MISMATCH cyc=3 empty got=0 exp=1
+MISMATCH cyc=3 count got=05 exp=00
+RTLGYM_RESULT errors=404 total=200","MISMATCH cyc=1 count got=02 exp=01
+MISMATCH cyc=3 count got=03 exp=02
+MISMATCH cyc=4 count got=04 exp=02
+MISMATCH cyc=5 count got=05 exp=02
+MISMATCH cyc=6 count got=05 exp=03
+MISMATCH cyc=7 count got=05 exp=04
+MISMATCH cyc=8 count got=06 exp=03
+MISMATCH cyc=9 count got=07 exp=02
+RTLGYM_RESULT errors=4033 total=2000",
+sync_fifo,rtl/sync_fifo.sv,d6c0500a3f,invert_cond,inverted_condition,39,if (do_pop && !do_push) -> if (!(...)),killed,T1,tests,423,16022,,,,"MISMATCH cyc=0 empty got=0 exp=1
+MISMATCH cyc=0 count got=1e exp=00
+MISMATCH cyc=1 empty got=0 exp=1
+MISMATCH cyc=1 count got=1d exp=00
+MISMATCH cyc=2 empty got=0 exp=1
+MISMATCH cyc=2 count got=1c exp=00
+MISMATCH cyc=3 empty got=0 exp=1
+MISMATCH cyc=3 count got=1b exp=00
+RTLGYM_RESULT errors=423 total=200","MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=3 dout got=03 exp=dc
+MISMATCH cyc=3 count got=01 exp=02
+MISMATCH cyc=4 dout got=dc exp=55
+MISMATCH cyc=4 empty got=1 exp=0
+RTLGYM_RESULT errors=3991 total=2000",
+sync_fifo,rtl/sync_fifo.sv,98052fe724,wrong_reset,reset,27,reset value '0 -> '1,killed,T1,tests,129,5436,,,,"MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=7 dout got=05 exp=4a
+MISMATCH cyc=9 dout got=67 exp=05
+MISMATCH cyc=11 dout got=37 exp=67
+MISMATCH cyc=12 dout got=37 exp=67
+MISMATCH cyc=13 dout got=37 exp=67
+MISMATCH cyc=14 dout got=37 exp=67
+MISMATCH cyc=15 dout got=37 exp=67
+RTLGYM_RESULT errors=129 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=2 dout got=dc exp=03
+MISMATCH cyc=3 dout got=55 exp=dc
+MISMATCH cyc=4 dout got=43 exp=55
+MISMATCH cyc=5 dout got=00 exp=43
+MISMATCH cyc=6 dout got=00 exp=43
+MISMATCH cyc=7 dout got=00 exp=43
+RTLGYM_RESULT errors=1298 total=2000",
+sync_fifo,rtl/sync_fifo.sv,51cd21647e,wrong_reset,reset,28,reset value '0 -> '1,killed,T1,tests,120,5508,,,,"MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=7 dout got=xx exp=4a
+MISMATCH cyc=8 dout got=4a exp=05
+MISMATCH cyc=10 dout got=05 exp=67
+MISMATCH cyc=16 dout got=67 exp=37
+MISMATCH cyc=17 dout got=37 exp=44
+MISMATCH cyc=18 dout got=37 exp=44
+MISMATCH cyc=19 dout got=37 exp=44
+RTLGYM_RESULT errors=120 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=3 dout got=03 exp=dc
+MISMATCH cyc=4 dout got=dc exp=55
+MISMATCH cyc=5 dout got=55 exp=43
+MISMATCH cyc=6 dout got=55 exp=43
+MISMATCH cyc=7 dout got=55 exp=43
+RTLGYM_RESULT errors=1368 total=2000",
+sync_fifo,rtl/sync_fifo.sv,98e5c2fee0,wrong_reset,reset,29,reset value '0 -> '1,killed,T1,tests,153,7437,,,,"MISMATCH cyc=0 empty got=0 exp=1
+MISMATCH cyc=0 count got=1f exp=00
+MISMATCH cyc=1 empty got=0 exp=1
+MISMATCH cyc=1 count got=1f exp=00
+MISMATCH cyc=2 empty got=0 exp=1
+MISMATCH cyc=2 count got=1f exp=00
+MISMATCH cyc=3 empty got=0 exp=1
+MISMATCH cyc=3 count got=1f exp=00
+RTLGYM_RESULT errors=153 total=200","MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=3 dout got=03 exp=dc
+MISMATCH cyc=4 dout got=dc exp=55
+MISMATCH cyc=5 dout got=55 exp=43
+MISMATCH cyc=6 dout got=55 exp=43
+RTLGYM_RESULT errors=2190 total=2000",
+sync_fifo,rtl/sync_fifo.sv,7b29144cb1,drop_negation,inverted_condition,22,drop '!' at col 30,killed,T1,tests,585,22829,,,,"MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=6 empty got=1 exp=0
+MISMATCH cyc=6 count got=00 exp=01
+MISMATCH cyc=7 dout got=xx exp=4a
+MISMATCH cyc=7 empty got=1 exp=0
+MISMATCH cyc=7 count got=00 exp=02
+MISMATCH cyc=8 dout got=xx exp=05
+MISMATCH cyc=8 empty got=1 exp=0
+RTLGYM_RESULT errors=585 total=200","MISMATCH cyc=0 dout got=xx exp=00
+MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=xx exp=03
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+MISMATCH cyc=2 dout got=xx exp=03
+MISMATCH cyc=2 empty got=1 exp=0
+RTLGYM_RESULT errors=5767 total=2000",
+sync_fifo,rtl/sync_fifo.sv,5baa23d193,drop_negation,inverted_condition,23,drop '!' at col 30,killed,T1,tests,548,21786,,,,"MISMATCH cyc=4 empty got=0 exp=1
+MISMATCH cyc=4 count got=1f exp=00
+MISMATCH cyc=5 empty got=0 exp=1
+MISMATCH cyc=5 count got=1f exp=00
+MISMATCH cyc=6 dout got=xx exp=4a
+MISMATCH cyc=6 empty got=1 exp=0
+MISMATCH cyc=6 count got=00 exp=01
+MISMATCH cyc=7 dout got=05 exp=4a
+RTLGYM_RESULT errors=548 total=200","MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=1 count got=02 exp=01
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=2 count got=03 exp=02
+MISMATCH cyc=3 dout got=00 exp=dc
+MISMATCH cyc=3 count got=04 exp=02
+MISMATCH cyc=4 dout got=00 exp=55
+MISMATCH cyc=4 count got=05 exp=02
+RTLGYM_RESULT errors=5404 total=2000",
+sync_fifo,rtl/sync_fifo.sv,4d8484ba06,drop_negation,inverted_condition,38,drop '!' at col 28,killed,T1,tests,571,22054,,,,"MISMATCH cyc=6 empty got=1 exp=0
+MISMATCH cyc=6 count got=00 exp=01
+MISMATCH cyc=7 empty got=1 exp=0
+MISMATCH cyc=7 count got=00 exp=02
+MISMATCH cyc=8 dout got=4a exp=05
+MISMATCH cyc=8 empty got=1 exp=0
+MISMATCH cyc=8 count got=00 exp=02
+MISMATCH cyc=9 dout got=4a exp=05
+RTLGYM_RESULT errors=571 total=200","MISMATCH cyc=0 empty got=1 exp=0
+MISMATCH cyc=0 count got=00 exp=01
+MISMATCH cyc=1 dout got=00 exp=03
+MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+MISMATCH cyc=2 dout got=00 exp=03
+MISMATCH cyc=2 empty got=1 exp=0
+MISMATCH cyc=2 count got=00 exp=02
+RTLGYM_RESULT errors=5574 total=2000",
+sync_fifo,rtl/sync_fifo.sv,ef2dd9d65c,drop_negation,inverted_condition,39,drop '!' at col 32,killed,T1,tests,387,17702,,,,"MISMATCH cyc=8 count got=01 exp=02
+MISMATCH cyc=9 empty got=1 exp=0
+MISMATCH cyc=9 count got=00 exp=02
+MISMATCH cyc=10 dout got=05 exp=67
+MISMATCH cyc=10 count got=01 exp=02
+MISMATCH cyc=11 empty got=1 exp=0
+MISMATCH cyc=11 count got=00 exp=02
+MISMATCH cyc=12 empty got=1 exp=0
+RTLGYM_RESULT errors=387 total=200","MISMATCH cyc=1 empty got=1 exp=0
+MISMATCH cyc=1 count got=00 exp=01
+MISMATCH cyc=2 count got=01 exp=02
+MISMATCH cyc=3 empty got=1 exp=0
+MISMATCH cyc=3 count got=00 exp=02
+MISMATCH cyc=4 dout got=dc exp=55
+MISMATCH cyc=4 count got=01 exp=02
+MISMATCH cyc=5 dout got=55 exp=43
+RTLGYM_RESULT errors=4341 total=2000",

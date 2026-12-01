@@ -150,6 +150,30 @@ mutant of the three designs (sim mismatch lines, or CDC-lint messages). Leave-on
 train on two designs, test on the third. Compared: a log/line identifier-overlap heuristic, a
 logistic-regression line ranker, and an LLM prompt (`localize llm --model ...`, needs an API key).
 
+## M4: fine-tuning for localization + repair (`rtlgym/m4.py`, `ml/`)
+
+Task: from a failing log and the buggy design's numbered source, output
+`{"file", "line", "fix"}`. Data: every caught single-line mutant of 11 designs, **split by design**:
+train = ALU, async FIFO, 4 spec blocks, UART baud/RX/APB (269 examples); val = UART TX (34);
+test = the RV32I CPU (274), never seen in training. The UART modules and spec blocks are mutated
+for data only (`generate --no-tasks`), so they add no benchmark tasks.
+
+Metrics: parsed, file@1, line@1, exact fix, and **repaired**: the predicted replacement is applied
+and the design is re-run against its hidden tests, so valid alternative fixes count and pointing
+at the right line with a wrong fix does not. Scorer checks: gold answers score 1.0; echoing the
+buggy line scores 1.0 on line@1 but 0.0 on repaired.
+
+```bash
+python -m rtlgym.m4 export                                    # ml/data/{train,val,test}.jsonl
+# GPU (Kaggle notebook ml/kaggle_m4.ipynb, Colab, or Slurm: ml/slurm_train.sh):
+python ml/predict.py --split test --out ml/preds/base_test.jsonl
+python ml/train_lora.py --qlora --out ml/out/lora                # Qwen2.5-Coder-1.5B-Instruct, QLoRA r=16
+python ml/predict.py --split test --adapter ml/out/lora --out ml/preds/lora_test.jsonl
+# scoring (needs Icarus; use the Docker image):
+python -m rtlgym.m4 score ml/preds/lora_test.jsonl
+python -m rtlgym.m4 predict-api --model claude-haiku-5-5 --split test   # API baseline, same prompt
+```
+
 ## Mutation operators
 
 | Operator | Bug class | Example |

@@ -1,0 +1,213 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+updown_counter,rtl/updown_counter.sv,714a1c3306,arith_swap,operator,15,+ -> -,killed,T1,tests,53,1755,,,,"MISMATCH cyc=2 q got=fe exp=00
+MISMATCH cyc=15 q got=d1 exp=d3
+MISMATCH cyc=29 q got=fd exp=ff
+MISMATCH cyc=29 tc got=0 exp=1
+MISMATCH cyc=30 q got=fd exp=ff
+MISMATCH cyc=31 q got=fd exp=ff
+MISMATCH cyc=40 q got=07 exp=09
+MISMATCH cyc=41 q got=06 exp=08
+RTLGYM_RESULT errors=53 total=200","MISMATCH cyc=1 q got=fe exp=00
+MISMATCH cyc=2 q got=fe exp=00
+MISMATCH cyc=33 q got=6b exp=6d
+MISMATCH cyc=40 q got=c8 exp=ca
+MISMATCH cyc=41 q got=c7 exp=cb
+MISMATCH cyc=42 q got=c7 exp=cb
+MISMATCH cyc=43 q got=c7 exp=cb
+MISMATCH cyc=44 q got=c7 exp=cb
+RTLGYM_RESULT errors=453 total=2000",
+updown_counter,rtl/updown_counter.sv,d0004f1a5a,arith_swap,operator,15,- -> +,killed,T1,tests,40,1781,,,,"MISMATCH cyc=1 q got=01 exp=ff
+MISMATCH cyc=2 q got=02 exp=00
+MISMATCH cyc=41 q got=0a exp=08
+MISMATCH cyc=48 q got=d0 exp=ce
+MISMATCH cyc=49 q got=d0 exp=ce
+MISMATCH cyc=50 q got=d0 exp=ce
+MISMATCH cyc=51 q got=d0 exp=ce
+MISMATCH cyc=52 q got=d0 exp=ce
+RTLGYM_RESULT errors=40 total=200","MISMATCH cyc=0 q got=01 exp=ff
+MISMATCH cyc=1 q got=02 exp=00
+MISMATCH cyc=2 q got=02 exp=00
+MISMATCH cyc=18 q got=8b exp=89
+MISMATCH cyc=19 q got=8c exp=88
+MISMATCH cyc=53 q got=50 exp=4e
+MISMATCH cyc=54 q got=51 exp=4d
+MISMATCH cyc=75 q got=4f exp=4d
+RTLGYM_RESULT errors=457 total=2000",
+updown_counter,rtl/updown_counter.sv,ee95537cec,rel_swap,compare,17,== -> !=,killed,T1,tests,58,1977,,,,"MISMATCH cyc=2 tc got=1 exp=0
+MISMATCH cyc=8 tc got=1 exp=0
+MISMATCH cyc=9 tc got=1 exp=0
+MISMATCH cyc=15 tc got=1 exp=0
+MISMATCH cyc=29 tc got=0 exp=1
+MISMATCH cyc=37 tc got=1 exp=0
+MISMATCH cyc=38 tc got=1 exp=0
+MISMATCH cyc=39 tc got=1 exp=0
+RTLGYM_RESULT errors=58 total=200","MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=3 tc got=1 exp=0
+MISMATCH cyc=31 tc got=1 exp=0
+MISMATCH cyc=32 tc got=1 exp=0
+MISMATCH cyc=33 tc got=1 exp=0
+MISMATCH cyc=40 tc got=1 exp=0
+MISMATCH cyc=41 tc got=1 exp=0
+MISMATCH cyc=45 tc got=1 exp=0
+RTLGYM_RESULT errors=493 total=2000",
+updown_counter,rtl/updown_counter.sv,a4d8e3ec2e,rel_swap,compare,17,== -> !=,killed,T1,tests,46,2000,,,,"MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=7 tc got=1 exp=0
+MISMATCH cyc=23 tc got=1 exp=0
+MISMATCH cyc=41 tc got=1 exp=0
+MISMATCH cyc=42 tc got=1 exp=0
+MISMATCH cyc=48 tc got=1 exp=0
+MISMATCH cyc=55 tc got=1 exp=0
+MISMATCH cyc=64 tc got=1 exp=0
+RTLGYM_RESULT errors=46 total=200","MISMATCH cyc=0 tc got=1 exp=0
+MISMATCH cyc=4 tc got=1 exp=0
+MISMATCH cyc=5 tc got=1 exp=0
+MISMATCH cyc=6 tc got=1 exp=0
+MISMATCH cyc=7 tc got=1 exp=0
+MISMATCH cyc=8 tc got=1 exp=0
+MISMATCH cyc=9 tc got=1 exp=0
+MISMATCH cyc=16 tc got=1 exp=0
+RTLGYM_RESULT errors=534 total=2000",
+updown_counter,rtl/updown_counter.sv,7c121cd0d4,const_off_by_one,off_by_one,15,8'd1 -> 8'd2,killed,T1,tests,53,1750,,,,"MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=15 q got=d4 exp=d3
+MISMATCH cyc=29 q got=00 exp=ff
+MISMATCH cyc=29 tc got=0 exp=1
+MISMATCH cyc=30 q got=00 exp=ff
+MISMATCH cyc=31 q got=00 exp=ff
+MISMATCH cyc=40 q got=0a exp=09
+MISMATCH cyc=41 q got=09 exp=08
+RTLGYM_RESULT errors=53 total=200","MISMATCH cyc=1 q got=01 exp=00
+MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=33 q got=6e exp=6d
+MISMATCH cyc=40 q got=cb exp=ca
+MISMATCH cyc=41 q got=cd exp=cb
+MISMATCH cyc=42 q got=cd exp=cb
+MISMATCH cyc=43 q got=cd exp=cb
+MISMATCH cyc=44 q got=cd exp=cb
+RTLGYM_RESULT errors=450 total=2000",
+updown_counter,rtl/updown_counter.sv,c5ea1e4db8,const_off_by_one,off_by_one,15,8'd1 -> 8'd0,killed,T1,tests,54,1758,,,,"MISMATCH cyc=2 q got=ff exp=00
+MISMATCH cyc=2 tc got=1 exp=0
+MISMATCH cyc=15 q got=d2 exp=d3
+MISMATCH cyc=29 q got=fe exp=ff
+MISMATCH cyc=29 tc got=0 exp=1
+MISMATCH cyc=30 q got=fe exp=ff
+MISMATCH cyc=31 q got=fe exp=ff
+MISMATCH cyc=40 q got=08 exp=09
+RTLGYM_RESULT errors=54 total=200","MISMATCH cyc=1 q got=ff exp=00
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=2 q got=ff exp=00
+MISMATCH cyc=33 q got=6c exp=6d
+MISMATCH cyc=40 q got=c9 exp=ca
+MISMATCH cyc=41 q got=c9 exp=cb
+MISMATCH cyc=42 q got=c9 exp=cb
+MISMATCH cyc=43 q got=c9 exp=cb
+RTLGYM_RESULT errors=454 total=2000",
+updown_counter,rtl/updown_counter.sv,1e68d3ea18,const_off_by_one,off_by_one,15,8'd1 -> 8'd2,killed,T1,tests,41,1781,,,,"MISMATCH cyc=1 q got=fe exp=ff
+MISMATCH cyc=2 q got=ff exp=00
+MISMATCH cyc=2 tc got=1 exp=0
+MISMATCH cyc=41 q got=07 exp=08
+MISMATCH cyc=48 q got=cd exp=ce
+MISMATCH cyc=49 q got=cd exp=ce
+MISMATCH cyc=50 q got=cd exp=ce
+MISMATCH cyc=51 q got=cd exp=ce
+RTLGYM_RESULT errors=41 total=200","MISMATCH cyc=0 q got=fe exp=ff
+MISMATCH cyc=1 q got=ff exp=00
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=2 q got=ff exp=00
+MISMATCH cyc=18 q got=88 exp=89
+MISMATCH cyc=19 q got=86 exp=88
+MISMATCH cyc=53 q got=4d exp=4e
+MISMATCH cyc=54 q got=4b exp=4d
+RTLGYM_RESULT errors=458 total=2000",
+updown_counter,rtl/updown_counter.sv,d102e9f822,const_off_by_one,off_by_one,15,8'd1 -> 8'd0,killed,T1,tests,43,1786,,,,"MISMATCH cyc=1 q got=00 exp=ff
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=41 q got=09 exp=08
+MISMATCH cyc=48 q got=cf exp=ce
+MISMATCH cyc=49 q got=cf exp=ce
+MISMATCH cyc=50 q got=cf exp=ce
+MISMATCH cyc=51 q got=cf exp=ce
+RTLGYM_RESULT errors=43 total=200","MISMATCH cyc=0 q got=00 exp=ff
+MISMATCH cyc=0 tc got=1 exp=0
+MISMATCH cyc=1 q got=01 exp=00
+MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=18 q got=8a exp=89
+MISMATCH cyc=19 q got=8a exp=88
+MISMATCH cyc=53 q got=4f exp=4e
+MISMATCH cyc=54 q got=4f exp=4d
+RTLGYM_RESULT errors=459 total=2000",
+updown_counter,rtl/updown_counter.sv,80a7ca1d16,const_off_by_one,off_by_one,17,8'hFF -> 8'hfe,killed,T1,tests,1,14,,,,"MISMATCH cyc=29 tc got=0 exp=1
+RTLGYM_RESULT errors=1 total=200","MISMATCH cyc=284 tc got=0 exp=1
+MISMATCH cyc=285 tc got=0 exp=1
+MISMATCH cyc=1190 tc got=1 exp=0
+RTLGYM_RESULT errors=3 total=2000",
+updown_counter,rtl/updown_counter.sv,d636cbae23,const_off_by_one,off_by_one,17,8'h00 -> 8'h1,killed,T2,tests,0,20,,,,,"MISMATCH cyc=732 tc got=0 exp=1
+MISMATCH cyc=1206 tc got=0 exp=1
+RTLGYM_RESULT errors=2 total=2000",
+updown_counter,rtl/updown_counter.sv,e13a96bed5,invert_cond,inverted_condition,13,if (!rst_n) -> if (!(...)),killed,T1,tests,245,9936,,,,"MISMATCH cyc=1 q got=00 exp=ff
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=3 q got=00 exp=d1
+MISMATCH cyc=4 q got=00 exp=a9
+MISMATCH cyc=5 q got=00 exp=a7
+MISMATCH cyc=6 q got=00 exp=a7
+MISMATCH cyc=7 q got=00 exp=67
+MISMATCH cyc=7 tc got=1 exp=0
+RTLGYM_RESULT errors=245 total=200","MISMATCH cyc=0 q got=00 exp=ff
+MISMATCH cyc=0 tc got=1 exp=0
+MISMATCH cyc=3 q got=00 exp=55
+MISMATCH cyc=4 q got=00 exp=55
+MISMATCH cyc=4 tc got=1 exp=0
+MISMATCH cyc=5 q got=00 exp=f8
+MISMATCH cyc=5 tc got=1 exp=0
+MISMATCH cyc=6 q got=00 exp=65
+RTLGYM_RESULT errors=2528 total=2000",
+updown_counter,rtl/updown_counter.sv,1a1e6d0bcb,invert_cond,inverted_condition,14,if (load) -> if (!(...)),killed,T1,tests,180,7347,,,,"MISMATCH cyc=1 q got=7e exp=ff
+MISMATCH cyc=2 q got=7e exp=00
+MISMATCH cyc=3 q got=7e exp=d1
+MISMATCH cyc=4 q got=7e exp=a9
+MISMATCH cyc=5 q got=7e exp=a7
+MISMATCH cyc=7 q got=a6 exp=67
+MISMATCH cyc=8 q got=a7 exp=67
+MISMATCH cyc=9 q got=a8 exp=bf
+RTLGYM_RESULT errors=180 total=200","MISMATCH cyc=0 q got=2c exp=ff
+MISMATCH cyc=1 q got=2c exp=00
+MISMATCH cyc=2 q got=55 exp=00
+MISMATCH cyc=3 q got=56 exp=55
+MISMATCH cyc=5 q got=54 exp=f8
+MISMATCH cyc=6 q got=53 exp=65
+MISMATCH cyc=7 q got=52 exp=45
+MISMATCH cyc=8 q got=51 exp=a4
+RTLGYM_RESULT errors=1852 total=2000",
+updown_counter,rtl/updown_counter.sv,a9933161bd,invert_cond,inverted_condition,15,if (en) -> if (!(...)),killed,T1,tests,86,3337,,,,"MISMATCH cyc=0 q got=fe exp=00
+MISMATCH cyc=1 q got=fe exp=ff
+MISMATCH cyc=2 q got=fe exp=00
+MISMATCH cyc=6 q got=a6 exp=a7
+MISMATCH cyc=12 q got=d3 exp=d2
+MISMATCH cyc=13 q got=d4 exp=d2
+MISMATCH cyc=14 q got=d3 exp=d2
+MISMATCH cyc=18 q got=a4 exp=a3
+RTLGYM_RESULT errors=86 total=200","MISMATCH cyc=1 q got=ff exp=00
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=10 q got=a3 exp=a4
+MISMATCH cyc=12 q got=a5 exp=a4
+MISMATCH cyc=13 q got=a6 exp=a4
+MISMATCH cyc=14 q got=a5 exp=a4
+MISMATCH cyc=18 q got=8a exp=89
+MISMATCH cyc=19 q got=8a exp=88
+RTLGYM_RESULT errors=815 total=2000",
+updown_counter,rtl/updown_counter.sv,8e286c611c,wrong_reset,reset,13,reset value 8'd0 -> 8'd1,killed,T1,tests,8,60,,,,"MISMATCH cyc=0 q got=01 exp=00
+MISMATCH cyc=1 q got=00 exp=ff
+MISMATCH cyc=1 tc got=1 exp=0
+MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=147 q got=01 exp=00
+MISMATCH cyc=148 q got=00 exp=ff
+MISMATCH cyc=148 tc got=1 exp=0
+MISMATCH cyc=149 q got=ff exp=fe
+RTLGYM_RESULT errors=8 total=200","MISMATCH cyc=0 q got=00 exp=ff
+MISMATCH cyc=0 tc got=1 exp=0
+MISMATCH cyc=1 q got=01 exp=00
+MISMATCH cyc=2 q got=01 exp=00
+MISMATCH cyc=1206 q got=01 exp=00
+MISMATCH cyc=1206 tc got=0 exp=1
+MISMATCH cyc=1583 q got=01 exp=00
+MISMATCH cyc=1817 q got=01 exp=00
+RTLGYM_RESULT errors=12 total=2000",

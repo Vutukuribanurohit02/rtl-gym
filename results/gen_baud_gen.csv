@@ -1,0 +1,114 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+baud_gen,rtl/baud_gen.sv,e09ad6bf62,arith_swap,operator,16,- -> +,killed,T1,tests,1,2,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=300","MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,2c35d47d47,arith_swap,operator,20,+ -> -,killed,T1,tests,149,4484,,,,"MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=8 baud_tick got=1 exp=0
+MISMATCH cyc=10 baud_tick got=1 exp=0
+MISMATCH cyc=12 baud_tick got=1 exp=0
+MISMATCH cyc=14 baud_tick got=1 exp=0
+MISMATCH cyc=16 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=149 total=300","MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+MISMATCH cyc=9 baud_tick got=1 exp=0
+MISMATCH cyc=11 baud_tick got=1 exp=0
+MISMATCH cyc=13 baud_tick got=1 exp=0
+MISMATCH cyc=15 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=1494 total=3000",
+baud_gen,rtl/baud_gen.sv,f85064f31f,rel_swap,compare,10,== -> !=,killed,T1,tests,300,8971,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=300 total=300","MISMATCH cyc=0 baud_tick got=1 exp=0
+MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=2990 total=3000",
+baud_gen,rtl/baud_gen.sv,6b5ce9e2fe,rel_swap,compare,16,>= -> >,killed,T2,tests,0,1,,,,,"MISMATCH cyc=1 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,b45956d59c,const_off_by_one,off_by_one,10,16'h0 -> 16'h1,killed,T1,tests,1,3,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=300","MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,d0d74b5011,const_off_by_one,off_by_one,10,16'h1 -> 16'h2,killed,T2,tests,0,1,,,,,"MISMATCH cyc=1 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,3c49478d9f,const_off_by_one,off_by_one,10,16'h1 -> 16'h0,killed,T1,tests,1,3,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=300","MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,c6f88805f0,const_off_by_one,off_by_one,16,1'b1 -> 1'b0,killed,T2,tests,0,1,,,,,"MISMATCH cyc=1 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=3000",
+baud_gen,rtl/baud_gen.sv,75384c1d36,const_off_by_one,off_by_one,17,16'h0 -> 16'h1,survived,,,0,0,False,,,,,
+baud_gen,rtl/baud_gen.sv,0027b2fc8d,const_off_by_one,off_by_one,18,1'b1 -> 1'b0,killed,T1,tests,1,19,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=300","MISMATCH cyc=347 baud_tick got=0 exp=1
+MISMATCH cyc=711 baud_tick got=0 exp=1
+MISMATCH cyc=1194 baud_tick got=0 exp=1
+MISMATCH cyc=1764 baud_tick got=0 exp=1
+MISMATCH cyc=1956 baud_tick got=0 exp=1
+MISMATCH cyc=2431 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=6 total=3000",
+baud_gen,rtl/baud_gen.sv,893e4d1c2b,const_off_by_one,off_by_one,20,1'b1 -> 1'b0,killed,T2,tests,0,16,,,,,"MISMATCH cyc=347 baud_tick got=0 exp=1
+MISMATCH cyc=711 baud_tick got=0 exp=1
+MISMATCH cyc=1194 baud_tick got=0 exp=1
+MISMATCH cyc=1764 baud_tick got=0 exp=1
+MISMATCH cyc=1956 baud_tick got=0 exp=1
+MISMATCH cyc=2431 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=6 total=3000",
+baud_gen,rtl/baud_gen.sv,7b3450a6fc,const_off_by_one,off_by_one,21,1'b0 -> 1'b1,killed,T1,tests,299,8968,,,,"MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+MISMATCH cyc=8 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=299 total=300","MISMATCH cyc=0 baud_tick got=1 exp=0
+MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=2990 total=3000",
+baud_gen,rtl/baud_gen.sv,8bb47f5ca7,invert_cond,inverted_condition,13,if (!rst_n) -> if (!(...)),killed,T1,tests,1,19,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=1 total=300","MISMATCH cyc=347 baud_tick got=0 exp=1
+MISMATCH cyc=711 baud_tick got=0 exp=1
+MISMATCH cyc=1194 baud_tick got=0 exp=1
+MISMATCH cyc=1764 baud_tick got=0 exp=1
+MISMATCH cyc=1956 baud_tick got=0 exp=1
+MISMATCH cyc=2431 baud_tick got=0 exp=1
+RTLGYM_RESULT errors=6 total=3000",
+baud_gen,rtl/baud_gen.sv,062cd0c0a5,invert_cond,inverted_condition,16,if (counter >= div_eff - 1'b1) -> if (!(...)),killed,T1,tests,300,8971,,,,"MISMATCH cyc=0 baud_tick got=0 exp=1
+MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=300 total=300","MISMATCH cyc=0 baud_tick got=1 exp=0
+MISMATCH cyc=1 baud_tick got=1 exp=0
+MISMATCH cyc=2 baud_tick got=1 exp=0
+MISMATCH cyc=3 baud_tick got=1 exp=0
+MISMATCH cyc=4 baud_tick got=1 exp=0
+MISMATCH cyc=5 baud_tick got=1 exp=0
+MISMATCH cyc=6 baud_tick got=1 exp=0
+MISMATCH cyc=7 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=2990 total=3000",
+baud_gen,rtl/baud_gen.sv,5825c616ae,wrong_reset,reset,14,reset value 16'h0 -> 16'h1,survived,,,0,0,False,,,,,
+baud_gen,rtl/baud_gen.sv,0f95c5d125,wrong_reset,reset,15,reset value 1'b0 -> 1'b1,killed,T2,tests,0,13,,,,,"MISMATCH cyc=871 baud_tick got=1 exp=0
+MISMATCH cyc=1512 baud_tick got=1 exp=0
+MISMATCH cyc=2144 baud_tick got=1 exp=0
+MISMATCH cyc=2754 baud_tick got=1 exp=0
+RTLGYM_RESULT errors=4 total=3000",

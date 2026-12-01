@@ -1,0 +1,274 @@
+{"id": "rv32i_cpu:4025ae6e12", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 35, \"fix\": \"ALU_SUB:  result = a - b;\"}"}
+{"id": "rv32i_cpu:3570718a8a", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 45, \"fix\": \"imm = {{19{instr[31]}}, instr[31], instr[7], instr[30:25], instr[11:8], 1'b0};\"}"}
+{"id": "rv32i_cpu:a643ad2814", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:49c5856ce0", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 24, \"fix\": \"assign rs1_data = (rs1_addr == 5'd0) ? 32'd0 : regs[rs1_addr];\"}"}
+{"id": "rv32i_cpu:ba4b8799b7", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 41, \"fix\": \"imm = {{20{instr[31]}}, instr[31:25], instr[11:7]};\"}"}
+{"id": "rv32i_cpu:a2c473a0eb", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 22, \"fix\": \"OP_AUIPC  = 7'b0010111,\"}"}
+{"id": "rv32i_cpu:120402533c", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 81, \"fix\": \"3'b001: alu_op = ALU_SLL;   // SLLI\"}"}
+{"id": "rv32i_cpu:c3fb132a37", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 68, \"fix\": \"assign pc_plus4 = pc + 32'd4;\"}"}
+{"id": "rv32i_cpu:5501fe6e66", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 215, \"fix\": \"else if (is_auipc)  rd_data = pc + imm;\"}"}
+{"id": "rv32i_cpu:624aed876d", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 25, \"fix\": \"assign rs2_data = (rs2_addr == 5'd0) ? 32'd0 : regs[rs2_addr];\"}"}
+{"id": "rv32i_cpu:0b210d9f08", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:c749113203", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 45, \"fix\": \"imm = {{19{instr[31]}}, instr[31], instr[7], instr[30:25], instr[11:8], 1'b0};\"}"}
+{"id": "rv32i_cpu:690d9e578f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 28, \"fix\": \"OP_IMM    = 7'b0010011,\"}"}
+{"id": "rv32i_cpu:cfe644dd47", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 49, \"fix\": \"is_lui     = 1'b0;\"}"}
+{"id": "rv32i_cpu:bd84accb4e", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 49, \"fix\": \"imm = {instr[31:12], 12'b0};\"}"}
+{"id": "rv32i_cpu:7377647826", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_SLT:  result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};\"}"}
+{"id": "rv32i_cpu:34a676da3d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 41, \"fix\": \"ALU_SLL:  result = a << shamt;\"}"}
+{"id": "rv32i_cpu:6aaefcbe9c", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 16, \"fix\": \"assign funct3 = instr[14:12];\"}"}
+{"id": "rv32i_cpu:4a79425043", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 181, \"fix\": \"3'b001: begin\"}"}
+{"id": "rv32i_cpu:f520ed88f5", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_SLT:  result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};\"}"}
+{"id": "rv32i_cpu:ef17e6c647", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 186, \"fix\": \"data_wstrb = 4'b1111;\"}"}
+{"id": "rv32i_cpu:389937c933", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 24, \"fix\": \"OP_AUIPC  = 7'b0010111,\"}"}
+{"id": "rv32i_cpu:b1f0d22223", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 80, \"fix\": \"3'b111: alu_op = ALU_AND;   // ANDI\"}"}
+{"id": "rv32i_cpu:7a933e97cf", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 15, \"fix\": \"assign rd     = instr[11:7];\"}"}
+{"id": "rv32i_cpu:c18cf65d5e", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:4689da3566", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 203, \"fix\": \"3'b001:  load_ext = {{16{ld_h[15]}}, ld_h};   // LH\"}"}
+{"id": "rv32i_cpu:6eab7b732e", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 31, \"fix\": \"regs[i] <= 32'd0;\"}"}
+{"id": "rv32i_cpu:ff991dbbc9", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 61, \"fix\": \"4'b0_011: alu_op = ALU_SLTU;\"}"}
+{"id": "rv32i_cpu:0f183be121", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 79, \"fix\": \"3'b110: alu_op = ALU_OR;    // ORI\"}"}
+{"id": "rv32i_cpu:ef6727e200", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 143, \"fix\": \"assign jalr_target   = (rs1_data + imm) & 32'hFFFFFFFE;  // clear LSB per spec\"}"}
+{"id": "rv32i_cpu:9d83492945", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 178, \"fix\": \"data_wstrb = 4'b0001 << byte_off;\"}"}
+{"id": "rv32i_cpu:93a2ba8a8f", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 53, \"fix\": \"imm = {{11{instr[31]}}, instr[31], instr[19:12], instr[20], instr[30:21], 1'b0};\"}"}
+{"id": "rv32i_cpu:1d430682ab", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 132, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:530ffaef39", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 64, \"fix\": \"4'b1_101: alu_op = ALU_SRA;\"}"}
+{"id": "rv32i_cpu:ce6ac61f74", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 106, \"fix\": \"3'b100, 3'b101: alu_op = ALU_SLT;   // BLT/BGE\"}"}
+{"id": "rv32i_cpu:cec863d222", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 26, \"fix\": \"ALU_SRA  = 4'b1001;  // shift right arithmetic (sign-extend)\"}"}
+{"id": "rv32i_cpu:32c88fb156", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:9e9f37b0a0", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 106, \"fix\": \"3'b100, 3'b101: alu_op = ALU_SLT;   // BLT/BGE\"}"}
+{"id": "rv32i_cpu:5cb9552af8", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 205, \"fix\": \"3'b100:  load_ext = {24'b0, ld_b};            // LBU\"}"}
+{"id": "rv32i_cpu:02aa6e9ebc", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 65, \"fix\": \"4'b0_110: alu_op = ALU_OR;\"}"}
+{"id": "rv32i_cpu:7bdd3c08bd", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 175, \"fix\": \"if (mem_write && !trap) begin\"}"}
+{"id": "rv32i_cpu:c0eb0b564f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 26, \"fix\": \"ALU_SRA  = 4'b1001;  // shift right arithmetic (sign-extend)\"}"}
+{"id": "rv32i_cpu:ba12f13141", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 216, \"fix\": \"else if (jump)      rd_data = pc_plus4;         // JAL/JALR: link register\"}"}
+{"id": "rv32i_cpu:97de6a64a0", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:f6f2060877", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 205, \"fix\": \"3'b100:  load_ext = {24'b0, ld_b};            // LBU\"}"}
+{"id": "rv32i_cpu:dcfcfecdec", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:07a9875f42", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 106, \"fix\": \"3'b100, 3'b101: alu_op = ALU_SLT;   // BLT/BGE\"}"}
+{"id": "rv32i_cpu:54459c9c5f", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 17, \"fix\": \"assign rs1    = instr[19:15];\"}"}
+{"id": "rv32i_cpu:57ae15564b", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 18, \"fix\": \"ALU_SUB  = 4'b0001,\"}"}
+{"id": "rv32i_cpu:3de69bcdbb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 25, \"fix\": \"ALU_SRL  = 4'b1000,  // shift right logical (zero-fill)\"}"}
+{"id": "rv32i_cpu:3a41214ea2", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 156, \"fix\": \"assign trap_insn_addr = (jump || branch) && (pc_next[1:0] != 2'b00);\"}"}
+{"id": "rv32i_cpu:f6f527d927", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 29, \"fix\": \"OP_STORE  = 7'b0100011,\"}"}
+{"id": "rv32i_cpu:6a43a85bc8", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 27, \"fix\": \"OP_BRANCH = 7'b1100011,\"}"}
+{"id": "rv32i_cpu:89bdd847fa", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 24, \"fix\": \"ALU_SLL  = 4'b0111,  // shift left logical\"}"}
+{"id": "rv32i_cpu:5b5903cab8", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 68, \"fix\": \"assign pc_plus4 = pc + 32'd4;\"}"}
+{"id": "rv32i_cpu:f24a4ac955", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b1000, ALU_SRA  = 4'b1001;\"}"}
+{"id": "rv32i_cpu:81b48ed305", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 18, \"fix\": \"assign rs2    = instr[24:20];\"}"}
+{"id": "rv32i_cpu:6130e93903", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 107, \"fix\": \"3'b110, 3'b111: alu_op = ALU_SLTU;  // BLTU/BGEU\"}"}
+{"id": "rv32i_cpu:c12b9ac798", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 24, \"fix\": \"OP_AUIPC  = 7'b0010111,\"}"}
+{"id": "rv32i_cpu:7fb2012e16", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 215, \"fix\": \"else if (is_auipc)  rd_data = pc + imm;\"}"}
+{"id": "rv32i_cpu:b2365c6d85", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 107, \"fix\": \"3'b110, 3'b111: alu_op = ALU_SLTU;  // BLTU/BGEU\"}"}
+{"id": "rv32i_cpu:6b8343dd7d", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 162, \"fix\": \"(funct3 == 3'b010) ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:a3537060da", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 206, \"fix\": \"3'b101:  load_ext = {16'b0, ld_h};            // LHU\"}"}
+{"id": "rv32i_cpu:d266cef3ad", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 205, \"fix\": \"3'b100:  load_ext = {24'b0, ld_b};            // LBU\"}"}
+{"id": "rv32i_cpu:1882729264", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 28, \"fix\": \"OP_LOAD   = 7'b0000011,\"}"}
+{"id": "rv32i_cpu:576897924b", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 98, \"fix\": \"mem_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:b5bd155584", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 23, \"fix\": \"OP_JAL    = 7'b1101111,\"}"}
+{"id": "rv32i_cpu:937daafb7b", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:427cb42257", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 77, \"fix\": \"3'b011: alu_op = ALU_SLTU;  // SLTIU\"}"}
+{"id": "rv32i_cpu:dff0494c38", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 214, \"fix\": \"if (is_lui)         rd_data = imm;\"}"}
+{"id": "rv32i_cpu:ad50823cc1", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 41, \"fix\": \"imm = {{20{instr[31]}}, instr[31:25], instr[11:7]};\"}"}
+{"id": "rv32i_cpu:db5c86491d", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 161, \"fix\": \"(funct3 == 3'b001) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:67f68f52d5", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 178, \"fix\": \"data_wstrb = 4'b0001 << byte_off;\"}"}
+{"id": "rv32i_cpu:a970eda202", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 109, \"fix\": \".we(reg_write && !trap), .rd_addr(rd_addr), .rd_data(rd_data)\"}"}
+{"id": "rv32i_cpu:c2605b1796", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 28, \"fix\": \"OP_IMM    = 7'b0010011,\"}"}
+{"id": "rv32i_cpu:02a5754557", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 38, \"fix\": \"ALU_XOR:  result = a ^ b;\"}"}
+{"id": "rv32i_cpu:d39d9c3e84", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 25, \"fix\": \"OP_JAL    = 7'b1101111,\"}"}
+{"id": "rv32i_cpu:5f4722fdb8", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 27, \"fix\": \"OP_BRANCH = 7'b1100011,\"}"}
+{"id": "rv32i_cpu:359bda00de", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:2ac9a08e55", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 92, \"fix\": \"mem_to_reg = 1'b1;\"}"}
+{"id": "rv32i_cpu:57589216b8", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 162, \"fix\": \"(funct3 == 3'b010) ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:4cae0bcf96", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 37, \"fix\": \"imm = {{20{instr[31]}}, instr[31:20]};\"}"}
+{"id": "rv32i_cpu:b8ed7b1c2a", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 177, \"fix\": \"3'b000: begin\"}"}
+{"id": "rv32i_cpu:3362ae5d0c", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 25, \"fix\": \"OP_BRANCH = 7'b1100011,\"}"}
+{"id": "rv32i_cpu:42f924ce8f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 50, \"fix\": \"is_auipc   = 1'b0;\"}"}
+{"id": "rv32i_cpu:2e23326f0d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 23, \"fix\": \"ALU_SLTU = 4'b0110,  // set less than, unsigned\"}"}
+{"id": "rv32i_cpu:bd118e4e39", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 126, \"fix\": \"branch_taken = 1'b0;\"}"}
+{"id": "rv32i_cpu:974b5f8400", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 106, \"fix\": \"3'b100, 3'b101: alu_op = ALU_SLT;   // BLT/BGE\"}"}
+{"id": "rv32i_cpu:50c877de29", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 40, \"fix\": \"ALU_SLTU: result = {{(WIDTH-1){1'b0}}, (a < b)};\"}"}
+{"id": "rv32i_cpu:5590c67ff1", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 23, \"fix\": \"OP_JAL    = 7'b1101111,\"}"}
+{"id": "rv32i_cpu:48a338e309", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 53, \"fix\": \"imm = {{11{instr[31]}}, instr[31], instr[19:12], instr[20], instr[30:21], 1'b0};\"}"}
+{"id": "rv32i_cpu:3662bd4beb", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 68, \"fix\": \"assign pc_plus4 = pc + 32'd4;\"}"}
+{"id": "rv32i_cpu:8a796e3263", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 130, \"fix\": \"3'b001: branch_taken = (alu_result != 32'b0);   // BNE (sub!=0)\"}"}
+{"id": "rv32i_cpu:f45aa0d1eb", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 27, \"fix\": \"OP_STORE  = 7'b0100011,\"}"}
+{"id": "rv32i_cpu:96682ae90d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 42, \"fix\": \"ALU_SRL:  result = a >> shamt;\"}"}
+{"id": "rv32i_cpu:5e80bfee3f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:9deb390224", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 22, \"fix\": \"ALU_SLT  = 4'b0101,  // set less than, signed\"}"}
+{"id": "rv32i_cpu:8f0ea65008", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 123, \"fix\": \"jalr      = 1'b1;\"}"}
+{"id": "rv32i_cpu:defa5fe6ee", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b1000, ALU_SRA  = 4'b1001;\"}"}
+{"id": "rv32i_cpu:26cceb23dd", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 127, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:0555729798", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 130, \"fix\": \"3'b001: branch_taken = (alu_result != 32'b0);   // BNE (sub!=0)\"}"}
+{"id": "rv32i_cpu:5f69e4a862", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 129, \"fix\": \"3'b000: branch_taken = (alu_result == 32'b0);   // BEQ (sub==0)\"}"}
+{"id": "rv32i_cpu:f9b9b8fe15", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 36, \"fix\": \"ALU_AND:  result = a & b;\"}"}
+{"id": "rv32i_cpu:1a646db855", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 25, \"fix\": \"assign rs2_data = (rs2_addr == 5'd0) ? 32'd0 : regs[rs2_addr];\"}"}
+{"id": "rv32i_cpu:7f71ca028e", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 130, \"fix\": \"3'b001: branch_taken = (alu_result != 32'b0);   // BNE (sub!=0)\"}"}
+{"id": "rv32i_cpu:f0b13702c4", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_SLT:  result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};\"}"}
+{"id": "rv32i_cpu:3d1ed17357", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 43, \"fix\": \"mem_read   = 1'b0;\"}"}
+{"id": "rv32i_cpu:cfb5849dad", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 114, \"fix\": \"jump      = 1'b1;\"}"}
+{"id": "rv32i_cpu:c0553fc3bc", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 60, \"fix\": \"4'b0_010: alu_op = ALU_SLT;\"}"}
+{"id": "rv32i_cpu:664381f1b0", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 45, \"fix\": \"imm = {{19{instr[31]}}, instr[31], instr[7], instr[30:25], instr[11:8], 1'b0};\"}"}
+{"id": "rv32i_cpu:d0b052886e", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 58, \"fix\": \"4'b1_000: alu_op = ALU_SUB;\"}"}
+{"id": "rv32i_cpu:4f4c5d8c12", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 175, \"fix\": \"if (mem_write && !trap) begin\"}"}
+{"id": "rv32i_cpu:5ee23e65ae", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:61751c72ba", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 185, \"fix\": \"3'b010: begin\"}"}
+{"id": "rv32i_cpu:4e9bc9b2f2", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 21, \"fix\": \"ALU_XOR  = 4'b0100,\"}"}
+{"id": "rv32i_cpu:1eaebe4945", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 182, \"fix\": \"data_wstrb = 4'b0011 << byte_off;\"}"}
+{"id": "rv32i_cpu:10f57aa97c", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 62, \"fix\": \"4'b0_100: alu_op = ALU_XOR;\"}"}
+{"id": "rv32i_cpu:1713839204", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 132, \"fix\": \"3'b101: branch_taken = ~alu_result[0];          // BGE  (!slt)\"}"}
+{"id": "rv32i_cpu:2be8bc8e63", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 102, \"fix\": \"alu_src_b = 1'b0;\"}"}
+{"id": "rv32i_cpu:d8ff53fc01", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 27, \"fix\": \"OP_STORE  = 7'b0100011,\"}"}
+{"id": "rv32i_cpu:7310e8497d", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 147, \"fix\": \"pc_next = jalr ? jalr_target : (pc + imm);\"}"}
+{"id": "rv32i_cpu:4fa7635ba9", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 29, \"fix\": \"OP_STORE  = 7'b0100011,\"}"}
+{"id": "rv32i_cpu:d60d938d08", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 54, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:76af94df7b", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 47, \"fix\": \"jump       = 1'b0;\"}"}
+{"id": "rv32i_cpu:ed28f3ebe7", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 128, \"fix\": \"is_lui    = 1'b1;\"}"}
+{"id": "rv32i_cpu:bf5439f6c5", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 148, \"fix\": \"else if (branch_taken)\"}"}
+{"id": "rv32i_cpu:07a51169de", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:9041b299a8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 40, \"fix\": \"ALU_SLTU: result = {{(WIDTH-1){1'b0}}, (a < b)};\"}"}
+{"id": "rv32i_cpu:754f41d20f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 65, \"fix\": \"4'b0_110: alu_op = ALU_OR;\"}"}
+{"id": "rv32i_cpu:30be77c3a9", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 40, \"fix\": \"ALU_SLTU: result = {{(WIDTH-1){1'b0}}, (a < b)};\"}"}
+{"id": "rv32i_cpu:f0cfb5e0ec", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 182, \"fix\": \"data_wstrb = 4'b0011 << byte_off;\"}"}
+{"id": "rv32i_cpu:6c8b459b6a", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 134, \"fix\": \"3'b111: branch_taken = ~alu_result[0];          // BGEU (!sltu)\"}"}
+{"id": "rv32i_cpu:ece302e878", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b1000, ALU_SRA  = 4'b1001;\"}"}
+{"id": "rv32i_cpu:19c195e3c6", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 75, \"fix\": \"3'b000: alu_op = ALU_ADD;   // ADDI\"}"}
+{"id": "rv32i_cpu:979d7cdd98", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 37, \"fix\": \"imm = {{20{instr[31]}}, instr[31:20]};\"}"}
+{"id": "rv32i_cpu:8b7b586fe8", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:73a5f74d61", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 203, \"fix\": \"3'b001:  load_ext = {{16{ld_h[15]}}, ld_h};   // LH\"}"}
+{"id": "rv32i_cpu:9474fe6f58", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 206, \"fix\": \"3'b101:  load_ext = {16'b0, ld_h};            // LHU\"}"}
+{"id": "rv32i_cpu:385f882700", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 30, \"fix\": \"OP_IMM    = 7'b0010011,\"}"}
+{"id": "rv32i_cpu:7cbd6c6ddb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 37, \"fix\": \"ALU_OR:   result = a | b;\"}"}
+{"id": "rv32i_cpu:8976811dec", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 169, \"fix\": \"assign byte_off  = alu_result[1:0];\"}"}
+{"id": "rv32i_cpu:4ed9cf5d71", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 115, \"fix\": \"jalr      = 1'b0;\"}"}
+{"id": "rv32i_cpu:43eab05170", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 29, \"fix\": \"if (!rst_n) begin\"}"}
+{"id": "rv32i_cpu:d7c86db02f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 59, \"fix\": \"4'b0_001: alu_op = ALU_SLL;\"}"}
+{"id": "rv32i_cpu:4cac5926de", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 23, \"fix\": \"ALU_SLTU = 4'b0110,  // set less than, unsigned\"}"}
+{"id": "rv32i_cpu:288b7c7fa1", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 131, \"fix\": \"3'b100: branch_taken = alu_result[0];           // BLT  (slt result)\"}"}
+{"id": "rv32i_cpu:f2e8bb9978", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 19, \"fix\": \"ALU_AND  = 4'b0010,\"}"}
+{"id": "rv32i_cpu:d7532ef938", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 29, \"fix\": \"OP_REG    = 7'b0110011;\"}"}
+{"id": "rv32i_cpu:e280e1c658", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 200, \"fix\": \"ld_h = byte_off[1] ? data_rdata[31:16] : data_rdata[15:0];\"}"}
+{"id": "rv32i_cpu:0265206df9", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 46, \"fix\": \"branch     = 1'b0;\"}"}
+{"id": "rv32i_cpu:334128f62b", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 89, \"fix\": \"alu_src_b  = 1'b1;\"}"}
+{"id": "rv32i_cpu:8fec89b189", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 78, \"fix\": \"3'b100: alu_op = ALU_XOR;   // XORI\"}"}
+{"id": "rv32i_cpu:cc3bd18d97", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b1000, ALU_SRA  = 4'b1001;\"}"}
+{"id": "rv32i_cpu:b6ed8dd7d9", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 131, \"fix\": \"3'b100: branch_taken = alu_result[0];           // BLT  (slt result)\"}"}
+{"id": "rv32i_cpu:205fa7b46f", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 23, \"fix\": \"OP_LUI    = 7'b0110111,\"}"}
+{"id": "rv32i_cpu:1d523767f1", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 25, \"fix\": \"OP_JAL    = 7'b1101111,\"}"}
+{"id": "rv32i_cpu:7d50857d2c", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 173, \"fix\": \"data_wstrb = 4'b0000;\"}"}
+{"id": "rv32i_cpu:04d89230b6", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 30, \"fix\": \"OP_IMM    = 7'b0010011,\"}"}
+{"id": "rv32i_cpu:53c8a8a036", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 64, \"fix\": \"4'b1_101: alu_op = ALU_SRA;\"}"}
+{"id": "rv32i_cpu:70f8ffdf0d", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:fcac5a9b2e", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 32, \"fix\": \"end else if (we && rd_addr != 5'd0) begin\"}"}
+{"id": "rv32i_cpu:60960194cd", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 158, \"fix\": \"(funct3 == 3'b001 || funct3 == 3'b101) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:f1c0fa47ad", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_SLT:  result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};\"}"}
+{"id": "rv32i_cpu:828e82fed4", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 14, \"fix\": \"assign opcode = instr[6:0];\"}"}
+{"id": "rv32i_cpu:8989ed811c", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 25, \"fix\": \"ALU_SRL  = 4'b1000,  // shift right logical (zero-fill)\"}"}
+{"id": "rv32i_cpu:57d564f638", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 20, \"fix\": \"ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:791babd0d0", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 17, \"fix\": \"ALU_ADD  = 4'b0000,\"}"}
+{"id": "rv32i_cpu:679ca4820f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 57, \"fix\": \"4'b0_000: alu_op = ALU_ADD;\"}"}
+{"id": "rv32i_cpu:b5470fd012", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 156, \"fix\": \"assign trap_insn_addr = (jump || branch) && (pc_next[1:0] != 2'b00);\"}"}
+{"id": "rv32i_cpu:0e31bf82a1", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 107, \"fix\": \"3'b110, 3'b111: alu_op = ALU_SLTU;  // BLTU/BGEU\"}"}
+{"id": "rv32i_cpu:9e885a6905", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 202, \"fix\": \"3'b000:  load_ext = {{24{ld_b[7]}},  ld_b};   // LB\"}"}
+{"id": "rv32i_cpu:b777b5d3fd", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 43, \"fix\": \"ALU_SRA:  result = $signed(a) >>> shamt;\"}"}
+{"id": "rv32i_cpu:25812089d5", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 119, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:968d2f6016", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 161, \"fix\": \"(funct3 == 3'b001) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:2867c9249d", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 41, \"fix\": \"imm = {{20{instr[31]}}, instr[31:25], instr[11:7]};\"}"}
+{"id": "rv32i_cpu:046f56701c", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 142, \"fix\": \"assign branch_target = pc + imm;\"}"}
+{"id": "rv32i_cpu:e63a3a26a3", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 158, \"fix\": \"(funct3 == 3'b001 || funct3 == 3'b101) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:45df9097ee", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 78, \"fix\": \"3'b100: alu_op = ALU_XOR;   // XORI\"}"}
+{"id": "rv32i_cpu:02455832f6", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 179, \"fix\": \"data_wdata = {24'b0, rs2_data[7:0]} << (8*byte_off);\"}"}
+{"id": "rv32i_cpu:4a915cc9af", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:50acbf3649", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 81, \"fix\": \"3'b001: alu_op = ALU_SLL;   // SLLI\"}"}
+{"id": "rv32i_cpu:fd524c3c7a", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 183, \"fix\": \"data_wdata = {16'b0, rs2_data[15:0]} << (8*byte_off);\"}"}
+{"id": "rv32i_cpu:bbee4da9ba", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 159, \"fix\": \"(funct3 == 3'b010)                     ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:8e3541dcb1", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 53, \"fix\": \"imm = {{11{instr[31]}}, instr[31], instr[19:12], instr[20], instr[30:21], 1'b0};\"}"}
+{"id": "rv32i_cpu:0a97c318b7", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 79, \"fix\": \"3'b110: alu_op = ALU_OR;    // ORI\"}"}
+{"id": "rv32i_cpu:fb42993940", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 32, \"fix\": \"end else if (we && rd_addr != 5'd0) begin\"}"}
+{"id": "rv32i_cpu:342c50f9c5", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 82, \"fix\": \"3'b101: alu_op = funct7[5] ? ALU_SRA : ALU_SRL;  // SRAI/SRLI\"}"}
+{"id": "rv32i_cpu:e8724205ec", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 168, \"fix\": \"assign data_addr = {alu_result[31:2], 2'b00};\"}"}
+{"id": "rv32i_cpu:05c600abbd", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 66, \"fix\": \"4'b0_111: alu_op = ALU_AND;\"}"}
+{"id": "rv32i_cpu:18ba726692", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 179, \"fix\": \"data_wdata = {24'b0, rs2_data[7:0]} << (8*byte_off);\"}"}
+{"id": "rv32i_cpu:8e20ec8d44", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 133, \"fix\": \"3'b110: branch_taken = alu_result[0];           // BLTU (sltu result)\"}"}
+{"id": "rv32i_cpu:874140e8e0", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 24, \"fix\": \"ALU_SLL  = 4'b0111,  // shift left logical\"}"}
+{"id": "rv32i_cpu:90a747ffdc", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 156, \"fix\": \"assign trap_insn_addr = (jump || branch) && (pc_next[1:0] != 2'b00);\"}"}
+{"id": "rv32i_cpu:d381c9c929", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 21, \"fix\": \"OP_LUI    = 7'b0110111,\"}"}
+{"id": "rv32i_cpu:f88c073544", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 162, \"fix\": \"(funct3 == 3'b010) ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:86e53e6941", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 22, \"fix\": \"OP_AUIPC  = 7'b0010111,\"}"}
+{"id": "rv32i_cpu:cd3c043eea", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 22, \"fix\": \"ALU_SLT  = 4'b0101,  // set less than, signed\"}"}
+{"id": "rv32i_cpu:7c82ca4aff", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 59, \"fix\": \"4'b0_001: alu_op = ALU_SLL;\"}"}
+{"id": "rv32i_cpu:607256f8e6", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 62, \"fix\": \"4'b0_100: alu_op = ALU_XOR;\"}"}
+{"id": "rv32i_cpu:003fb4017f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 24, \"fix\": \"OP_JALR   = 7'b1100111,\"}"}
+{"id": "rv32i_cpu:27cd8ba0b3", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 132, \"fix\": \"3'b101: branch_taken = ~alu_result[0];          // BGE  (!slt)\"}"}
+{"id": "rv32i_cpu:7228929ee2", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 132, \"fix\": \"3'b101: branch_taken = ~alu_result[0];          // BGE  (!slt)\"}"}
+{"id": "rv32i_cpu:f93d6dac13", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 45, \"fix\": \"mem_to_reg = 1'b0;\"}"}
+{"id": "rv32i_cpu:c913cd34c7", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 66, \"fix\": \"4'b0_111: alu_op = ALU_AND;\"}"}
+{"id": "rv32i_cpu:74c9132b87", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_SLT:  result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};\"}"}
+{"id": "rv32i_cpu:01cbe61cc2", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 26, \"fix\": \"OP_JALR   = 7'b1100111,\"}"}
+{"id": "rv32i_cpu:3394809404", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 23, \"fix\": \"OP_LUI    = 7'b0110111,\"}"}
+{"id": "rv32i_cpu:eea7e541d9", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 77, \"fix\": \"3'b011: alu_op = ALU_SLTU;  // SLTIU\"}"}
+{"id": "rv32i_cpu:91520fbca4", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 127, \"fix\": \"if (branch) begin\"}"}
+{"id": "rv32i_cpu:7892110a51", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 30, \"fix\": \"assign shamt = b[4:0];\"}"}
+{"id": "rv32i_cpu:f7bf5bdc60", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 133, \"fix\": \"is_auipc  = 1'b1;\"}"}
+{"id": "rv32i_cpu:441c0a53c5", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 25, \"fix\": \"OP_BRANCH = 7'b1100011,\"}"}
+{"id": "rv32i_cpu:7e2c36cd66", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 204, \"fix\": \"3'b010:  load_ext = data_rdata;               // LW\"}"}
+{"id": "rv32i_cpu:1bc5a72d1d", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 26, \"fix\": \"OP_JALR   = 7'b1100111,\"}"}
+{"id": "rv32i_cpu:df393a68e8", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 26, \"fix\": \"OP_LOAD   = 7'b0000011,\"}"}
+{"id": "rv32i_cpu:49b7202f26", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 130, \"fix\": \"3'b001: branch_taken = (alu_result != 32'b0);   // BNE (sub!=0)\"}"}
+{"id": "rv32i_cpu:43e30f6691", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 60, \"fix\": \"4'b0_010: alu_op = ALU_SLT;\"}"}
+{"id": "rv32i_cpu:a8176023c1", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 178, \"fix\": \"data_wstrb = 4'b0001 << byte_off;\"}"}
+{"id": "rv32i_cpu:f84c1adb89", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 34, \"fix\": \"ALU_ADD:  result = a + b;\"}"}
+{"id": "rv32i_cpu:6ce6b7e5dc", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 96, \"fix\": \"alu_src_b = 1'b1;\"}"}
+{"id": "rv32i_cpu:0d720859cb", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 113, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:067bc4c86d", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 182, \"fix\": \"data_wstrb = 4'b0011 << byte_off;\"}"}
+{"id": "rv32i_cpu:ce06d82f98", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 159, \"fix\": \"(funct3 == 3'b010)                     ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:2095a72ca2", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 24, \"fix\": \"assign rs1_data = (rs1_addr == 5'd0) ? 32'd0 : regs[rs1_addr];\"}"}
+{"id": "rv32i_cpu:554c704c61", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 35, \"fix\": \"ALU_XOR  = 4'b0100, ALU_SLT  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}"}
+{"id": "rv32i_cpu:b2b2bcb5d4", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 134, \"fix\": \"3'b111: branch_taken = ~alu_result[0];          // BGEU (!sltu)\"}"}
+{"id": "rv32i_cpu:89a3e9f225", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 24, \"fix\": \"assign rs1_data = (rs1_addr == 5'd0) ? 32'd0 : regs[rs1_addr];\"}"}
+{"id": "rv32i_cpu:f3abacf053", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 20, \"fix\": \"ALU_OR   = 4'b0011,\"}"}
+{"id": "rv32i_cpu:ebdf0b7efb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 37, \"fix\": \"ALU_OR:   result = a | b;\"}"}
+{"id": "rv32i_cpu:723b7f8716", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 72, \"fix\": \"reg_write = 1'b1;\"}"}
+{"id": "rv32i_cpu:7def0285eb", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 158, \"fix\": \"(funct3 == 3'b001 || funct3 == 3'b101) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:9fcc05be0a", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 43, \"fix\": \"ALU_SRA:  result = $signed(a) >>> shamt;\"}"}
+{"id": "rv32i_cpu:857cd741dd", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 28, \"fix\": \"OP_LOAD   = 7'b0000011,\"}"}
+{"id": "rv32i_cpu:cf87a00355", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 63, \"fix\": \"4'b0_101: alu_op = ALU_SRL;\"}"}
+{"id": "rv32i_cpu:b76abb79ab", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 129, \"fix\": \"3'b000: branch_taken = (alu_result == 32'b0);   // BEQ (sub==0)\"}"}
+{"id": "rv32i_cpu:cd5129a2bf", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 44, \"fix\": \"mem_write  = 1'b0;\"}"}
+{"id": "rv32i_cpu:e87973af60", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 58, \"fix\": \"4'b1_000: alu_op = ALU_SUB;\"}"}
+{"id": "rv32i_cpu:4af14f3c31", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 73, \"fix\": \"alu_src_b = 1'b1;\"}"}
+{"id": "rv32i_cpu:dfa7e9499e", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 49, \"fix\": \"imm = {instr[31:12], 12'b0};\"}"}
+{"id": "rv32i_cpu:3c156ef5f2", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 158, \"fix\": \"(funct3 == 3'b001 || funct3 == 3'b101) ? mem_vaddr[0] :\"}"}
+{"id": "rv32i_cpu:5a6ffee164", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 103, \"fix\": \"branch    = 1'b1;\"}"}
+{"id": "rv32i_cpu:65d95bcef9", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 88, \"fix\": \"reg_write  = 1'b1;\"}"}
+{"id": "rv32i_cpu:97d6bac4a6", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 24, \"fix\": \"OP_JALR   = 7'b1100111,\"}"}
+{"id": "rv32i_cpu:e1a3296df5", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 146, \"fix\": \"if (jump)\"}"}
+{"id": "rv32i_cpu:45f5bbb3b5", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 29, \"fix\": \"OP_REG    = 7'b0110011;\"}"}
+{"id": "rv32i_cpu:69d1cba45f", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 204, \"fix\": \"3'b010:  load_ext = data_rdata;               // LW\"}"}
+{"id": "rv32i_cpu:da1ac32741", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 76, \"fix\": \"3'b010: alu_op = ALU_SLT;   // SLTI\"}"}
+{"id": "rv32i_cpu:cdb2bc2898", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 55, \"fix\": \"alu_src_b = 1'b0;\"}"}
+{"id": "rv32i_cpu:47a76d2748", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 26, \"fix\": \"OP_LOAD   = 7'b0000011,\"}"}
+{"id": "rv32i_cpu:ce3224eb40", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 122, \"fix\": \"jump      = 1'b1;\"}"}
+{"id": "rv32i_cpu:d2d99838d1", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 200, \"fix\": \"ld_h = byte_off[1] ? data_rdata[31:16] : data_rdata[15:0];\"}"}
+{"id": "rv32i_cpu:0b75918830", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 133, \"fix\": \"3'b110: branch_taken = alu_result[0];           // BLTU (sltu result)\"}"}
+{"id": "rv32i_cpu:46e6e79754", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 18, \"fix\": \"ALU_SUB  = 4'b0001,\"}"}
+{"id": "rv32i_cpu:bce29b1b96", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 25, \"fix\": \"assign rs2_data = (rs2_addr == 5'd0) ? 32'd0 : regs[rs2_addr];\"}"}
+{"id": "rv32i_cpu:225be5814e", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 21, \"fix\": \"ALU_XOR  = 4'b0100,\"}"}
+{"id": "rv32i_cpu:691a1ceca9", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 91, \"fix\": \"mem_read   = 1'b1;\"}"}
+{"id": "rv32i_cpu:9a81f19cd5", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 21, \"fix\": \"OP_LUI    = 7'b0110111,\"}"}
+{"id": "rv32i_cpu:6d558db15f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 61, \"fix\": \"4'b0_011: alu_op = ALU_SLTU;\"}"}
+{"id": "rv32i_cpu:0469586bb4", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 41, \"fix\": \"imm = {{20{instr[31]}}, instr[31:25], instr[11:7]};\"}"}
+{"id": "rv32i_cpu:39fbf5c27d", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 217, \"fix\": \"else if (mem_to_reg) rd_data = mem_rdata;        // load\"}"}
+{"id": "rv32i_cpu:56934c897b", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 76, \"fix\": \"3'b010: alu_op = ALU_SLT;   // SLTI\"}"}
+{"id": "rv32i_cpu:f4a76dc874", "raw": "{\"file\": \"rtl/decoder.sv\", \"line\": 45, \"fix\": \"imm = {{19{instr[31]}}, instr[31], instr[7], instr[30:25], instr[11:8], 1'b0};\"}"}
+{"id": "rv32i_cpu:01101c9fb3", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 206, \"fix\": \"3'b101:  load_ext = {16'b0, ld_h};            // LHU\"}"}
+{"id": "rv32i_cpu:1d505d59a4", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 42, \"fix\": \"reg_write  = 1'b0;\"}"}
+{"id": "rv32i_cpu:827a3c668b", "raw": "{\"file\": \"rtl/regfile.sv\", \"line\": 32, \"fix\": \"end else if (we && rd_addr != 5'd0) begin\"}"}
+{"id": "rv32i_cpu:dbcd92ccce", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 181, \"fix\": \"3'b001: begin\"}"}
+{"id": "rv32i_cpu:cfeeb0433c", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 82, \"fix\": \"3'b101: alu_op = funct7[5] ? ALU_SRA : ALU_SRL;  // SRAI/SRLI\"}"}
+{"id": "rv32i_cpu:b445868b49", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 159, \"fix\": \"(funct3 == 3'b010)                     ? |mem_vaddr[1:0] : 1'b0);\"}"}
+{"id": "rv32i_cpu:9b9dbd1731", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 185, \"fix\": \"3'b010: begin\"}"}
+{"id": "rv32i_cpu:7cd8cedbbd", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 65, \"fix\": \"if (!rst_n) pc <= RESET_PC;\"}"}
+{"id": "rv32i_cpu:bd07f2cc3f", "raw": "{\"file\": \"rtl/control.sv\", \"line\": 63, \"fix\": \"4'b0_101: alu_op = ALU_SRL;\"}"}
+{"id": "rv32i_cpu:602869677c", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 19, \"fix\": \"ALU_AND  = 4'b0010,\"}"}
+{"id": "rv32i_cpu:e8722a01a0", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 183, \"fix\": \"data_wdata = {16'b0, rs2_data[15:0]} << (8*byte_off);\"}"}
+{"id": "rv32i_cpu:62bb8dbc90", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 143, \"fix\": \"assign jalr_target   = (rs1_data + imm) & 32'hFFFFFFFE;  // clear LSB per spec\"}"}

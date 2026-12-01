@@ -132,6 +132,17 @@ def main():
                 m = lambda k: sum(r[k] == "True" for r in x) / len(x)
                 out.append(f"| {dname} | {x[0]['method']} | {len(x)} | {x[0]['n_candidates']} | {m('top1'):.3f} | "
                            f"{m('top5'):.3f} | {m('file1'):.3f} |")
+    f = RES / "m4_summary.csv"
+    if f.exists():
+        rows = list(csv.DictReader(open(f)))
+        out += ["", "## M4: bug localization + repair, test design rv32i_cpu (unseen in training)", "",
+                "`repaired` = predicted line replacement applied and the design passes its hidden tests.", "",
+                "| Predictions | Split | n | parsed | file@1 | line@1 | exact fix | repaired |",
+                "|---|---|---|---|---|---|---|---|"]
+        for r in sorted(rows, key=lambda r: (r["predictions"].startswith("check_"), r["predictions"])):
+            label = r["predictions"] + (" (scorer check)" if r["predictions"].startswith("check_") else "")
+            out.append(f"| {label} | {r['split']} | {r['n']} | {r['parsed']} | {r['file1']} | {r['line1']} | "
+                       f"{r['exact_fix']} | {r['repaired']} |")
     (RES / "summary.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

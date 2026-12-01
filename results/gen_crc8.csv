@@ -1,0 +1,220 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+crc8,rtl/crc8.sv,596029862f,logic_swap,operator,12,^ -> |,killed,T1,tests,42,1478,,,,"MISMATCH cyc=2 crc got=84 exp=5f
+MISMATCH cyc=3 crc got=1a exp=80
+MISMATCH cyc=4 crc got=0f exp=b0
+MISMATCH cyc=5 crc got=0f exp=b0
+MISMATCH cyc=16 crc got=cb exp=55
+MISMATCH cyc=35 crc got=cc exp=82
+MISMATCH cyc=59 crc got=f3 exp=bb
+MISMATCH cyc=60 crc got=cb exp=ed
+RTLGYM_RESULT errors=42 total=200","MISMATCH cyc=13 crc got=21 exp=a8
+MISMATCH cyc=14 crc got=6e exp=d8
+MISMATCH cyc=15 crc got=7d exp=78
+MISMATCH cyc=16 crc got=7a exp=11
+MISMATCH cyc=17 crc got=61 exp=09
+MISMATCH cyc=18 crc got=c5 exp=1d
+MISMATCH cyc=19 crc got=5b exp=cf
+MISMATCH cyc=56 crc got=0c exp=10
+RTLGYM_RESULT errors=363 total=2000",
+crc8,rtl/crc8.sv,e81b43f436,logic_swap,operator,14,^ -> |,killed,T1,tests,72,2666,,,,"MISMATCH cyc=1 crc got=ff exp=64
+MISMATCH cyc=2 crc got=f7 exp=5f
+MISMATCH cyc=3 crc got=ff exp=80
+MISMATCH cyc=4 crc got=fe exp=b0
+MISMATCH cyc=5 crc got=fe exp=b0
+MISMATCH cyc=15 crc got=ff exp=76
+MISMATCH cyc=16 crc got=ff exp=55
+MISMATCH cyc=18 crc got=fc exp=b4
+RTLGYM_RESULT errors=72 total=200","MISMATCH cyc=12 crc got=bf exp=b8
+MISMATCH cyc=13 crc got=ff exp=a8
+MISMATCH cyc=14 crc got=ff exp=d8
+MISMATCH cyc=15 crc got=ff exp=78
+MISMATCH cyc=16 crc got=ff exp=11
+MISMATCH cyc=17 crc got=ff exp=09
+MISMATCH cyc=18 crc got=ff exp=1d
+MISMATCH cyc=19 crc got=ff exp=cf
+RTLGYM_RESULT errors=666 total=2000",
+crc8,rtl/crc8.sv,7aafc9b156,shift_swap,shift,14,<< -> >>,killed,T1,tests,75,2730,,,,"MISMATCH cyc=1 crc got=ce exp=64
+MISMATCH cyc=2 crc got=00 exp=5f
+MISMATCH cyc=3 crc got=dc exp=80
+MISMATCH cyc=4 crc got=d0 exp=b0
+MISMATCH cyc=5 crc got=d0 exp=b0
+MISMATCH cyc=15 crc got=c8 exp=76
+MISMATCH cyc=16 crc got=7b exp=55
+MISMATCH cyc=18 crc got=fe exp=b4
+RTLGYM_RESULT errors=75 total=200","MISMATCH cyc=12 crc got=8a exp=b8
+MISMATCH cyc=13 crc got=a0 exp=a8
+MISMATCH cyc=14 crc got=8e exp=d8
+MISMATCH cyc=15 crc got=9c exp=78
+MISMATCH cyc=16 crc got=8e exp=11
+MISMATCH cyc=17 crc got=9c exp=09
+MISMATCH cyc=18 crc got=48 exp=1d
+MISMATCH cyc=19 crc got=ce exp=cf
+RTLGYM_RESULT errors=679 total=2000",
+crc8,rtl/crc8.sv,543d696c67,shift_swap,shift,14,<< -> >>,killed,T1,tests,75,2705,,,,"MISMATCH cyc=1 crc got=00 exp=64
+MISMATCH cyc=2 crc got=00 exp=5f
+MISMATCH cyc=3 crc got=01 exp=80
+MISMATCH cyc=4 crc got=01 exp=b0
+MISMATCH cyc=5 crc got=01 exp=b0
+MISMATCH cyc=15 crc got=00 exp=76
+MISMATCH cyc=16 crc got=00 exp=55
+MISMATCH cyc=18 crc got=00 exp=b4
+RTLGYM_RESULT errors=75 total=200","MISMATCH cyc=12 crc got=00 exp=b8
+MISMATCH cyc=13 crc got=00 exp=a8
+MISMATCH cyc=14 crc got=00 exp=d8
+MISMATCH cyc=15 crc got=00 exp=78
+MISMATCH cyc=16 crc got=00 exp=11
+MISMATCH cyc=17 crc got=00 exp=09
+MISMATCH cyc=18 crc got=01 exp=1d
+MISMATCH cyc=19 crc got=00 exp=cf
+RTLGYM_RESULT errors=671 total=2000",
+crc8,rtl/crc8.sv,66942a4c46,rel_swap,compare,13,< -> <=,killed,T1,tests,75,2715,,,,"MISMATCH cyc=1 crc got=c8 exp=64
+MISMATCH cyc=2 crc got=24 exp=5f
+MISMATCH cyc=3 crc got=cb exp=80
+MISMATCH cyc=4 crc got=8c exp=b0
+MISMATCH cyc=5 crc got=8c exp=b0
+MISMATCH cyc=15 crc got=ec exp=76
+MISMATCH cyc=16 crc got=33 exp=55
+MISMATCH cyc=18 crc got=6f exp=b4
+RTLGYM_RESULT errors=75 total=200","MISMATCH cyc=12 crc got=77 exp=b8
+MISMATCH cyc=13 crc got=91 exp=a8
+MISMATCH cyc=14 crc got=ee exp=d8
+MISMATCH cyc=15 crc got=f3 exp=78
+MISMATCH cyc=16 crc got=55 exp=11
+MISMATCH cyc=17 crc got=a3 exp=09
+MISMATCH cyc=18 crc got=84 exp=1d
+MISMATCH cyc=19 crc got=12 exp=cf
+RTLGYM_RESULT errors=672 total=2000",
+crc8,rtl/crc8.sv,56ea4c3d95,rel_swap,compare,13,< -> >,killed,T1,tests,75,2724,,,,"MISMATCH cyc=1 crc got=ce exp=64
+MISMATCH cyc=2 crc got=00 exp=5f
+MISMATCH cyc=3 crc got=dc exp=80
+MISMATCH cyc=4 crc got=0d exp=b0
+MISMATCH cyc=5 crc got=0d exp=b0
+MISMATCH cyc=15 crc got=c8 exp=76
+MISMATCH cyc=16 crc got=7b exp=55
+MISMATCH cyc=18 crc got=3c exp=b4
+RTLGYM_RESULT errors=75 total=200","MISMATCH cyc=12 crc got=8b exp=b8
+MISMATCH cyc=13 crc got=0b exp=a8
+MISMATCH cyc=14 crc got=8b exp=d8
+MISMATCH cyc=15 crc got=99 exp=78
+MISMATCH cyc=16 crc got=8b exp=11
+MISMATCH cyc=17 crc got=99 exp=09
+MISMATCH cyc=18 crc got=4d exp=1d
+MISMATCH cyc=19 crc got=ca exp=cf
+RTLGYM_RESULT errors=672 total=2000",
+crc8,rtl/crc8.sv,b33bfdf8a8,const_off_by_one,off_by_one,14,8'h07 -> 8'h8,killed,T1,tests,74,2735,,,,"MISMATCH cyc=1 crc got=40 exp=64
+MISMATCH cyc=2 crc got=50 exp=5f
+MISMATCH cyc=3 crc got=40 exp=80
+MISMATCH cyc=4 crc got=a8 exp=b0
+MISMATCH cyc=5 crc got=a8 exp=b0
+MISMATCH cyc=15 crc got=70 exp=76
+MISMATCH cyc=16 crc got=28 exp=55
+MISMATCH cyc=18 crc got=e8 exp=b4
+RTLGYM_RESULT errors=74 total=200","MISMATCH cyc=12 crc got=78 exp=b8
+MISMATCH cyc=13 crc got=f8 exp=a8
+MISMATCH cyc=15 crc got=60 exp=78
+MISMATCH cyc=16 crc got=88 exp=11
+MISMATCH cyc=17 crc got=f0 exp=09
+MISMATCH cyc=18 crc got=28 exp=1d
+MISMATCH cyc=19 crc got=50 exp=cf
+MISMATCH cyc=50 crc got=a0 exp=f9
+RTLGYM_RESULT errors=677 total=2000",
+crc8,rtl/crc8.sv,101fb912b8,const_off_by_one,off_by_one,14,8'h07 -> 8'h6,killed,T1,tests,71,2717,,,,"MISMATCH cyc=1 crc got=a8 exp=64
+MISMATCH cyc=2 crc got=52 exp=5f
+MISMATCH cyc=3 crc got=2e exp=80
+MISMATCH cyc=4 crc got=0e exp=b0
+MISMATCH cyc=5 crc got=0e exp=b0
+MISMATCH cyc=15 crc got=bc exp=76
+MISMATCH cyc=16 crc got=22 exp=55
+MISMATCH cyc=18 crc got=88 exp=b4
+RTLGYM_RESULT errors=71 total=200","MISMATCH cyc=12 crc got=30 exp=b8
+MISMATCH cyc=13 crc got=aa exp=a8
+MISMATCH cyc=14 crc got=fc exp=d8
+MISMATCH cyc=15 crc got=68 exp=78
+MISMATCH cyc=16 crc got=1a exp=11
+MISMATCH cyc=17 crc got=30 exp=09
+MISMATCH cyc=18 crc got=54 exp=1d
+MISMATCH cyc=19 crc got=e6 exp=cf
+RTLGYM_RESULT errors=674 total=2000",
+crc8,rtl/crc8.sv,276dd5915a,const_off_by_one,off_by_one,19,8'h00 -> 8'h1,killed,T1,tests,194,7924,,,,"MISMATCH cyc=6 crc got=01 exp=00
+MISMATCH cyc=7 crc got=01 exp=00
+MISMATCH cyc=8 crc got=01 exp=00
+MISMATCH cyc=9 crc got=01 exp=00
+MISMATCH cyc=10 crc got=01 exp=00
+MISMATCH cyc=11 crc got=01 exp=00
+MISMATCH cyc=12 crc got=01 exp=00
+MISMATCH cyc=13 crc got=01 exp=00
+RTLGYM_RESULT errors=194 total=200","MISMATCH cyc=0 crc got=01 exp=00
+MISMATCH cyc=1 crc got=01 exp=00
+MISMATCH cyc=2 crc got=01 exp=00
+MISMATCH cyc=3 crc got=01 exp=00
+MISMATCH cyc=4 crc got=01 exp=00
+MISMATCH cyc=5 crc got=01 exp=00
+MISMATCH cyc=6 crc got=01 exp=00
+MISMATCH cyc=7 crc got=01 exp=00
+RTLGYM_RESULT errors=1987 total=2000",
+crc8,rtl/crc8.sv,ac0c41d757,invert_cond,inverted_condition,18,if (!rst_n) -> if (!(...)),killed,T1,tests,75,2740,,,,"MISMATCH cyc=1 crc got=00 exp=64
+MISMATCH cyc=2 crc got=00 exp=5f
+MISMATCH cyc=3 crc got=00 exp=80
+MISMATCH cyc=4 crc got=00 exp=b0
+MISMATCH cyc=5 crc got=00 exp=b0
+MISMATCH cyc=15 crc got=00 exp=76
+MISMATCH cyc=16 crc got=00 exp=55
+MISMATCH cyc=18 crc got=00 exp=b4
+RTLGYM_RESULT errors=75 total=200","MISMATCH cyc=12 crc got=00 exp=b8
+MISMATCH cyc=13 crc got=00 exp=a8
+MISMATCH cyc=14 crc got=00 exp=d8
+MISMATCH cyc=15 crc got=00 exp=78
+MISMATCH cyc=16 crc got=00 exp=11
+MISMATCH cyc=17 crc got=00 exp=09
+MISMATCH cyc=18 crc got=00 exp=1d
+MISMATCH cyc=19 crc got=00 exp=cf
+RTLGYM_RESULT errors=680 total=2000",
+crc8,rtl/crc8.sv,63b5362767,invert_cond,inverted_condition,19,if (clear) -> if (!(...)),killed,T1,tests,158,5606,,,,"MISMATCH cyc=1 crc got=00 exp=64
+MISMATCH cyc=2 crc got=00 exp=5f
+MISMATCH cyc=3 crc got=00 exp=80
+MISMATCH cyc=4 crc got=00 exp=b0
+MISMATCH cyc=5 crc got=00 exp=b0
+MISMATCH cyc=7 crc got=cc exp=00
+MISMATCH cyc=8 crc got=f5 exp=00
+MISMATCH cyc=9 crc got=5a exp=00
+RTLGYM_RESULT errors=158 total=200","MISMATCH cyc=1 crc got=a9 exp=00
+MISMATCH cyc=2 crc got=a9 exp=00
+MISMATCH cyc=3 crc got=40 exp=00
+MISMATCH cyc=4 crc got=d1 exp=00
+MISMATCH cyc=5 crc got=d1 exp=00
+MISMATCH cyc=6 crc got=d1 exp=00
+MISMATCH cyc=7 crc got=1d exp=00
+MISMATCH cyc=12 crc got=00 exp=b8
+RTLGYM_RESULT errors=1419 total=2000",
+crc8,rtl/crc8.sv,2771ef9298,invert_cond,inverted_condition,20,if (valid) -> if (!(...)),killed,T1,tests,88,3779,,,,"MISMATCH cyc=0 crc got=64 exp=00
+MISMATCH cyc=2 crc got=64 exp=5f
+MISMATCH cyc=3 crc got=64 exp=80
+MISMATCH cyc=4 crc got=64 exp=b0
+MISMATCH cyc=5 crc got=c0 exp=b0
+MISMATCH cyc=12 crc got=67 exp=00
+MISMATCH cyc=13 crc got=55 exp=00
+MISMATCH cyc=15 crc got=00 exp=76
+RTLGYM_RESULT errors=88 total=200","MISMATCH cyc=8 crc got=65 exp=00
+MISMATCH cyc=9 crc got=e0 exp=00
+MISMATCH cyc=10 crc got=56 exp=00
+MISMATCH cyc=11 crc got=68 exp=00
+MISMATCH cyc=12 crc got=68 exp=b8
+MISMATCH cyc=13 crc got=68 exp=a8
+MISMATCH cyc=14 crc got=68 exp=d8
+MISMATCH cyc=15 crc got=68 exp=78
+RTLGYM_RESULT errors=914 total=2000",
+crc8,rtl/crc8.sv,ee6b97c3a8,wrong_reset,reset,18,reset value 8'h00 -> 8'h1,killed,T1,tests,6,76,,,,"MISMATCH cyc=0 crc got=01 exp=00
+MISMATCH cyc=1 crc got=63 exp=64
+MISMATCH cyc=2 crc got=4a exp=5f
+MISMATCH cyc=3 crc got=eb exp=80
+MISMATCH cyc=4 crc got=a6 exp=b0
+MISMATCH cyc=5 crc got=a6 exp=b0
+RTLGYM_RESULT errors=6 total=200","MISMATCH cyc=191 crc got=01 exp=00
+MISMATCH cyc=192 crc got=31 exp=36
+MISMATCH cyc=193 crc got=31 exp=36
+MISMATCH cyc=194 crc got=f1 exp=e4
+MISMATCH cyc=682 crc got=01 exp=00
+MISMATCH cyc=783 crc got=01 exp=00
+MISMATCH cyc=784 crc got=0d exp=0a
+MISMATCH cyc=785 crc got=b6 exp=a3
+RTLGYM_RESULT errors=13 total=2000",

@@ -244,6 +244,8 @@ def main(argv=None):
     ap.add_argument("--n", type=int, default=20, help="single-fault tasks (T1/T2)")
     ap.add_argument("--multi", type=int, default=0, help="multi-fault tasks (T3)")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--no-tasks", action="store_true",
+                    help="only classify mutants and write results/gen_<design>.csv (training data)")
     a = ap.parse_args(argv)
 
     d = load_design(a.design)
@@ -254,7 +256,8 @@ def main(argv=None):
 
     base = evaluate(d, ref_files, work, suite, ref_files, full=True)
     assert base["compiles"] and base["vis_err"] == 0 and base["hid_err"] == 0 \
-        and base["equiv"] is True and base["props_hold"] is not False and base["cdc_ok"] is not False, \
+        and (base["equiv"] is True or (a.no_tasks and base["equiv"] is None)) \
+        and base["props_hold"] is not False and base["cdc_ok"] is not False, \
         f"reference design fails its own harness: {base}"
 
     rows, kept = [], []
@@ -287,6 +290,10 @@ def main(argv=None):
         w.writeheader()
         w.writerows(rows)
 
+    if a.no_tasks:
+        shutil.rmtree(work)
+        print(f"\n{len(rows)} mutants: {dict(Counter(r['status'] for r in rows))}; no tasks emitted")
+        return
     prefix = PREFIX.get(d.NAME, d.NAME)
     for p in list(TASKS.glob(f"{prefix}_bf_*")) + list(HIDDEN.glob(f"{prefix}_bf_*")) + \
             list(TASKS.glob(f"{prefix}_mf_*")) + list(HIDDEN.glob(f"{prefix}_mf_*")):

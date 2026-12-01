@@ -1,0 +1,168 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+rr_arbiter,rtl/rr_arbiter.sv,127ffc26a2,arith_swap,operator,15,+ -> -,killed,T1,tests,110,4995,,,,"MISMATCH cyc=1 grant got=1 exp=4
+MISMATCH cyc=2 grant got=2 exp=8
+MISMATCH cyc=3 grant got=4 exp=1
+MISMATCH cyc=4 grant got=8 exp=2
+MISMATCH cyc=5 grant got=2 exp=1
+MISMATCH cyc=6 grant got=4 exp=1
+MISMATCH cyc=7 grant got=2 exp=4
+MISMATCH cyc=9 grant got=1 exp=4
+RTLGYM_RESULT errors=110 total=200","MISMATCH cyc=1 grant got=2 exp=4
+MISMATCH cyc=2 grant got=4 exp=1
+MISMATCH cyc=3 grant got=1 exp=4
+MISMATCH cyc=4 grant got=4 exp=1
+MISMATCH cyc=5 grant got=8 exp=2
+MISMATCH cyc=6 grant got=1 exp=4
+MISMATCH cyc=7 grant got=4 exp=2
+MISMATCH cyc=9 grant got=2 exp=4
+RTLGYM_RESULT errors=1268 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,c69aedbce0,arith_swap,operator,16,+ -> -,killed,T1,tests,108,4702,,,,"MISMATCH cyc=1 grant got=1 exp=4
+MISMATCH cyc=2 grant got=2 exp=8
+MISMATCH cyc=3 grant got=4 exp=1
+MISMATCH cyc=4 grant got=8 exp=2
+MISMATCH cyc=5 grant got=4 exp=1
+MISMATCH cyc=8 grant got=2 exp=8
+MISMATCH cyc=9 grant got=1 exp=4
+MISMATCH cyc=10 grant got=2 exp=8
+RTLGYM_RESULT errors=108 total=200","MISMATCH cyc=0 grant got=4 exp=1
+MISMATCH cyc=5 grant got=8 exp=2
+MISMATCH cyc=6 grant got=1 exp=4
+MISMATCH cyc=7 grant got=8 exp=2
+MISMATCH cyc=9 grant got=1 exp=4
+MISMATCH cyc=10 grant got=2 exp=8
+MISMATCH cyc=13 grant got=1 exp=4
+MISMATCH cyc=14 grant got=2 exp=8
+RTLGYM_RESULT errors=1168 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,013c4f7e18,arith_swap,operator,17,+ -> -,killed,T1,tests,55,2888,,,,"MISMATCH cyc=2 grant got=4 exp=8
+MISMATCH cyc=10 grant got=4 exp=8
+MISMATCH cyc=11 grant got=8 exp=4
+MISMATCH cyc=12 grant got=4 exp=8
+MISMATCH cyc=16 grant got=1 exp=4
+MISMATCH cyc=19 grant got=2 exp=4
+MISMATCH cyc=20 grant got=4 exp=8
+MISMATCH cyc=22 grant got=1 exp=4
+RTLGYM_RESULT errors=55 total=200","MISMATCH cyc=1 grant got=8 exp=4
+MISMATCH cyc=2 grant got=4 exp=1
+MISMATCH cyc=6 grant got=2 exp=4
+MISMATCH cyc=7 grant got=4 exp=2
+MISMATCH cyc=14 grant got=2 exp=8
+MISMATCH cyc=17 grant got=8 exp=1
+MISMATCH cyc=23 grant got=1 exp=2
+MISMATCH cyc=24 grant got=2 exp=4
+RTLGYM_RESULT errors=731 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,2e64847e25,rel_swap,compare,15,== -> !=,killed,T1,tests,191,7524,,,,"MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=8
+MISMATCH cyc=3 grant got=0 exp=1
+MISMATCH cyc=4 grant got=0 exp=2
+MISMATCH cyc=5 grant got=0 exp=1
+MISMATCH cyc=6 grant got=0 exp=1
+MISMATCH cyc=7 grant got=0 exp=4
+MISMATCH cyc=8 grant got=0 exp=8
+RTLGYM_RESULT errors=191 total=200","MISMATCH cyc=0 grant got=0 exp=1
+MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=1
+MISMATCH cyc=3 grant got=0 exp=4
+MISMATCH cyc=4 grant got=0 exp=1
+MISMATCH cyc=5 grant got=0 exp=2
+MISMATCH cyc=6 grant got=0 exp=4
+MISMATCH cyc=7 grant got=0 exp=2
+RTLGYM_RESULT errors=1883 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,f1095a09e8,const_off_by_one,off_by_one,12,4'b0000 -> 4'b0001,killed,T1,tests,152,6079,,,,"MISMATCH cyc=0 grant got=1 exp=0
+MISMATCH cyc=1 grant got=1 exp=4
+MISMATCH cyc=2 grant got=1 exp=8
+MISMATCH cyc=4 grant got=1 exp=2
+MISMATCH cyc=7 grant got=1 exp=4
+MISMATCH cyc=8 grant got=1 exp=8
+MISMATCH cyc=9 grant got=1 exp=4
+MISMATCH cyc=10 grant got=1 exp=8
+RTLGYM_RESULT errors=152 total=200","MISMATCH cyc=1 grant got=1 exp=4
+MISMATCH cyc=3 grant got=1 exp=4
+MISMATCH cyc=5 grant got=1 exp=2
+MISMATCH cyc=6 grant got=1 exp=4
+MISMATCH cyc=7 grant got=1 exp=2
+MISMATCH cyc=8 grant got=1 exp=0
+MISMATCH cyc=9 grant got=1 exp=4
+MISMATCH cyc=10 grant got=1 exp=8
+RTLGYM_RESULT errors=1494 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,fb2125e7a0,const_off_by_one,off_by_one,15,4'b0000 -> 4'b0001,killed,T1,tests,191,7524,,,,"MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=8
+MISMATCH cyc=3 grant got=0 exp=1
+MISMATCH cyc=4 grant got=0 exp=2
+MISMATCH cyc=5 grant got=0 exp=1
+MISMATCH cyc=6 grant got=0 exp=1
+MISMATCH cyc=7 grant got=0 exp=4
+MISMATCH cyc=8 grant got=0 exp=8
+RTLGYM_RESULT errors=191 total=200","MISMATCH cyc=0 grant got=0 exp=1
+MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=1
+MISMATCH cyc=3 grant got=0 exp=4
+MISMATCH cyc=4 grant got=0 exp=1
+MISMATCH cyc=5 grant got=0 exp=2
+MISMATCH cyc=6 grant got=0 exp=4
+MISMATCH cyc=7 grant got=0 exp=2
+RTLGYM_RESULT errors=1883 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,d4d3cdd148,const_off_by_one,off_by_one,16,1'b1 -> 1'b0,killed,T1,tests,191,7524,,,,"MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=8
+MISMATCH cyc=3 grant got=0 exp=1
+MISMATCH cyc=4 grant got=0 exp=2
+MISMATCH cyc=5 grant got=0 exp=1
+MISMATCH cyc=6 grant got=0 exp=1
+MISMATCH cyc=7 grant got=0 exp=4
+MISMATCH cyc=8 grant got=0 exp=8
+RTLGYM_RESULT errors=191 total=200","MISMATCH cyc=0 grant got=0 exp=1
+MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=1
+MISMATCH cyc=3 grant got=0 exp=4
+MISMATCH cyc=4 grant got=0 exp=1
+MISMATCH cyc=5 grant got=0 exp=2
+MISMATCH cyc=6 grant got=0 exp=4
+MISMATCH cyc=7 grant got=0 exp=2
+RTLGYM_RESULT errors=1883 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,b47bddb8ae,invert_cond,inverted_condition,15,if (next_grant == 4'b0000 && req[(last + k) % 4]) -> if (!(...)),killed,T1,tests,200,7989,,,,"MISMATCH cyc=0 grant got=f exp=0
+MISMATCH cyc=1 grant got=f exp=4
+MISMATCH cyc=2 grant got=f exp=8
+MISMATCH cyc=3 grant got=c exp=1
+MISMATCH cyc=4 grant got=c exp=2
+MISMATCH cyc=5 grant got=c exp=1
+MISMATCH cyc=6 grant got=e exp=1
+MISMATCH cyc=7 grant got=f exp=4
+RTLGYM_RESULT errors=200 total=200","MISMATCH cyc=0 grant got=e exp=1
+MISMATCH cyc=1 grant got=e exp=4
+MISMATCH cyc=2 grant got=e exp=1
+MISMATCH cyc=3 grant got=e exp=4
+MISMATCH cyc=4 grant got=e exp=1
+MISMATCH cyc=5 grant got=c exp=2
+MISMATCH cyc=6 grant got=f exp=4
+MISMATCH cyc=7 grant got=f exp=2
+RTLGYM_RESULT errors=1998 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,5b6fabd6d3,invert_cond,inverted_condition,22,if (!rst_n) -> if (!(...)),killed,T1,tests,191,7535,,,,"MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=8
+MISMATCH cyc=3 grant got=0 exp=1
+MISMATCH cyc=4 grant got=0 exp=2
+MISMATCH cyc=5 grant got=0 exp=1
+MISMATCH cyc=6 grant got=0 exp=1
+MISMATCH cyc=7 grant got=0 exp=4
+MISMATCH cyc=8 grant got=0 exp=8
+RTLGYM_RESULT errors=191 total=200","MISMATCH cyc=0 grant got=0 exp=1
+MISMATCH cyc=1 grant got=0 exp=4
+MISMATCH cyc=2 grant got=0 exp=1
+MISMATCH cyc=3 grant got=0 exp=4
+MISMATCH cyc=4 grant got=0 exp=1
+MISMATCH cyc=5 grant got=0 exp=2
+MISMATCH cyc=6 grant got=0 exp=4
+MISMATCH cyc=7 grant got=0 exp=2
+RTLGYM_RESULT errors=1885 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,256bb984ae,wrong_reset,reset,23,reset value 4'b0000 -> 4'b0001,killed,T2,tests,0,11,,,,,"MISMATCH cyc=871 grant got=1 exp=0
+MISMATCH cyc=1512 grant got=1 exp=0
+RTLGYM_RESULT errors=2 total=2000",
+rr_arbiter,rtl/rr_arbiter.sv,3cc02f82cc,wrong_reset,reset,24,reset value 2'd3 -> 2'd2,killed,T1,tests,2,22,,,,"MISMATCH cyc=1 grant got=8 exp=4
+MISMATCH cyc=2 grant got=4 exp=8
+RTLGYM_RESULT errors=2 total=200","MISMATCH cyc=0 grant got=8 exp=1
+MISMATCH cyc=1 grant got=1 exp=4
+MISMATCH cyc=2 grant got=4 exp=1
+MISMATCH cyc=3 grant got=1 exp=4
+MISMATCH cyc=4 grant got=4 exp=1
+MISMATCH cyc=5 grant got=8 exp=2
+MISMATCH cyc=6 grant got=2 exp=4
+MISMATCH cyc=7 grant got=4 exp=2
+RTLGYM_RESULT errors=13 total=2000",

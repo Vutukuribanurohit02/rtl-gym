@@ -1,0 +1,6 @@
+# GPU side of M4 (Kaggle / Colab / HPC). Scoring runs locally in the rtlgym Docker image.
+torch>=2.1
+transformers>=4.44
+peft>=0.12
+accelerate>=0.33
+bitsandbytes>=0.43
