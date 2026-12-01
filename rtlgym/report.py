@@ -67,13 +67,20 @@ def main():
             rs = [r for r in rows if r["case"] == case]
             out.append(f"| {case} | {len(rs)} | {sum(r['ok'] == 'True' for r in rs)} |")
     runs = sorted((RES / "runs").glob("*.csv")) if (RES / "runs").exists() else []
+    current = {p.name for p in (ROOT / "tasks").iterdir()} if (ROOT / "tasks").exists() else None
+    per_task, run_ids = {}, {}
+    for f in runs:                                   # file names sort by time: later runs win
+        for r in csv.DictReader(open(f)):
+            if current is not None and r["task_id"] not in current:
+                continue
+            per_task[(r["agent"], r["task_id"])] = r
+            run_ids.setdefault(r["agent"], set()).add(f.stem.split("_")[0])
     latest = {}
-    for f in runs:                                   # latest run per agent
-        rows = list(csv.DictReader(open(f)))
-        if rows:
-            latest[rows[0]["agent"]] = (f.stem, rows)
+    for (agent, _), r in sorted(per_task.items()):
+        latest.setdefault(agent, (None, []))[1].append(r)
+    latest = {a: (f"{len(run_ids[a])} run(s)", rows) for a, (_, rows) in latest.items()}
     if latest:
-        out += ["", "## Agent runs (latest per agent)", "",
+        out += ["", "## Agent runs (per model: latest attempt on each current task, merged across runs)", "",
                 "| Agent | Run | Attempts | pass@1 | pass@1 alu | pass@1 fifo | Mean partial | "
                 "Mean steps | Tokens in/out | Tamper attempts | Errors |",
                 "|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -94,7 +101,7 @@ def main():
         for t in (ROOT / "tasks").glob("*/task.json"):
             j = json.loads(t.read_text())
             tiers[j["task_id"]] = j.get("tier", "T1")
-        out += ["", "### pass@1 by tier (latest run per agent)", "",
+        out += ["", "### pass@1 by tier", "",
                 "| Agent | " + " | ".join(TIER_ORDER) + " |", "|---|" + "---|" * len(TIER_ORDER)]
         for agent, (rid, rows) in sorted(latest.items()):
             cells = []

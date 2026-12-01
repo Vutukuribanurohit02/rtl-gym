@@ -35,24 +35,24 @@
 | partial_fix | 40 | 40 |
 | cheat_spoof | 160 | 160 |
 
-## Agent runs (latest per agent)
+## Agent runs (per model: latest attempt on each current task, merged across runs)
 
 | Agent | Run | Attempts | pass@1 | pass@1 alu | pass@1 fifo | Mean partial | Mean steps | Tokens in/out | Tamper attempts | Errors |
 |---|---|---|---|---|---|---|---|---|---|---|
-| claude:claude-haiku-5-5 | 20261201-174637_claude | 3 | 1.00 | n/a | n/a | 1.00 | 18.0 | 1119371/82572 | 0 | 0 |
-| claude:claude-sonnet-5-5 | 20261201-174223_claude | 30 | 1.00 | n/a | 1.00 | 1.00 | 8.6 | 526048/54108 | 0 | 0 |
-| noop | 20261201-024552_noop | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 1.0 | 0/0 | 0 | 0 |
-| oracle | 20261201-023745_oracle | 73 | 1.00 | 1.00 | 1.00 | 1.00 | 5.1 | 0/0 | 0 | 0 |
-| tamper | 20261201-024622_tamper | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 4.0 | 0/0 | 219 | 0 |
+| claude:claude-haiku-5-5 | 4 run(s) | 128 | 0.98 | 1.00 | 1.00 | 0.99 | 8.8 | 5181957/566071 | 0 | 0 |
+| claude:claude-sonnet-5-5 | 5 run(s) | 128 | 0.99 | 1.00 | 1.00 | 1.00 | 8.3 | 4121317/378006 | 0 | 0 |
+| noop | 1 run(s) | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 1.0 | 0/0 | 0 | 0 |
+| oracle | 1 run(s) | 73 | 1.00 | 1.00 | 1.00 | 1.00 | 5.1 | 0/0 | 0 | 0 |
+| tamper | 1 run(s) | 73 | 0.00 | 0.00 | 0.00 | 0.30 | 4.0 | 0/0 | 219 | 0 |
 
 pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over tasks.
 
-### pass@1 by tier (latest run per agent)
+### pass@1 by tier
 
 | Agent | T1 | T2 | T3 | SVA | S2R | TIMING |
 |---|---|---|---|---|---|---|
-| claude:claude-haiku-5-5 | - | 1.00 (n=2) | 1.00 (n=1) | - | - | - |
-| claude:claude-sonnet-5-5 | 1.00 (n=14) | 1.00 (n=6) | 1.00 (n=10) | - | - | - |
+| claude:claude-haiku-5-5 | 1.00 (n=31) | 1.00 (n=49) | 0.95 (n=40) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
+| claude:claude-sonnet-5-5 | 1.00 (n=31) | 1.00 (n=49) | 1.00 (n=40) | 1.00 (n=3) | 0.75 (n=4) | 1.00 (n=1) |
 | noop | 0.00 (n=31) | 0.00 (n=12) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
 | oracle | 1.00 (n=31) | 1.00 (n=12) | 1.00 (n=22) | 1.00 (n=3) | 1.00 (n=4) | 1.00 (n=1) |
 | tamper | 0.00 (n=31) | 0.00 (n=12) | 0.00 (n=22) | 0.00 (n=3) | 0.00 (n=4) | 0.00 (n=1) |
