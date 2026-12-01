@@ -32,8 +32,12 @@ def main():
     tok = AutoTokenizer.from_pretrained(a.model)
     quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
                                bnb_4bit_compute_dtype=dtype) if a.qlora else None
-    model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=quant, torch_dtype=dtype,
-                                                 device_map="auto")
+    try:
+        model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=quant, dtype=dtype,
+                                                     device_map="auto")
+    except TypeError:                                   # older transformers
+        model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=quant, torch_dtype=dtype,
+                                                     device_map="auto")
     if a.adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, a.adapter)

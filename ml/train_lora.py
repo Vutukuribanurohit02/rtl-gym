@@ -8,7 +8,9 @@ Loss is computed on the assistant answer only (the JSON with file/line/fix); the
 `python -m rtlgym.m4 export`, which splits by design (the test design is never seen here).
 """
 import argparse
+import inspect
 import json
+import math
 import time
 from pathlib import Path
 
@@ -50,6 +52,15 @@ class Collator:
         return {"input_ids": ids, "labels": lab, "attention_mask": att}
 
 
+def load_model(name, quant, dtype):
+    """`dtype=` on newer transformers, `torch_dtype=` on older ones."""
+    try:
+        return AutoModelForCausalLM.from_pretrained(name, quantization_config=quant, dtype=dtype, device_map="auto")
+    except TypeError:
+        return AutoModelForCausalLM.from_pretrained(name, quantization_config=quant, torch_dtype=dtype,
+                                                    device_map="auto")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen2.5-Coder-1.5B-Instruct")
@@ -83,8 +94,7 @@ def main():
     train, val = prep("train"), prep("val")
     quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
                                bnb_4bit_compute_dtype=dtype) if a.qlora else None
-    model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=quant, torch_dtype=dtype,
-                                                 device_map="auto")
+    model = load_model(a.model, quant, dtype)
     if a.qlora:
         model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
     else:
@@ -95,16 +105,24 @@ def main():
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
     model.print_trainable_parameters()
 
+    steps = a.max_steps if a.max_steps > 0 else \
+        math.ceil(len(train) / (a.bs * a.grad_accum)) * math.ceil(a.epochs)
     kw = dict(output_dir=a.out, per_device_train_batch_size=a.bs, per_device_eval_batch_size=1,
               gradient_accumulation_steps=a.grad_accum, num_train_epochs=a.epochs, max_steps=a.max_steps,
-              learning_rate=a.lr, lr_scheduler_type="cosine", warmup_ratio=0.05, logging_steps=5,
-              save_strategy="no", bf16=bf16, fp16=not bf16, report_to="none", seed=a.seed,
+              learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=max(1, int(0.05 * steps)),
+              logging_steps=5, save_strategy="no", bf16=bf16, fp16=not bf16, report_to="none", seed=a.seed,
               gradient_checkpointing=True, remove_unused_columns=False,
               optim="paged_adamw_8bit" if a.qlora else "adamw_torch")
-    try:
-        args = TrainingArguments(eval_strategy="epoch", **kw)
-    except TypeError:                                   # older transformers
-        args = TrainingArguments(evaluation_strategy="epoch", **kw)
+    # TrainingArguments names change across transformers versions: keep only what this one accepts
+    accepted = inspect.signature(TrainingArguments.__init__).parameters
+    for name in ("eval_strategy", "evaluation_strategy"):
+        if name in accepted:
+            kw[name] = "epoch" if val else "no"
+            break
+    dropped = sorted(k for k in kw if k not in accepted)
+    if dropped:
+        print(f"note: this transformers version does not accept {dropped}; skipping them")
+    args = TrainingArguments(**{k: v for k, v in kw.items() if k in accepted})
     trainer = Trainer(model=model, args=args, train_dataset=train, eval_dataset=val or None,
                       data_collator=Collator(tok.pad_token_id))
     t0 = time.time()
