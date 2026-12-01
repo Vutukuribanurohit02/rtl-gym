@@ -1,0 +1,10 @@
+test_design,method,n,candidates_mean,top1,top5,file1
+alu,random,48,33.0,0.03,0.152,1.0
+alu,heuristic,48,33.0,0.021,0.208,1.0
+alu,ranker,48,33.0,0.146,0.354,1.0
+async_fifo,random,36,153.0,0.007,0.033,0.226
+async_fifo,heuristic,36,153.0,0.0,0.056,0.194
+async_fifo,ranker,36,153.0,0.139,0.278,0.333
+rv32i_cpu,random,311,310.0,0.003,0.016,0.279
+rv32i_cpu,heuristic,311,310.0,0.003,0.032,0.225
+rv32i_cpu,ranker,311,310.0,0.023,0.087,0.151

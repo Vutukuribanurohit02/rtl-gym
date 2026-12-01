@@ -5,3 +5,4 @@ tasks/
 hidden/
 .env
 results/runs/*.jsonl
+third_party/*.lib

@@ -13,13 +13,23 @@ class OracleAgent:
     name = "oracle"
 
     def solve(self, env, task_id):
-        env.reset(task_id)
-        truth = json.loads((ROOT / "hidden" / task_id / "ground_truth.json").read_text())
-        obs, *_ = env.step({"type": "read_file", "path": truth["file"]})
-        fixed = (ROOT / "hidden" / task_id / "reference" / truth["file"]).read_text()
-        env.step({"type": "write_file", "path": truth["file"], "content": fixed})
-        env.step({"type": "run_sim"})
-        _, reward, done, info = env.step({"type": "submit"})
+        obs = env.reset(task_id)
+        hid = ROOT / "hidden" / task_id
+        truth = json.loads((hid / "ground_truth.json").read_text())
+        cat = truth.get("category", "bugfix")
+        if cat == "assertion":
+            from rtlgym.assertion import TARGETS
+            t = TARGETS[truth["target"]]
+            fixes = {truth["file"]: (ROOT / "designs/oracle_props" / f"{t['module']}_props.sv").read_text()}
+        elif cat == "timing":
+            fixes = {truth["file"]: (ROOT / "designs/oracle_timing/alu.sv").read_text()}
+        else:                                   # bugfix (single or multi fault) and spec2rtl
+            fixes = {rel: (hid / "reference" / rel).read_text() for rel in obs["editable_files"]
+                     if (hid / "reference" / rel).exists()}
+        for rel, text in fixes.items():
+            env.step({"type": "write_file", "path": rel, "content": text})
+        env.step({"type": "run_formal" if cat in ("assertion", "timing") else "run_sim"})
+        env.step({"type": "submit"})
         return {"tokens_in": 0, "tokens_out": 0}
 
 

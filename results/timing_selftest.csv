@@ -1,0 +1,5 @@
+case,expected_solved,solved,partial,delay_ps,area,ok
+oracle_kogge_stone,True,True,1.0,2093.19,9952.04,True
+start_ripple,False,False,0.75,4548.43,7479.67,True
+behavioral_plus,False,False,0.75,2342.67,8603.25,True
+fast_but_wrong,False,False,0.25,,,True

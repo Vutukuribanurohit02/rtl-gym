@@ -52,6 +52,13 @@ def read_submission(d, submission: Path) -> dict:
 def score(task_id: str, submission) -> dict:
     hid = HIDDEN / task_id
     truth = json.loads((hid / "ground_truth.json").read_text())
+    cat = truth.get("category", "bugfix")
+    if cat == "assertion":
+        from .assertion import score as score_assertion
+        return score_assertion(task_id, submission)
+    if cat == "timing":
+        from .timing import score as score_timing
+        return score_timing(task_id, submission)
     d = load_design(truth["design"])
     suite = json.loads((hid / "suite.json").read_text())
     res = {"task_id": task_id, "compiles": False, "lint_violations": [], "visible_pass": False,

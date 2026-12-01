@@ -1,0 +1,2782 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+rv32i_cpu,rtl/rv32i_alu.sv,f84c1adb89,arith_swap,operator,34,+ -> -,killed,T1,tests,33,310,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,4025ae6e12,arith_swap,operator,35,- -> +,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x10 got=34d63b9a exp=34d63972
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=3b8001e4 exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f9b9b8fe15,logic_swap,operator,36,& -> |,killed,T1,tests,1,41,,,,"MISMATCH rand1000 x27 got=41b876db exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=fa675db3 exp=00000403
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x22 got=00001000 exp=10000000
+MISMATCH rand2000 x23 got=00002000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,ebdf0b7efb,logic_swap,operator,37,| -> &,killed,T1,tests,1,63,,,,"MISMATCH rand1000 x24 got=00000013 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000500 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x17 got=308185a0 exp=7fffffff
+MISMATCH rand2000 x20 got=00000068 exp=e86f63fd
+MISMATCH rand2000 x21 got=d2c9c52c exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x24 got=34d63a82 exp=fffffbb7
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,7cbd6c6ddb,logic_swap,operator,37,| -> ^,killed,T1,tests,1,25,,,,"MISMATCH rand1000 x24 got=41b874cc exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x17 got=4f7e7a5f exp=7fffffff
+MISMATCH rand2000 x20 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 x24 got=cb29c135 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d958b exp=a29dfd8b
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,02a5754557,logic_swap,operator,38,^ -> |,killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x8 got=fffffff7 exp=fffff277
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,34a676da3d,shift_swap,shift,41,<< -> >>,killed,T2,tests,0,39,,,,,"MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,96682ae90d,shift_swap,shift,42,>> -> <<,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x22 got=00000008 exp=10000000
+MISMATCH rand2000 x23 got=00001008 exp=10001000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,8fc1cab451,shift_swap,signedness,42,>> -> >>>,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_alu.sv,b777b5d3fd,shift_swap,signedness,43,>>> -> >>,killed,T2,tests,0,6,,,,,"MISMATCH rand2007 x12 got=0000000f exp=ffffffff
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f1c0fa47ad,rel_swap,compare,39,< -> <=,killed,T1,tests,4,17,,,,"MISMATCH bubble_sort x14 got=00000008 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000008 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,7377647826,rel_swap,compare,39,< -> >,killed,T1,tests,4,74,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,9041b299a8,rel_swap,compare,40,< -> <=,killed,T1,tests,3,16,,,,"MISMATCH rand1000 x12 got=55555556 exp=33756584
+MISMATCH rand1000 x15 got=204bb25f exp=00000144
+MISMATCH rand1000 x27 got=7c27a2dc exp=00000402
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2003 x6 got=00000001 exp=00000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,50c877de29,rel_swap,compare,40,< -> >,killed,T1,tests,6,58,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x10 got=00000004 exp=00000002
+MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+MISMATCH rand1000 x29 got=00000000 exp=00000001
+MISMATCH rand1000 x30 got=00000001 exp=00000000
+RTLGYM_RESULT errors=6 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=00000000 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,399acf019d,rel_swap,compare,48,== -> !=,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/rv32i_alu.sv,f520ed88f5,drop_signed,signedness,39,$signed(a) -> a,killed,T2,tests,0,38,,,,,"MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 mem[0x000010b0] got=f51b7046 exp=f2795235
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f0b13702c4,drop_signed,signedness,39,$signed(b) -> b,killed,T2,tests,0,38,,,,,"MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 mem[0x000010b0] got=f51b7046 exp=f2795235
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,9fcc05be0a,drop_signed,signedness,43,$signed(a) -> a,killed,T2,tests,0,6,,,,,"MISMATCH rand2007 x12 got=0000000f exp=ffffffff
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,7892110a51,slice_off_by_one,off_by_one,30,[4:0] -> [3:0],killed,T2,tests,0,33,,,,,"MISMATCH rand2000 x2 got=08035401 exp=00000403
+MISMATCH rand2000 x6 got=ff000000 exp=00000000
+MISMATCH rand2000 x7 got=ff0006d7 exp=000006d7
+MISMATCH rand2000 x8 got=f27ca135 exp=fffff277
+MISMATCH rand2000 x12 got=ffff8000 exp=80000000
+MISMATCH rand2000 x13 got=ffff81e4 exp=800001e4
+MISMATCH rand2000 x15 got=ffff8000 exp=80000000
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+RTLGYM_RESULT errors=10 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,5e1778dd55,slice_off_by_one,off_by_one,30,[4:0] -> [5:0],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_alu.sv,791babd0d0,const_off_by_one,off_by_one,17,4'b0000 -> 4'b0001,killed,T1,tests,33,344,,,,"MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,46e6e79754,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0010,killed,T1,tests,2,102,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,57ae15564b,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0000,killed,T1,tests,1,70,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,602869677c,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0011,killed,T1,tests,2,82,,,,"MISMATCH rand1000 x24 got=00000013 exp=41b874df
+MISMATCH rand1000 x27 got=00000000 exp=00000402
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x17 got=308185a0 exp=7fffffff
+MISMATCH rand2000 x20 got=00000068 exp=e86f63fd
+MISMATCH rand2000 x21 got=d2c9c52c exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f2e8bb9978,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0001,killed,T1,tests,1,24,,,,"MISMATCH rand1000 x27 got=00000000 exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,57d564f638,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0100,killed,T1,tests,1,86,,,,"MISMATCH rand1000 x24 got=00000000 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000882 exp=00000403
+MISMATCH rand2000 x8 got=fffffff7 exp=fffff277
+MISMATCH rand2000 x13 got=7f00003a exp=800001e4
+MISMATCH rand2000 x16 got=308185a0 exp=f51b700c
+MISMATCH rand2000 x17 got=00000000 exp=7fffffff
+MISMATCH rand2000 x18 got=ff00003a exp=000001e4
+MISMATCH rand2000 x20 got=00000000 exp=e86f63fd
+MISMATCH rand2000 x21 got=9df38aaa exp=fa675433
+RTLGYM_RESULT errors=15 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f3abacf053,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0010,killed,T1,tests,1,64,,,,"MISMATCH rand1000 x24 got=00000000 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000882 exp=00000403
+MISMATCH rand2000 x13 got=c600003a exp=800001e4
+MISMATCH rand2000 x16 got=308185a0 exp=f51b700c
+MISMATCH rand2000 x17 got=00000000 exp=7fffffff
+MISMATCH rand2000 x18 got=4600003a exp=000001e4
+MISMATCH rand2000 x20 got=00000000 exp=e86f63fd
+MISMATCH rand2000 x21 got=9df38aaa exp=fa675433
+MISMATCH rand2000 x22 got=20000000 exp=10000000
+RTLGYM_RESULT errors=14 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,4e9bc9b2f2,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0101,killed,T1,tests,4,92,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,225be5814e,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0011,killed,T1,tests,1,39,,,,"MISMATCH rand1000 x20 got=00000000 exp=00001247
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x7 got=00000000 exp=000006d7
+MISMATCH rand2000 x8 got=00000000 exp=fffff277
+MISMATCH rand2000 x30 got=00000000 exp=800003bb
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,9deb390224,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0110,killed,T1,tests,5,67,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,cd3c043eea,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0100,killed,T1,tests,4,41,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,2e23326f0d,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0111,killed,T1,tests,4,82,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x10 got=00000000 exp=00000002
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+MISMATCH rand1000 x29 got=00000000 exp=00000001
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x6 got=00000001 exp=00000000
+MISMATCH rand2000 x7 got=000006d6 exp=000006d7
+MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,4cac5926de,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0101,killed,T1,tests,3,37,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+MISMATCH rand1000 x29 got=00000000 exp=00000001
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,89bdd847fa,const_off_by_one,off_by_one,24,4'b0111 -> 4'b1000,killed,T1,tests,1,62,,,,"MISMATCH rand1000 x10 got=00000000 exp=00000002
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x22 got=00000008 exp=10000000
+MISMATCH rand2000 x23 got=00001008 exp=10001000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,874140e8e0,const_off_by_one,off_by_one,24,4'b0111 -> 4'b0110,killed,T1,tests,1,39,,,,"MISMATCH rand1000 x10 got=00000000 exp=00000002
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,3de69bcdbb,const_off_by_one,off_by_one,25,4'b1000 -> 4'b1001,killed,T2,tests,0,33,,,,,"MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x21 got=00000000 exp=fa675433
+MISMATCH rand2000 x22 got=00000000 exp=10000000
+MISMATCH rand2000 x23 got=00001000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,8989ed811c,const_off_by_one,off_by_one,25,4'b1000 -> 4'b0111,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x21 got=00000000 exp=fa675433
+MISMATCH rand2000 x22 got=00000000 exp=10000000
+MISMATCH rand2000 x23 got=00001000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,cec863d222,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1010,killed,T2,tests,0,27,,,,,"MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x27 got=e86f63fe exp=e86f63fd
+MISMATCH rand2000 x29 got=00000000 exp=3fffffff
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,c0eb0b564f,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1000,killed,T2,tests,0,27,,,,,"MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x27 got=e86f63fe exp=e86f63fd
+MISMATCH rand2000 x29 got=00000000 exp=3fffffff
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,74c9132b87,const_off_by_one,off_by_one,39,1'b0 -> 1'b1,killed,T1,tests,5,50,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x2 got=ffffffff exp=00000001
+MISMATCH rand1000 x7 got=fffffffe exp=00000000
+MISMATCH rand1000 x18 got=fffffffe exp=00000000
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=5 total=96","MISMATCH rand2000 x4 got=fffffffe exp=00000000
+MISMATCH rand2000 x27 got=e86f63fb exp=e86f63fd
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,30be77c3a9,const_off_by_one,off_by_one,40,1'b0 -> 1'b1,killed,T1,tests,3,41,,,,"MISMATCH rand1000 x10 got=80000000 exp=00000002
+MISMATCH rand1000 x29 got=ffffffff exp=00000001
+MISMATCH rand1000 x30 got=fffffffe exp=00000000
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2001 x14 got=fffffffe exp=00000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,097b4aac81,case_swap,decode,34,swap bodies of 'ALU_ADD' and 'ALU_SUB',killed,T1,tests,33,312,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,f158b343f8,case_swap,decode,35,swap bodies of 'ALU_SUB' and 'ALU_AND',killed,T1,tests,2,94,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,49f652f3f8,case_swap,decode,36,swap bodies of 'ALU_AND' and 'ALU_OR',killed,T1,tests,2,103,,,,"MISMATCH rand1000 x24 got=00000013 exp=41b874df
+MISMATCH rand1000 x27 got=41b876db exp=00000402
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 x2 got=d2c9cdaf exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x17 got=308185a0 exp=7fffffff
+MISMATCH rand2000 x20 got=00000068 exp=e86f63fd
+MISMATCH rand2000 x21 got=d2c9c52c exp=fa675433
+MISMATCH rand2000 x22 got=00010000 exp=10000000
+MISMATCH rand2000 x23 got=00011000 exp=10001000
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,46eec7053f,case_swap,decode,37,swap bodies of 'ALU_OR' and 'ALU_XOR',killed,T1,tests,1,51,,,,"MISMATCH rand1000 x24 got=41b874cc exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x8 got=fffffff7 exp=fffff277
+MISMATCH rand2000 x17 got=4f7e7a5f exp=7fffffff
+MISMATCH rand2000 x20 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 x24 got=cb29c135 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d958b exp=a29dfd8b
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,e6fee9379e,case_swap,decode,38,swap bodies of 'ALU_XOR' and 'ALU_SLT',killed,T1,tests,4,90,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,36df118933,case_swap,decode,39,swap bodies of 'ALU_SLT' and 'ALU_SLTU',killed,T1,tests,2,63,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 x13 got=00000000 exp=800001e4
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000000 exp=30818784
+MISMATCH rand2000 mem[0x000010b0] got=f51b7046 exp=f2795235
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,96b8565146,case_swap,decode,40,swap bodies of 'ALU_SLTU' and 'ALU_SLL',killed,T1,tests,5,94,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x10 got=00000001 exp=00000002
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+MISMATCH rand1000 x29 got=02200000 exp=00000001
+MISMATCH rand1000 x30 got=3a481fd2 exp=00000000
+RTLGYM_RESULT errors=5 total=96","MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x6 got=00000001 exp=00000000
+MISMATCH rand2000 x7 got=000006d6 exp=000006d7
+MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,c6826e3b50,case_swap,decode,41,swap bodies of 'ALU_SLL' and 'ALU_SRL',killed,T2,tests,0,62,,,,,"MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x22 got=00000008 exp=10000000
+MISMATCH rand2000 x23 got=00001008 exp=10001000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_alu.sv,2a6a76fc0b,case_swap,decode,42,swap bodies of 'ALU_SRL' and 'ALU_SRA',killed,T2,tests,0,13,,,,,"MISMATCH rand2000 x22 got=f0000000 exp=10000000
+MISMATCH rand2000 x23 got=f0001000 exp=10001000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/decoder.sv,828e82fed4,slice_off_by_one,off_by_one,14,[6:0] -> [5:0],killed,T1,tests,16,185,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00002ee4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00002ee4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,ea133c47c8,slice_off_by_one,off_by_one,14,[6:0] -> [7:0],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,7a933e97cf,slice_off_by_one,off_by_one,15,[11:7] -> [10:7],killed,T1,tests,28,423,,,,"MISMATCH rand1000 x1 got=ffffffcf exp=6762647c
+MISMATCH rand1000 x2 got=00000000 exp=00000001
+MISMATCH rand1000 x4 got=00000247 exp=970dca9b
+MISMATCH rand1000 x5 got=00000546 exp=0000001f
+MISMATCH rand1000 x6 got=00000555 exp=80000001
+MISMATCH rand1000 x8 got=ffffffcf exp=3a481fd2
+MISMATCH rand1000 x9 got=00000180 exp=41b874d3
+MISMATCH rand1000 x10 got=00000000 exp=00000002
+RTLGYM_RESULT errors=28 total=96","MISMATCH rand2000 x1 got=00000000 exp=f2795235
+MISMATCH rand2000 x2 got=00000001 exp=00000403
+MISMATCH rand2000 x3 got=00000433 exp=8f477000
+MISMATCH rand2000 x4 got=fffffd10 exp=00000000
+MISMATCH rand2000 x5 got=0000001f exp=f27a372f
+MISMATCH rand2000 x6 got=000003b9 exp=00000000
+MISMATCH rand2000 x7 got=fffffec1 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+RTLGYM_RESULT errors=37 total=96",
+rv32i_cpu,rtl/decoder.sv,aac1e01f1f,slice_off_by_one,off_by_one,15,[11:7] -> [12:7],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,6aaefcbe9c,slice_off_by_one,off_by_one,16,[14:12] -> [13:12],killed,T1,tests,8,178,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/decoder.sv,8a4d122a17,slice_off_by_one,off_by_one,16,[14:12] -> [15:12],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,54459c9c5f,slice_off_by_one,off_by_one,17,[19:15] -> [18:15],killed,T1,tests,19,396,,,,"MISMATCH rand1000 x1 got=3a48247c exp=6762647c
+MISMATCH rand1000 x4 got=55555574 exp=970dca9b
+MISMATCH rand1000 x9 got=ffffffac exp=41b874d3
+MISMATCH rand1000 x10 got=00000001 exp=00000002
+MISMATCH rand1000 x16 got=000004aa exp=2d1a44aa
+MISMATCH rand1000 x17 got=ab79b7d3 exp=b45697ce
+MISMATCH rand1000 x18 got=00000001 exp=00000000
+MISMATCH rand1000 x19 got=80000001 exp=00000000
+RTLGYM_RESULT errors=19 total=96","MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=35 total=96",
+rv32i_cpu,rtl/decoder.sv,82440e041c,slice_off_by_one,off_by_one,17,[19:15] -> [20:15],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,81b48ed305,slice_off_by_one,off_by_one,18,[24:20] -> [23:20],killed,T1,tests,3,155,,,,"MISMATCH rand1000 x1 got=3a481fd2 exp=6762647c
+MISMATCH rand1000 x10 got=00000000 exp=00000002
+MISMATCH rand1000 x30 got=00000001 exp=00000000
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x5 got=f2795235 exp=f27a372f
+MISMATCH rand2000 x8 got=f27ca135 exp=fffff277
+MISMATCH rand2000 x10 got=34d63a84 exp=34d63972
+MISMATCH rand2000 x14 got=cf8995cb exp=34d63a87
+MISMATCH rand2000 x21 got=1a8043e9 exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=00000001 exp=10001000
+RTLGYM_RESULT errors=15 total=96",
+rv32i_cpu,rtl/decoder.sv,80841dcfb9,slice_off_by_one,off_by_one,18,[24:20] -> [25:20],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,b65bedd681,slice_off_by_one,off_by_one,19,[31:25] -> [30:25],survived,,,0,0,,,,,,
+rv32i_cpu,rtl/decoder.sv,9d39458fa2,slice_off_by_one,off_by_one,19,[31:25] -> [32:25],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,979d7cdd98,slice_off_by_one,off_by_one,37,[31:20] -> [30:20],killed,T1,tests,16,100,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=80001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=80001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=ffc10113 exp=00000007
+MISMATCH bubble_sort x15 got=00000001 exp=00000007
+MISMATCH bubble_sort pc got=00000054 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=80001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=80001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=ffc10113 exp=00000007
+MISMATCH bubble_sort x15 got=00000001 exp=00000007
+MISMATCH bubble_sort pc got=00000054 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,4cae0bcf96,slice_off_by_one,off_by_one,37,[31:20] -> [32:20],killed,T1,tests,41,471,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=xxxxxxxx exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=xxxxxxxx exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/decoder.sv,ad50823cc1,slice_off_by_one,off_by_one,41,[31:25] -> [30:25],killed,T1,tests,3,3,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/decoder.sv,ba4b8799b7,slice_off_by_one,off_by_one,41,[31:25] -> [32:25],killed,T1,tests,8,91,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,2867c9249d,slice_off_by_one,off_by_one,41,[11:7] -> [10:7],killed,T1,tests,10,158,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=0000013c exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=0000013c exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,0469586bb4,slice_off_by_one,off_by_one,41,[11:7] -> [12:7],killed,T1,tests,7,115,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,c749113203,slice_off_by_one,off_by_one,45,[30:25] -> [29:25],killed,T1,tests,6,6,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ebc exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ebc exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,9e24b53878,slice_off_by_one,off_by_one,45,[30:25] -> [31:25],survived,,,0,0,,,,,,
+rv32i_cpu,rtl/decoder.sv,664381f1b0,slice_off_by_one,off_by_one,45,[11:8] -> [10:8],killed,T1,tests,9,173,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002f2c exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002f2c exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,3570718a8a,slice_off_by_one,off_by_one,45,[11:8] -> [12:8],killed,T1,tests,12,159,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffff74 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffff74 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,dfa7e9499e,slice_off_by_one,off_by_one,49,[31:12] -> [30:12],killed,T1,tests,7,98,,,,"MISMATCH rand1000 x6 got=00000001 exp=80000001
+MISMATCH rand1000 x14 got=4fbd2409 exp=cfbd2409
+MISMATCH rand1000 x17 got=345697ce exp=b45697ce
+MISMATCH rand1000 x23 got=ffffffff exp=7fffffff
+MISMATCH rand1000 x26 got=5e933d80 exp=de933d80
+MISMATCH rand1000 mem[0x00001018] got=00000001 exp=80000001
+MISMATCH rand1000 mem[0x000010e0] got=4fbd2409 exp=cfbd2409
+RTLGYM_RESULT errors=7 total=96","MISMATCH rand2000 x1 got=751b7046 exp=f2795235
+MISMATCH rand2000 x3 got=0f477000 exp=8f477000
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 x9 got=1df38aaa exp=9df38aaa
+MISMATCH rand2000 x11 got=ffffffff exp=7fffffff
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x16 got=751b700c exp=f51b700c
+RTLGYM_RESULT errors=19 total=96",
+rv32i_cpu,rtl/decoder.sv,d396370ba2,slice_off_by_one,off_by_one,49,[31:12] -> [32:12],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,93a2ba8a8f,slice_off_by_one,off_by_one,53,[19:12] -> [18:12],killed,T1,tests,7,7,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ecc exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ecc exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,eb5785a552,slice_off_by_one,off_by_one,53,[19:12] -> [20:12],survived,,,0,0,,,,,,
+rv32i_cpu,rtl/decoder.sv,48a338e309,slice_off_by_one,off_by_one,53,[30:21] -> [29:21],killed,T1,tests,7,7,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ecc exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=80002ecc exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,6deb0ec210,slice_off_by_one,off_by_one,53,[30:21] -> [31:21],survived,,,0,0,,,,,,
+rv32i_cpu,rtl/decoder.sv,205fa7b46f,const_off_by_one,off_by_one,23,7'b0110111 -> 7'b0111000,killed,T1,tests,30,325,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,3394809404,const_off_by_one,off_by_one,23,7'b0110111 -> 7'b0110110,killed,T1,tests,30,325,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,389937c933,const_off_by_one,off_by_one,24,7'b0010111 -> 7'b0011000,killed,T2,tests,0,16,,,,,"MISMATCH rand2001 x28 got=0000016c exp=2ef8e16c
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/decoder.sv,c12b9ac798,const_off_by_one,off_by_one,24,7'b0010111 -> 7'b0010110,killed,T2,tests,0,16,,,,,"MISMATCH rand2001 x28 got=0000016c exp=2ef8e16c
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/decoder.sv,d39d9c3e84,const_off_by_one,off_by_one,25,7'b1101111 -> 7'b1110000,killed,T1,tests,26,269,,,,"MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000008 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000008 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,1d523767f1,const_off_by_one,off_by_one,25,7'b1101111 -> 7'b1101110,killed,T1,tests,26,269,,,,"MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000008 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000008 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,01cbe61cc2,const_off_by_one,off_by_one,26,7'b1100111 -> 7'b1101000,killed,T2,tests,0,337,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/decoder.sv,1bc5a72d1d,const_off_by_one,off_by_one,26,7'b1100111 -> 7'b1100110,killed,T2,tests,0,337,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/decoder.sv,6a43a85bc8,const_off_by_one,off_by_one,27,7'b1100011 -> 7'b1100100,killed,T1,tests,26,359,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000104 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000104 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,5f4722fdb8,const_off_by_one,off_by_one,27,7'b1100011 -> 7'b1100010,killed,T1,tests,26,359,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000104 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000104 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/decoder.sv,1882729264,const_off_by_one,off_by_one,28,7'b0000011 -> 7'b0000100,killed,T1,tests,5,69,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,857cd741dd,const_off_by_one,off_by_one,28,7'b0000011 -> 7'b0000010,killed,T1,tests,5,69,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,f6f527d927,const_off_by_one,off_by_one,29,7'b0100011 -> 7'b0100100,killed,T1,tests,9,103,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,4fa7635ba9,const_off_by_one,off_by_one,29,7'b0100011 -> 7'b0100010,killed,T1,tests,9,103,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/decoder.sv,385f882700,const_off_by_one,off_by_one,30,7'b0010011 -> 7'b0010100,killed,T1,tests,32,266,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/decoder.sv,04d89230b6,const_off_by_one,off_by_one,30,7'b0010011 -> 7'b0010010,killed,T1,tests,32,266,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/decoder.sv,099debfcaf,const_off_by_one,off_by_one,31,7'b0110011 -> 7'b0110100,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,7a7d71e1f1,const_off_by_one,off_by_one,31,7'b0110011 -> 7'b0110010,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/decoder.sv,f4a76dc874,const_off_by_one,off_by_one,45,1'b0 -> 1'b1,killed,T1,tests,27,370,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=030020b5 exp=00000007
+MISMATCH bubble_sort pc got=00002ebd exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=030020b5 exp=00000007
+MISMATCH bubble_sort pc got=00002ebd exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,bd84accb4e,const_off_by_one,off_by_one,49,12'b0 -> 12'b1,killed,T1,tests,32,347,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450d exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fed exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450d exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fed exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,8e3541dcb1,const_off_by_one,off_by_one,53,1'b0 -> 1'b1,killed,T1,tests,27,278,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002ff9 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002ff9 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,5425c300bb,const_off_by_one,off_by_one,56,32'b0 -> 32'b1,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/decoder.sv,9a3f5962be,case_swap,decode,37,"swap bodies of 'OP_IMM, OP_LOAD, OP_JALR' and 'OP_STORE'",killed,T1,tests,34,453,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000244c exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=0000014a exp=00000150
+MISMATCH bubble_sort x11 got=0000000b exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffef exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000244c exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=0000014a exp=00000150
+MISMATCH bubble_sort x11 got=0000000b exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffef exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/decoder.sv,08441832b1,case_swap,decode,41,swap bodies of 'OP_STORE' and 'OP_BRANCH',killed,T1,tests,3,18,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/decoder.sv,fb5b3b75c5,case_swap,decode,45,"swap bodies of 'OP_BRANCH' and 'OP_LUI, OP_AUIPC'",killed,T1,tests,41,462,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000250e exp=00001ffc
+MISMATCH bubble_sort x8 got=ffffffee exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000250e exp=00001ffc
+MISMATCH bubble_sort x8 got=ffffffee exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/decoder.sv,4e93a4422e,case_swap,decode,49,"swap bodies of 'OP_LUI, OP_AUIPC' and 'OP_JAL'",killed,T1,tests,38,386,,,,"MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=11802ee0 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=11802ee0 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,d381c9c929,const_off_by_one,off_by_one,21,7'b0110111 -> 7'b0111000,killed,T1,tests,30,323,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,9a81f19cd5,const_off_by_one,off_by_one,21,7'b0110111 -> 7'b0110110,killed,T1,tests,30,323,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,a2c473a0eb,const_off_by_one,off_by_one,22,7'b0010111 -> 7'b0011000,killed,T2,tests,0,348,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/control.sv,86e53e6941,const_off_by_one,off_by_one,22,7'b0010111 -> 7'b0010110,killed,T2,tests,0,348,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/control.sv,b5bd155584,const_off_by_one,off_by_one,23,7'b1101111 -> 7'b1110000,killed,T1,tests,14,84,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,5590c67ff1,const_off_by_one,off_by_one,23,7'b1101111 -> 7'b1101110,killed,T1,tests,14,84,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,97d6bac4a6,const_off_by_one,off_by_one,24,7'b1100111 -> 7'b1101000,killed,T1,tests,6,50,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,003fb4017f,const_off_by_one,off_by_one,24,7'b1100111 -> 7'b1100110,killed,T1,tests,6,50,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,3362ae5d0c,const_off_by_one,off_by_one,25,7'b1100011 -> 7'b1100100,killed,T1,tests,6,77,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,441c0a53c5,const_off_by_one,off_by_one,25,7'b1100011 -> 7'b1100010,killed,T1,tests,6,77,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,47a76d2748,const_off_by_one,off_by_one,26,7'b0000011 -> 7'b0000100,killed,T1,tests,7,66,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,df393a68e8,const_off_by_one,off_by_one,26,7'b0000011 -> 7'b0000010,killed,T1,tests,7,66,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,f45aa0d1eb,const_off_by_one,off_by_one,27,7'b0100011 -> 7'b0100100,killed,T1,tests,8,91,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,d8ff53fc01,const_off_by_one,off_by_one,27,7'b0100011 -> 7'b0100010,killed,T1,tests,8,91,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,c2605b1796,const_off_by_one,off_by_one,28,7'b0010011 -> 7'b0010100,killed,T1,tests,33,282,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,690d9e578f,const_off_by_one,off_by_one,28,7'b0010011 -> 7'b0010010,killed,T1,tests,33,282,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,45f5bbb3b5,const_off_by_one,off_by_one,29,7'b0110011 -> 7'b0110100,killed,T1,tests,12,198,,,,"MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,d7532ef938,const_off_by_one,off_by_one,29,7'b0110011 -> 7'b0110010,killed,T1,tests,12,198,,,,"MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,32c88fb156,const_off_by_one,off_by_one,34,4'b0000 -> 4'b0001,killed,T1,tests,33,310,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002014 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=fffffeb0 exp=00000150
+MISMATCH bubble_sort x11 got=fffffff8 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,5e80bfee3f,const_off_by_one,off_by_one,34,4'b0001 -> 4'b0010,killed,T1,tests,1,63,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,359bda00de,const_off_by_one,off_by_one,34,4'b0001 -> 4'b0000,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x10 got=34d63b9a exp=34d63972
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=3b8001e4 exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/control.sv,8b7b586fe8,const_off_by_one,off_by_one,34,4'b0010 -> 4'b0011,killed,T1,tests,1,41,,,,"MISMATCH rand1000 x27 got=41b876db exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=fa675db3 exp=00000403
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x22 got=00001000 exp=10000000
+MISMATCH rand2000 x23 got=00002000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,937daafb7b,const_off_by_one,off_by_one,34,4'b0010 -> 4'b0001,killed,T1,tests,1,41,,,,"MISMATCH rand1000 x27 got=41b86ec9 exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=0598b950 exp=00000403
+MISMATCH rand2000 x15 got=800004fe exp=80000000
+MISMATCH rand2000 x22 got=00008000 exp=10000000
+MISMATCH rand2000 x23 got=00009000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,97de6a64a0,const_off_by_one,off_by_one,34,4'b0011 -> 4'b0100,killed,T1,tests,1,25,,,,"MISMATCH rand1000 x24 got=41b874cc exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x17 got=4f7e7a5f exp=7fffffff
+MISMATCH rand2000 x20 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 x24 got=cb29c135 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d958b exp=a29dfd8b
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,4a915cc9af,const_off_by_one,off_by_one,34,4'b0011 -> 4'b0010,killed,T1,tests,1,63,,,,"MISMATCH rand1000 x24 got=00000013 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000500 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x17 got=308185a0 exp=7fffffff
+MISMATCH rand2000 x20 got=00000068 exp=e86f63fd
+MISMATCH rand2000 x21 got=d2c9c52c exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x24 got=34d63a82 exp=fffffbb7
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/control.sv,0b210d9f08,const_off_by_one,off_by_one,35,4'b0100 -> 4'b0101,killed,T1,tests,1,37,,,,"MISMATCH rand1000 x20 got=00000000 exp=00001247
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x7 got=00000001 exp=000006d7
+MISMATCH rand2000 x8 got=00000000 exp=fffff277
+MISMATCH rand2000 x30 got=00000001 exp=800003bb
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,70f8ffdf0d,const_off_by_one,off_by_one,35,4'b0100 -> 4'b0011,killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x8 got=fffffff7 exp=fffff277
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,dcfcfecdec,const_off_by_one,off_by_one,35,4'b0101 -> 4'b0110,killed,T2,tests,0,38,,,,,"MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 mem[0x000010b0] got=f51b7046 exp=f2795235
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,554c704c61,const_off_by_one,off_by_one,35,4'b0101 -> 4'b0100,killed,T1,tests,3,61,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,c18cf65d5e,const_off_by_one,off_by_one,35,4'b0110 -> 4'b0111,killed,T1,tests,4,50,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+MISMATCH rand1000 x29 got=02200000 exp=00000001
+MISMATCH rand1000 x30 got=3a481fd2 exp=00000000
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,07a51169de,const_off_by_one,off_by_one,35,4'b0110 -> 4'b0101,killed,T1,tests,2,29,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,a643ad2814,const_off_by_one,off_by_one,35,4'b0111 -> 4'b1000,killed,T2,tests,0,39,,,,,"MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,5ee23e65ae,const_off_by_one,off_by_one,35,4'b0111 -> 4'b0110,killed,T1,tests,1,49,,,,"MISMATCH rand1000 x10 got=00000000 exp=00000002
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x6 got=00000001 exp=00000000
+MISMATCH rand2000 x7 got=000006d6 exp=000006d7
+MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,cc3bd18d97,const_off_by_one,off_by_one,36,4'b1000 -> 4'b1001,killed,T2,tests,0,8,,,,,"MISMATCH rand2000 x22 got=f0000000 exp=10000000
+MISMATCH rand2000 x23 got=f0001000 exp=10001000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,f24a4ac955,const_off_by_one,off_by_one,36,4'b1000 -> 4'b0111,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x22 got=00000008 exp=10000000
+MISMATCH rand2000 x23 got=00001008 exp=10001000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,ece302e878,const_off_by_one,off_by_one,36,4'b1001 -> 4'b1010,killed,T2,tests,0,27,,,,,"MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x27 got=e86f63fe exp=e86f63fd
+MISMATCH rand2000 x29 got=00000000 exp=3fffffff
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,defa5fe6ee,const_off_by_one,off_by_one,36,4'b1001 -> 4'b1000,killed,T2,tests,0,6,,,,,"MISMATCH rand2007 x12 got=0000000f exp=ffffffff
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,c1314dd009,const_off_by_one,off_by_one,41,1'b0 -> 1'b1,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/control.sv,1d505d59a4,const_off_by_one,off_by_one,42,1'b0 -> 1'b1,killed,T1,tests,13,117,,,,"MISMATCH bubble_sort x12 got=00001fc0 exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort x24 got=00001fc4 exp=00000000
+MISMATCH bubble_sort x28 got=00001fc8 exp=00000000
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x12 got=00001fc0 exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort x24 got=00001fc4 exp=00000000
+MISMATCH bubble_sort x28 got=00001fc8 exp=00000000
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,3d1ed17357,const_off_by_one,off_by_one,43,1'b0 -> 1'b1,killed,T1,tests,8,79,,,,"MISMATCH rand1000 x1 got=2d1a447c exp=6762647c
+MISMATCH rand1000 x2 got=00000000 exp=00000001
+MISMATCH rand1000 x4 got=41b87a9b exp=970dca9b
+MISMATCH rand1000 x8 got=ffffffd2 exp=3a481fd2
+MISMATCH rand1000 x11 got=41b87a9b exp=ffffffff
+MISMATCH rand1000 x13 got=00000555 exp=55555555
+MISMATCH rand1000 x22 got=00000555 exp=55555555
+MISMATCH rand1000 x28 got=0000014c exp=0000014d
+RTLGYM_RESULT errors=8 total=96","MISMATCH rand2000 x2 got=00000001 exp=00000403
+MISMATCH rand2000 x8 got=f27ca135 exp=fffff277
+MISMATCH rand2000 x21 got=0000001f exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x29 got=0000010c exp=3fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,cd5129a2bf,const_off_by_one,off_by_one,44,1'b0 -> 1'b1,killed,T1,tests,17,227,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,f93d6dac13,const_off_by_one,off_by_one,45,1'b0 -> 1'b1,killed,T1,tests,34,360,,,,"MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=000000ec exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=000000ec exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,0265206df9,const_off_by_one,off_by_one,46,1'b0 -> 1'b1,killed,T1,tests,37,403,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000005 exp=00000007
+MISMATCH bubble_sort x15 got=00000001 exp=00000007
+MISMATCH bubble_sort pc got=0000005a exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000005 exp=00000007
+MISMATCH bubble_sort x15 got=00000001 exp=00000007
+MISMATCH bubble_sort pc got=0000005a exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,76af94df7b,const_off_by_one,off_by_one,47,1'b0 -> 1'b1,killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/control.sv,ed31f4086e,const_off_by_one,off_by_one,48,1'b0 -> 1'b1,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/control.sv,cfe644dd47,const_off_by_one,off_by_one,49,1'b0 -> 1'b1,killed,T1,tests,36,451,,,,"MISMATCH bubble_sort x1 got=fffffed8 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=fffffed8 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,42f924ce8f,const_off_by_one,off_by_one,50,1'b0 -> 1'b1,killed,T1,tests,43,439,,,,"MISMATCH bubble_sort x1 got=00000010 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffe0 exp=00001ffc
+MISMATCH bubble_sort x8 got=0000004c exp=00000000
+MISMATCH bubble_sort x10 got=00000284 exp=00000150
+MISMATCH bubble_sort x11 got=00000138 exp=00000008
+MISMATCH bubble_sort x13 got=00000034 exp=00000150
+MISMATCH bubble_sort x14 got=000000ac exp=00000007
+MISMATCH bubble_sort x15 got=000000cd exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=00000010 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffe0 exp=00001ffc
+MISMATCH bubble_sort x8 got=0000004c exp=00000000
+MISMATCH bubble_sort x10 got=00000284 exp=00000150
+MISMATCH bubble_sort x11 got=00000138 exp=00000008
+MISMATCH bubble_sort x13 got=00000034 exp=00000150
+MISMATCH bubble_sort x14 got=000000ac exp=00000007
+MISMATCH bubble_sort x15 got=000000cd exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,d60d938d08,const_off_by_one,off_by_one,54,1'b1 -> 1'b0,killed,T1,tests,12,198,,,,"MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x1 got=00000018 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002010 exp=00000000
+MISMATCH bubble_sort pc got=00000130 exp=0000000c
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,cdb2bc2898,const_off_by_one,off_by_one,55,1'b0 -> 1'b1,killed,T1,tests,5,132,,,,"MISMATCH rand1000 x1 got=3a481fd2 exp=6762647c
+MISMATCH rand1000 x2 got=00000000 exp=00000001
+MISMATCH rand1000 x4 got=41b87546 exp=970dca9b
+MISMATCH rand1000 x24 got=0000001f exp=41b874df
+MISMATCH rand1000 x28 got=0000014c exp=0000014d
+RTLGYM_RESULT errors=5 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x5 got=f2795235 exp=f27a372f
+MISMATCH rand2000 x6 got=fffffe00 exp=00000000
+MISMATCH rand2000 x7 got=fffff8d7 exp=000006d7
+MISMATCH rand2000 x8 got=f27ca135 exp=fffff277
+MISMATCH rand2000 x10 got=34d63a86 exp=34d63972
+MISMATCH rand2000 x12 got=7fffffff exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+RTLGYM_RESULT errors=18 total=96",
+rv32i_cpu,rtl/control.sv,679ca4820f,const_off_by_one,off_by_one,57,4'b0_000 -> 4'b0001,killed,T2,tests,0,30,,,,,"MISMATCH rand2000 x6 got=fffffc00 exp=00000000
+MISMATCH rand2000 x7 got=fffffad7 exp=000006d7
+MISMATCH rand2000 x12 got=fffffffe exp=80000000
+MISMATCH rand2000 x13 got=000001e2 exp=800001e4
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x30 got=fffffc45 exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,e87973af60,const_off_by_one,off_by_one,58,4'b1_000 -> 4'b1001,killed,T2,tests,0,16,,,,,"MISMATCH rand2000 x10 got=34d63b9a exp=34d63972
+MISMATCH rand2000 mem[0x00001078] got=34d63b9a exp=34d63972
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,d0b052886e,const_off_by_one,off_by_one,58,4'b1_000 -> 4'b0111,killed,T2,tests,0,35,,,,,"MISMATCH rand2000 x2 got=0598b950 exp=00000403
+MISMATCH rand2000 x10 got=34d63b9a exp=34d63972
+MISMATCH rand2000 x22 got=00008000 exp=10000000
+MISMATCH rand2000 x23 got=00009000 exp=10001000
+MISMATCH rand2000 mem[0x00001078] got=34d63b9a exp=34d63972
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,d7c86db02f,const_off_by_one,off_by_one,59,4'b0_001 -> 4'b0010,killed,T1,tests,4,52,,,,"MISMATCH rand1000 x2 got=00000000 exp=00000001
+MISMATCH rand1000 x7 got=37565840 exp=00000000
+MISMATCH rand1000 x18 got=6912a800 exp=00000000
+MISMATCH rand1000 x28 got=0000014c exp=0000014d
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x4 got=7ffffffe exp=00000000
+MISMATCH rand2000 x6 got=fffffc00 exp=00000000
+MISMATCH rand2000 x7 got=fffffad7 exp=000006d7
+MISMATCH rand2000 x12 got=fffffffe exp=80000000
+MISMATCH rand2000 x13 got=000001e2 exp=800001e4
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x27 got=686f63fb exp=e86f63fd
+MISMATCH rand2000 x30 got=fffffc45 exp=800003bb
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/control.sv,7c82ca4aff,const_off_by_one,off_by_one,59,4'b0_001 -> 4'b0000,killed,T2,tests,0,30,,,,,"MISMATCH rand2000 x6 got=fffffc00 exp=00000000
+MISMATCH rand2000 x7 got=fffffad7 exp=000006d7
+MISMATCH rand2000 x12 got=fffffffe exp=80000000
+MISMATCH rand2000 x13 got=000001e2 exp=800001e4
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x30 got=fffffc45 exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,43e30f6691,const_off_by_one,off_by_one,60,4'b0_010 -> 4'b0011,killed,T1,tests,4,34,,,,"MISMATCH rand1000 x2 got=3a481fd2 exp=00000001
+MISMATCH rand1000 x7 got=66eacb08 exp=00000000
+MISMATCH rand1000 x18 got=5a348954 exp=00000000
+MISMATCH rand1000 x28 got=3a48211e exp=0000014d
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x4 got=40000000 exp=00000000
+MISMATCH rand2000 x27 got=286f63fd exp=e86f63fd
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,c0553fc3bc,const_off_by_one,off_by_one,60,4'b0_010 -> 4'b0001,killed,T1,tests,4,25,,,,"MISMATCH rand1000 x2 got=3a481fd2 exp=00000001
+MISMATCH rand1000 x7 got=66eacb08 exp=00000000
+MISMATCH rand1000 x18 got=5a348954 exp=00000000
+MISMATCH rand1000 x28 got=3a48211e exp=0000014d
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x4 got=40000000 exp=00000000
+MISMATCH rand2000 x27 got=286f63fd exp=e86f63fd
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,6d558db15f,const_off_by_one,off_by_one,61,4'b0_011 -> 4'b0100,killed,T1,tests,1,43,,,,"MISMATCH rand1000 x30 got=3a481fd2 exp=00000000
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2002 x11 got=00000001 exp=057eb8b8
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,ff991dbbc9,const_off_by_one,off_by_one,61,4'b0_011 -> 4'b0010,killed,T1,tests,1,30,,,,"MISMATCH rand1000 x30 got=3a481fd2 exp=00000000
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2003 x6 got=00002000 exp=00000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,607256f8e6,const_off_by_one,off_by_one,62,4'b0_100 -> 4'b0101,killed,T2,tests,0,33,,,,,"MISMATCH rand2000 x21 got=fa674433 exp=fa675433
+MISMATCH rand2000 x22 got=80000402 exp=10000000
+MISMATCH rand2000 x23 got=80001402 exp=10001000
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,10f57aa97c,const_off_by_one,off_by_one,62,4'b0_100 -> 4'b0011,killed,T2,tests,0,16,,,,,"MISMATCH rand2002 x8 got=0afcbde0 exp=00000000
+MISMATCH rand2002 x11 got=057f4538 exp=057eb8b8
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,bd07f2cc3f,const_off_by_one,off_by_one,63,4'b0_101 -> 4'b0110,killed,T1,tests,1,39,,,,"MISMATCH rand1000 x24 got=00000000 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x17 got=00000000 exp=7fffffff
+MISMATCH rand2000 x21 got=fa676433 exp=fa675433
+MISMATCH rand2000 x22 got=80000404 exp=10000000
+MISMATCH rand2000 x23 got=80001404 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,cf87a00355,const_off_by_one,off_by_one,63,4'b0_101 -> 4'b0100,killed,T2,tests,0,17,,,,,"MISMATCH rand2000 x21 got=fa676433 exp=fa675433
+MISMATCH rand2000 x22 got=80000404 exp=10000000
+MISMATCH rand2000 x23 got=80001404 exp=10001000
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,53c8a8a036,const_off_by_one,off_by_one,64,4'b1_101 -> 4'b1110,killed,T2,tests,0,22,,,,,"MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x2 got=ea005011 exp=00000403
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x5 got=f51c5540 exp=f27a372f
+MISMATCH rand2000 x8 got=10ef8425 exp=fffff277
+MISMATCH rand2000 x22 got=00004000 exp=10000000
+MISMATCH rand2000 x23 got=00005000 exp=10001000
+MISMATCH rand2000 x27 got=e86f63fe exp=e86f63fd
+RTLGYM_RESULT errors=10 total=96",
+rv32i_cpu,rtl/control.sv,530ffaef39,const_off_by_one,off_by_one,64,4'b1_101 -> 4'b1100,killed,T2,tests,0,22,,,,,"MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x2 got=ea005011 exp=00000403
+MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x5 got=f51c5540 exp=f27a372f
+MISMATCH rand2000 x8 got=10ef8425 exp=fffff277
+MISMATCH rand2000 x22 got=00004000 exp=10000000
+MISMATCH rand2000 x23 got=00005000 exp=10001000
+MISMATCH rand2000 x27 got=e86f63fe exp=e86f63fd
+RTLGYM_RESULT errors=10 total=96",
+rv32i_cpu,rtl/control.sv,754f41d20f,const_off_by_one,off_by_one,65,4'b0_110 -> 4'b0111,killed,T1,tests,1,31,,,,"MISMATCH rand1000 x24 got=41b874f2 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=fa675db3 exp=00000403
+MISMATCH rand2000 x17 got=b081859f exp=7fffffff
+MISMATCH rand2000 x22 got=00001000 exp=10000000
+MISMATCH rand2000 x23 got=00002000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,02aa6e9ebc,const_off_by_one,off_by_one,65,4'b0_110 -> 4'b0101,killed,T1,tests,1,12,,,,"MISMATCH rand1000 x24 got=41b874f2 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x17 got=b081859f exp=7fffffff
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,05c600abbd,const_off_by_one,off_by_one,66,4'b0_111 -> 4'b1000,killed,T2,tests,0,20,,,,,"MISMATCH rand2000 x2 got=fa6761b6 exp=00000403
+MISMATCH rand2000 x22 got=00000200 exp=10000000
+MISMATCH rand2000 x23 got=00001200 exp=10001000
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,c913cd34c7,const_off_by_one,off_by_one,66,4'b0_111 -> 4'b0110,killed,T2,tests,0,20,,,,,"MISMATCH rand2000 x2 got=fa6761b6 exp=00000403
+MISMATCH rand2000 x22 got=00000200 exp=10000000
+MISMATCH rand2000 x23 got=00001200 exp=10001000
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,723b7f8716,const_off_by_one,off_by_one,72,1'b1 -> 1'b0,killed,T1,tests,33,282,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,4af14f3c31,const_off_by_one,off_by_one,73,1'b1 -> 1'b0,killed,T1,tests,31,277,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002000 exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00002000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00002000 exp=00000007
+MISMATCH bubble_sort x15 got=00001c4c exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00002000 exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00002000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00002000 exp=00000007
+MISMATCH bubble_sort x15 got=00001c4c exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,19c195e3c6,const_off_by_one,off_by_one,75,3'b000 -> 3'b001,killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x6 got=80000009 exp=00000000
+MISMATCH rand2000 x7 got=800006de exp=000006d7
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,da1ac32741,const_off_by_one,off_by_one,76,3'b010 -> 3'b011,killed,T2,tests,0,30,,,,,"MISMATCH rand2001 x5 got=000014c0 exp=0000014c
+MISMATCH rand2001 x11 got=600fa71f exp=00000000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,56934c897b,const_off_by_one,off_by_one,76,3'b010 -> 3'b001,killed,T2,tests,0,48,,,,,"MISMATCH rand2000 x6 got=00000001 exp=00000000
+MISMATCH rand2000 x7 got=000006d6 exp=000006d7
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,eea7e541d9,const_off_by_one,off_by_one,77,3'b011 -> 3'b100,killed,T1,tests,3,32,,,,"MISMATCH rand1000 x10 got=00000400 exp=00000002
+MISMATCH rand1000 x20 got=00000000 exp=00001247
+MISMATCH rand1000 x29 got=000005c1 exp=00000001
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2000 x7 got=00000001 exp=000006d7
+MISMATCH rand2000 x8 got=00000001 exp=fffff277
+MISMATCH rand2000 x30 got=00000000 exp=800003bb
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,427cb42257,const_off_by_one,off_by_one,77,3'b011 -> 3'b010,killed,T1,tests,2,9,,,,"MISMATCH rand1000 x10 got=00000400 exp=00000002
+MISMATCH rand1000 x29 got=000005c1 exp=00000001
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2001 x14 got=40c0e12b exp=00000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,45df9097ee,const_off_by_one,off_by_one,78,3'b100 -> 3'b101,killed,T2,tests,0,35,,,,,"MISMATCH rand2000 x8 got=00000d77 exp=fffff277
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,8fec89b189,const_off_by_one,off_by_one,78,3'b100 -> 3'b011,killed,T2,tests,0,12,,,,,"MISMATCH rand2000 x8 got=00000d77 exp=fffff277
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,0f183be121,const_off_by_one,off_by_one,79,3'b110 -> 3'b111,killed,T1,tests,1,36,,,,"MISMATCH rand1000 x27 got=41b876db exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x20 got=e86f6465 exp=e86f63fd
+MISMATCH rand2000 x24 got=34d63639 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6465 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d658b exp=a29dfd8b
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,0a97c318b7,const_off_by_one,off_by_one,79,3'b110 -> 3'b101,killed,T2,tests,0,37,,,,,"MISMATCH rand2000 x20 got=e86f6465 exp=e86f63fd
+MISMATCH rand2000 x24 got=34d63639 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6465 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d658b exp=a29dfd8b
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,b1f0d22223,const_off_by_one,off_by_one,80,3'b111 -> 3'b110,killed,T1,tests,1,20,,,,"MISMATCH rand1000 x27 got=41b87add exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x15 got=7ffffb02 exp=80000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,50acbf3649,const_off_by_one,off_by_one,81,3'b001 -> 3'b010,killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x6 got=80000009 exp=00000000
+MISMATCH rand2000 x7 got=800006de exp=000006d7
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,120402533c,const_off_by_one,off_by_one,81,3'b001 -> 3'b000,killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x6 got=80000009 exp=00000000
+MISMATCH rand2000 x7 got=800006de exp=000006d7
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,342c50f9c5,const_off_by_one,off_by_one,82,3'b101 -> 3'b110,killed,T2,tests,0,24,,,,,"MISMATCH rand2001 x3 got=dbb20000 exp=64000000
+MISMATCH rand2001 x8 got=49633650 exp=00024b19
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,cfeeb0433c,const_off_by_one,off_by_one,82,3'b101 -> 3'b100,killed,T2,tests,0,24,,,,,"MISMATCH rand2001 x3 got=dbb20000 exp=64000000
+MISMATCH rand2001 x8 got=49633650 exp=00024b19
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,65d95bcef9,const_off_by_one,off_by_one,88,1'b1 -> 1'b0,killed,T1,tests,7,66,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=0000450c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000148 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,334128f62b,const_off_by_one,off_by_one,89,1'b1 -> 1'b0,killed,T1,tests,6,79,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,691a1ceca9,const_off_by_one,off_by_one,91,1'b1 -> 1'b0,killed,T1,tests,5,66,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,2ac9a08e55,const_off_by_one,off_by_one,92,1'b1 -> 1'b0,killed,T1,tests,7,68,,,,"MISMATCH bubble_sort x1 got=00001fe8 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fe4 exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00001fd8 exp=00000007
+MISMATCH bubble_sort x15 got=00001fc3 exp=00000007
+MISMATCH bubble_sort pc got=00004e5c exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00001fe8 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fe4 exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00001fd8 exp=00000007
+MISMATCH bubble_sort x15 got=00001fc3 exp=00000007
+MISMATCH bubble_sort pc got=00004e5c exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,6ce6b7e5dc,const_off_by_one,off_by_one,96,1'b1 -> 1'b0,killed,T1,tests,8,103,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,576897924b,const_off_by_one,off_by_one,98,1'b1 -> 1'b0,killed,T1,tests,8,91,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,2be8bc8e63,const_off_by_one,off_by_one,102,1'b0 -> 1'b1,killed,T1,tests,3,44,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,5a6ffee164,const_off_by_one,off_by_one,103,1'b1 -> 1'b0,killed,T1,tests,6,77,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,48b02fa7ab,const_off_by_one,off_by_one,105,3'b000 -> 3'b001,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/control.sv,0ff1172aa3,const_off_by_one,off_by_one,105,3'b001 -> 3'b010,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/control.sv,e823d2cfcf,const_off_by_one,off_by_one,105,3'b001 -> 3'b000,equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/control.sv,974b5f8400,const_off_by_one,off_by_one,106,3'b100 -> 3'b101,killed,T1,tests,1,5,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,07a9875f42,const_off_by_one,off_by_one,106,3'b100 -> 3'b011,killed,T1,tests,1,5,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,ce6ac61f74,const_off_by_one,off_by_one,106,3'b101 -> 3'b110,killed,T2,tests,0,25,,,,,"MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,9e9f37b0a0,const_off_by_one,off_by_one,106,3'b101 -> 3'b100,killed,T2,tests,0,17,,,,,"MISMATCH rand2001 x1 got=7c800000 exp=ec800000
+MISMATCH rand2001 x3 got=e4000000 exp=64000000
+MISMATCH rand2001 x24 got=008f35f2 exp=40c0dbb2
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,0e31bf82a1,const_off_by_one,off_by_one,107,3'b110 -> 3'b111,killed,T2,tests,0,15,,,,,"MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,b2365c6d85,const_off_by_one,off_by_one,107,3'b110 -> 3'b101,killed,T2,tests,0,15,,,,,"MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,6130e93903,const_off_by_one,off_by_one,107,3'b111 -> 3'b110,killed,T1,tests,1,5,,,,"MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2001 x1 got=7c800000 exp=ec800000
+MISMATCH rand2001 x3 got=e4000000 exp=64000000
+MISMATCH rand2001 x24 got=008f35f2 exp=40c0dbb2
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,0d720859cb,const_off_by_one,off_by_one,113,1'b1 -> 1'b0,killed,T1,tests,12,30,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,cfb5849dad,const_off_by_one,off_by_one,114,1'b1 -> 1'b0,killed,T1,tests,14,87,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000001 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,4ed9cf5d71,const_off_by_one,off_by_one,115,1'b0 -> 1'b1,killed,T1,tests,27,337,,,,"MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000004 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,25812089d5,const_off_by_one,off_by_one,119,1'b1 -> 1'b0,killed,T2,tests,0,24,,,,,"MISMATCH rand2000 x10 got=34d63a84 exp=34d63972
+MISMATCH rand2000 mem[0x00001078] got=34d63a84 exp=34d63972
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,97187720fb,const_off_by_one,off_by_one,120,1'b1 -> 1'b0,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/control.sv,ce3224eb40,const_off_by_one,off_by_one,122,1'b1 -> 1'b0,killed,T1,tests,6,49,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001f8c exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fbc exp=00000000
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000004 exp=00000007
+MISMATCH bubble_sort pc got=000000e4 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,8f0ea65008,const_off_by_one,off_by_one,123,1'b1 -> 1'b0,killed,T1,tests,4,20,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort pc got=0000011c exp=0000000c
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort pc got=0000011c exp=0000000c
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,26cceb23dd,const_off_by_one,off_by_one,127,1'b1 -> 1'b0,killed,T1,tests,30,323,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,ed28f3ebe7,const_off_by_one,off_by_one,128,1'b1 -> 1'b0,killed,T1,tests,31,334,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/control.sv,1d430682ab,const_off_by_one,off_by_one,132,1'b1 -> 1'b0,killed,T2,tests,0,348,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/control.sv,f7bf5bdc60,const_off_by_one,off_by_one,133,1'b1 -> 1'b0,killed,T2,tests,0,360,,,,,"MISMATCH rand2000 x1 got=f279569f exp=f2795235
+MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+RTLGYM_RESULT errors=32 total=96",
+rv32i_cpu,rtl/control.sv,4d6d8eb019,case_swap,decode,57,swap bodies of '4'b0_000' and '4'b1_000',killed,T1,tests,6,78,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort pc got=00000144 exp=0000000c
+RTLGYM_RESULT errors=3 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort pc got=00000144 exp=0000000c
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,d8e4f39551,case_swap,decode,58,swap bodies of '4'b1_000' and '4'b0_001',killed,T1,tests,6,52,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000150 exp=00000007
+MISMATCH bubble_sort x15 got=00000050 exp=00000007
+MISMATCH bubble_sort pc got=00000090 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000150 exp=00000007
+MISMATCH bubble_sort x15 got=00000050 exp=00000007
+MISMATCH bubble_sort pc got=00000090 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,7a2ae0c0e5,case_swap,decode,59,swap bodies of '4'b0_001' and '4'b0_010',killed,T1,tests,5,51,,,,"MISMATCH rand1000 x2 got=00000000 exp=00000001
+MISMATCH rand1000 x7 got=37565840 exp=00000000
+MISMATCH rand1000 x10 got=00000000 exp=00000002
+MISMATCH rand1000 x18 got=6912a800 exp=00000000
+MISMATCH rand1000 x28 got=0000014c exp=0000014d
+RTLGYM_RESULT errors=5 total=96","MISMATCH rand2000 x4 got=7ffffffe exp=00000000
+MISMATCH rand2000 x12 got=00000000 exp=80000000
+MISMATCH rand2000 x13 got=000001e4 exp=800001e4
+MISMATCH rand2000 x15 got=00000000 exp=80000000
+MISMATCH rand2000 x27 got=686f63fb exp=e86f63fd
+MISMATCH rand2000 x30 got=000003bb exp=800003bb
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/control.sv,21647964df,case_swap,decode,60,swap bodies of '4'b0_010' and '4'b0_011',killed,T2,tests,0,17,,,,,"MISMATCH rand2001 x12 got=00000001 exp=00000000
+MISMATCH rand2001 mem[0x00001004] got=00000001 exp=00000000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,875978179b,case_swap,decode,61,swap bodies of '4'b0_011' and '4'b0_100',killed,T1,tests,1,40,,,,"MISMATCH rand1000 x30 got=3a481fd2 exp=00000000
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2002 x11 got=00000001 exp=057eb8b8
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,b581c6c02d,case_swap,decode,62,swap bodies of '4'b0_100' and '4'b0_101',killed,T2,tests,0,31,,,,,"MISMATCH rand2000 x21 got=fa674433 exp=fa675433
+MISMATCH rand2000 x22 got=80000402 exp=10000000
+MISMATCH rand2000 x23 got=80001402 exp=10001000
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,dc4440152d,case_swap,decode,63,swap bodies of '4'b0_101' and '4'b1_101',killed,T2,tests,0,6,,,,,"MISMATCH rand2000 x22 got=f0000000 exp=10000000
+MISMATCH rand2000 x23 got=f0001000 exp=10001000
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,02ec49b10b,case_swap,decode,64,swap bodies of '4'b1_101' and '4'b0_110',killed,T1,tests,1,44,,,,"MISMATCH rand1000 x24 got=00000000 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x2 got=e8075411 exp=00000403
+MISMATCH rand2000 x5 got=f51c5540 exp=f27a372f
+MISMATCH rand2000 x8 got=1270a025 exp=fffff277
+MISMATCH rand2000 x17 got=00000000 exp=7fffffff
+MISMATCH rand2000 x22 got=00004000 exp=10000000
+MISMATCH rand2000 x23 got=00005000 exp=10001000
+MISMATCH rand2000 x29 got=7fffffff exp=3fffffff
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,f25d7a2a97,case_swap,decode,65,swap bodies of '4'b0_110' and '4'b0_111',killed,T1,tests,1,48,,,,"MISMATCH rand1000 x24 got=00000013 exp=41b874df
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=fa675db3 exp=00000403
+MISMATCH rand2000 x17 got=308185a0 exp=7fffffff
+MISMATCH rand2000 x22 got=00001000 exp=10000000
+MISMATCH rand2000 x23 got=00002000 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/control.sv,35ecc4affe,case_swap,decode,75,swap bodies of '3'b000' and '3'b010',killed,T1,tests,34,352,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00000001 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000001 exp=00000000
+MISMATCH bubble_sort x10 got=00000001 exp=00000150
+MISMATCH bubble_sort x11 got=00000001 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00000001 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000001 exp=00000000
+MISMATCH bubble_sort x10 got=00000001 exp=00000150
+MISMATCH bubble_sort x11 got=00000001 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/control.sv,136533951f,case_swap,decode,76,swap bodies of '3'b010' and '3'b011',killed,T2,tests,0,18,,,,,"MISMATCH rand2001 x11 got=00000001 exp=00000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,ba286d428b,case_swap,decode,77,swap bodies of '3'b011' and '3'b100',killed,T1,tests,3,32,,,,"MISMATCH rand1000 x10 got=00000004 exp=00000002
+MISMATCH rand1000 x20 got=00000000 exp=00001247
+MISMATCH rand1000 x29 got=000005a1 exp=00000001
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2000 x7 got=00000001 exp=000006d7
+MISMATCH rand2000 x8 got=00000001 exp=fffff277
+MISMATCH rand2000 x30 got=00000000 exp=800003bb
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/control.sv,2e9ed588c0,case_swap,decode,78,swap bodies of '3'b100' and '3'b110',killed,T2,tests,0,25,,,,,"MISMATCH rand2000 x8 got=fffffff7 exp=fffff277
+MISMATCH rand2000 x20 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 x24 got=cb29c135 exp=fffffbb7
+MISMATCH rand2000 x27 got=e86f6395 exp=e86f63fd
+MISMATCH rand2000 mem[0x000010b8] got=a29d958b exp=a29dfd8b
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/control.sv,ec33b79d7a,case_swap,decode,79,swap bodies of '3'b110' and '3'b111',killed,T1,tests,1,60,,,,"MISMATCH rand1000 x27 got=41b876db exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x2 got=00000500 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x15 got=fffffb02 exp=80000000
+MISMATCH rand2000 x20 got=00000068 exp=e86f63fd
+MISMATCH rand2000 x21 got=d2c9c52c exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x24 got=34d63a82 exp=fffffbb7
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/control.sv,e766f8daf5,case_swap,decode,80,swap bodies of '3'b111' and '3'b001',killed,T1,tests,1,39,,,,"MISMATCH rand1000 x27 got=e1d34c00 exp=00000402
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 x15 got=00000000 exp=80000000
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,705e79456b,case_swap,decode,81,swap bodies of '3'b001' and '3'b101',killed,T2,tests,0,46,,,,,"MISMATCH rand2000 x6 got=00400000 exp=00000000
+MISMATCH rand2000 x7 got=004006d7 exp=000006d7
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/control.sv,9a0c1d871f,case_swap,decode,105,"swap bodies of '3'b000, 3'b001' and '3'b100, 3'b101'",killed,T1,tests,1,45,,,,"MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96","MISMATCH bubble_sort x14 got=00000001 exp=00000007
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/control.sv,88a8c35544,case_swap,decode,106,"swap bodies of '3'b100, 3'b101' and '3'b110, 3'b111'",killed,T1,tests,2,32,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 x1 got=f51b7046 exp=f2795235
+MISMATCH rand2000 x5 got=930efb2a exp=f27a372f
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 mem[0x000010b0] got=f51b7046 exp=f2795235
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/regfile.sv,b4913b4db0,arith_swap,operator,30,+ -> -,killed,T1,tests,,,,,,,,
+rv32i_cpu,rtl/regfile.sv,2095a72ca2,rel_swap,compare,24,== -> !=,killed,T1,tests,37,451,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/regfile.sv,1a646db855,rel_swap,compare,25,== -> !=,killed,T1,tests,13,210,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/regfile.sv,2fcaafbe1c,rel_swap,compare,31,<= -> <,compile_fail,,,,,,,,,,
+rv32i_cpu,rtl/regfile.sv,827a3c668b,rel_swap,compare,32,!= -> ==,killed,T1,tests,38,417,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/regfile.sv,89a3e9f225,const_off_by_one,off_by_one,24,5'd0 -> 5'd1,killed,T1,tests,10,74,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x10 got=xxxxxxxx exp=00000150
+MISMATCH bubble_sort x11 got=xxxxxxxx exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/regfile.sv,49c5856ce0,const_off_by_one,off_by_one,24,32'd0 -> 32'd1,killed,T1,tests,5,13,,,,"MISMATCH bubble_sort x10 got=00000151 exp=00000150
+MISMATCH bubble_sort x11 got=00000009 exp=00000008
+MISMATCH bubble_sort x13 got=00000151 exp=00000150
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000008 exp=00000007
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x10 got=00000151 exp=00000150
+MISMATCH bubble_sort x11 got=00000009 exp=00000008
+MISMATCH bubble_sort x13 got=00000151 exp=00000150
+MISMATCH bubble_sort x14 got=00000008 exp=00000007
+MISMATCH bubble_sort x15 got=00000008 exp=00000007
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/regfile.sv,bce29b1b96,const_off_by_one,off_by_one,25,5'd0 -> 5'd1,killed,T1,tests,6,52,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/regfile.sv,624aed876d,const_off_by_one,off_by_one,25,32'd0 -> 32'd1,killed,T2,tests,0,18,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x11 got=80000000 exp=7fffffff
+MISMATCH rand2000 x17 got=b08185a0 exp=7fffffff
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x29 got=c0000000 exp=3fffffff
+MISMATCH rand2000 mem[0x000010d0] got=00000001 exp=00000000
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/regfile.sv,fcac5a9b2e,const_off_by_one,off_by_one,32,5'd0 -> 5'd1,killed,T1,tests,8,73,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/regfile.sv,43eab05170,invert_cond,inverted_condition,29,if (!rst_n) -> if (!(...)),killed,T1,tests,38,417,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/regfile.sv,fb42993940,invert_cond,inverted_condition,32,if (we && rd_addr != 5'd0) -> if (!(...)),killed,T1,tests,41,426,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000010 exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x12 got=fffffffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=11 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000010 exp=00000000
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x12 got=fffffffc exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/regfile.sv,6eab7b732e,wrong_reset,reset,31,reset value 32'd0 -> 32'd1,killed,T1,tests,24,24,,,,"MISMATCH bubble_sort x3 got=00000001 exp=00000000
+MISMATCH bubble_sort x4 got=00000001 exp=00000000
+MISMATCH bubble_sort x5 got=00000001 exp=00000000
+MISMATCH bubble_sort x6 got=00000001 exp=00000000
+MISMATCH bubble_sort x7 got=00000001 exp=00000000
+MISMATCH bubble_sort x8 got=00000001 exp=00000000
+MISMATCH bubble_sort x9 got=00000001 exp=00000000
+MISMATCH bubble_sort x12 got=00000001 exp=00000000
+RTLGYM_RESULT errors=24 total=96","MISMATCH bubble_sort x3 got=00000001 exp=00000000
+MISMATCH bubble_sort x4 got=00000001 exp=00000000
+MISMATCH bubble_sort x5 got=00000001 exp=00000000
+MISMATCH bubble_sort x6 got=00000001 exp=00000000
+MISMATCH bubble_sort x7 got=00000001 exp=00000000
+MISMATCH bubble_sort x8 got=00000001 exp=00000000
+MISMATCH bubble_sort x9 got=00000001 exp=00000000
+MISMATCH bubble_sort x12 got=00000001 exp=00000000
+RTLGYM_RESULT errors=24 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,c3fb132a37,arith_swap,operator,68,+ -> -,killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffd11c exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffd11c exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,046f56701c,arith_swap,operator,142,+ -> -,killed,T1,tests,26,360,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00003064 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00003064 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ef6727e200,arith_swap,operator,143,+ -> -,killed,T2,tests,0,339,,,,,"MISMATCH rand2000 x2 got=f2933bf7 exp=00000403
+MISMATCH rand2000 x3 got=ca78927a exp=8f477000
+MISMATCH rand2000 x4 got=da220d19 exp=00000000
+MISMATCH rand2000 x5 got=00000002 exp=f27a372f
+MISMATCH rand2000 x6 got=2393ff19 exp=00000000
+MISMATCH rand2000 x7 got=665fb458 exp=000006d7
+MISMATCH rand2000 x8 got=00000002 exp=fffff277
+MISMATCH rand2000 x10 got=665fb45a exp=34d63972
+RTLGYM_RESULT errors=30 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7310e8497d,arith_swap,operator,147,+ -> -,killed,T1,tests,27,270,,,,"MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffff30 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=ffffff30 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5501fe6e66,arith_swap,operator,215,+ -> -,killed,T2,tests,0,17,,,,,"MISMATCH rand2001 x28 got=d107216c exp=2ef8e16c
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,62bb8dbc90,logic_swap,operator,143,& -> |,killed,T1,tests,4,347,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort pc got=0000005e exp=0000000c
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x8 got=00001ffc exp=00000000
+MISMATCH bubble_sort pc got=0000005e exp=0000000c
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,67f68f52d5,shift_swap,shift,178,<< -> >>,killed,T1,tests,1,25,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,02455832f6,shift_swap,shift,179,<< -> >>,killed,T1,tests,1,18,,,,"MISMATCH rand1000 mem[0x00001088] got=f300ef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a29d008b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,067bc4c86d,shift_swap,shift,182,<< -> >>,killed,T2,tests,0,10,,,,,"MISMATCH rand2002 mem[0x00001004] got=d3a51cc3 exp=10001cc3
+MISMATCH rand2002 mem[0x00001060] got=ac8440fb exp=3d5b40fb
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,fd524c3c7a,shift_swap,shift,183,<< -> >>,killed,T2,tests,0,8,,,,,"MISMATCH rand2002 mem[0x00001004] got=00001cc3 exp=10001cc3
+MISMATCH rand2002 mem[0x00001060] got=000040fb exp=3d5b40fb
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5f69e4a862,rel_swap,compare,129,== -> !=,killed,T2,tests,0,26,,,,,"MISMATCH rand2001 x3 got=036ec800 exp=64000000
+MISMATCH rand2001 x8 got=00014eaa exp=00024b19
+MISMATCH rand2001 x19 got=29d55003 exp=49633643
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7f71ca028e,rel_swap,compare,130,!= -> ==,killed,T2,tests,0,39,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=189eecbe exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x16 got=18f0e99d exp=f51b700c
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x18 got=dd1eecbe exp=000001e4
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,3a41214ea2,rel_swap,compare,156,!= -> ==,killed,T1,tests,12,54,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,e63a3a26a3,rel_swap,compare,158,== -> !=,killed,T2,tests,0,5,,,,,"MISMATCH rand2002 x27 got=0000017c exp=000000d6
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7def0285eb,rel_swap,compare,158,== -> !=,killed,T2,tests,0,5,,,,,"MISMATCH rand2002 x27 got=0000017c exp=000000d6
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,b445868b49,rel_swap,compare,159,== -> !=,killed,T2,tests,0,20,,,,,"MISMATCH rand2002 x4 got=0000592e exp=057e605f
+MISMATCH rand2002 x16 got=0000016f exp=a28756cd
+MISMATCH rand2002 x19 got=c98a289a exp=080001c4
+MISMATCH rand2002 x26 got=000001dc exp=000000ca
+MISMATCH rand2002 x27 got=0000017c exp=000000d6
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,968d2f6016,rel_swap,compare,161,== -> !=,killed,T2,tests,0,15,,,,,"MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,6b8343dd7d,rel_swap,compare,162,== -> !=,killed,T1,tests,1,25,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,f8cec91b59,slice_off_by_one,off_by_one,156,[1:0] -> [0:0],survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,90a747ffdc,slice_off_by_one,off_by_one,156,[1:0] -> [2:0],killed,T1,tests,3,14,,,,"MISMATCH rand1000 x3 got=80000001 exp=0000014c
+MISMATCH rand1000 x25 got=00000000 exp=00000180
+MISMATCH rand1000 x28 got=80000002 exp=0000014d
+RTLGYM_RESULT errors=3 total=96","MISMATCH rand2000 x13 got=0e30d7a5 exp=800001e4
+MISMATCH rand2000 x18 got=8e30d7a5 exp=000001e4
+MISMATCH rand2000 x25 got=beb25d45 exp=30818784
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5cf08e664b,slice_off_by_one,off_by_one,159,[1:0] -> [0:0],survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,ce06d82f98,slice_off_by_one,off_by_one,159,[1:0] -> [2:0],killed,T1,tests,4,9,,,,"MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=4 total=96","MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5b890c7e48,slice_off_by_one,off_by_one,162,[1:0] -> [0:0],survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,57589216b8,slice_off_by_one,off_by_one,162,[1:0] -> [2:0],killed,T1,tests,3,16,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+RTLGYM_RESULT errors=3 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5d1b4dabfb,slice_off_by_one,off_by_one,168,[31:2] -> [30:2],survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,1c82588c0b,slice_off_by_one,off_by_one,168,[31:2] -> [32:2],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,8976811dec,slice_off_by_one,off_by_one,169,[1:0] -> [0:0],killed,T1,tests,1,46,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef10 exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2001 mem[0x00001064] got=13d50024 exp=00d56724
+MISMATCH rand2001 mem[0x000010f0] got=f8c3d77b exp=f87bd790
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,a385eef8ac,slice_off_by_one,off_by_one,169,[1:0] -> [2:0],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,18ba726692,slice_off_by_one,off_by_one,179,[7:0] -> [6:0],killed,T2,tests,0,8,,,,,"MISMATCH rand2000 mem[0x000010b8] got=a29d7d8b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,76379ca3fc,slice_off_by_one,off_by_one,179,[7:0] -> [8:0],survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,e8722a01a0,slice_off_by_one,off_by_one,183,[15:0] -> [14:0],killed,T2,tests,0,4,,,,,"MISMATCH rand2002 mem[0x00001094] got=70642b65 exp=7064ab65
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,bf1fbf4b7d,slice_off_by_one,off_by_one,183,[15:0] -> [16:0],survived,,,0,0,,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,e280e1c658,slice_off_by_one,off_by_one,200,[31:16] -> [30:16],killed,T2,tests,0,2,,,,,"MISMATCH rand2008 x6 got=00001066 exp=00009066
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,bf38379f20,slice_off_by_one,off_by_one,200,[31:16] -> [32:16],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,d2d99838d1,slice_off_by_one,off_by_one,200,[15:0] -> [14:0],killed,T2,tests,0,12,,,,,"MISMATCH rand2000 x5 got=f279b72f exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,83accccd83,slice_off_by_one,off_by_one,200,[15:0] -> [16:0],equivalent,,,0,0,True,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,94da0346c5,const_off_by_one,decode,4,32'h0 -> 32'h1,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,5b5903cab8,const_off_by_one,off_by_one,68,32'd4 -> 32'd5,killed,T1,tests,37,419,,,,"MISMATCH bubble_sort x1 got=000000af exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=83002055 exp=00000007
+MISMATCH bubble_sort pc got=00003c66 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=000000af exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=83002055 exp=00000007
+MISMATCH bubble_sort pc got=00003c66 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,3662bd4beb,const_off_by_one,off_by_one,68,32'd4 -> 32'd3,killed,T1,tests,37,426,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,bd118e4e39,const_off_by_one,off_by_one,126,1'b0 -> 1'b1,killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,b76abb79ab,const_off_by_one,off_by_one,129,3'b000 -> 3'b001,killed,T2,tests,0,39,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=189eecbe exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x16 got=18f0e99d exp=f51b700c
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x18 got=dd1eecbe exp=000001e4
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ded6214fcc,const_off_by_one,off_by_one,129,32'b0 -> 32'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,49b7202f26,const_off_by_one,off_by_one,130,3'b001 -> 3'b010,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x13 got=5d1eecbd exp=800001e4
+MISMATCH rand2000 x16 got=18f0e99d exp=f51b700c
+MISMATCH rand2000 x18 got=dd1eecbd exp=000001e4
+MISMATCH rand2000 x25 got=0da0725d exp=30818784
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,0555729798,const_off_by_one,off_by_one,130,3'b001 -> 3'b000,killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x13 got=5d1eecbd exp=800001e4
+MISMATCH rand2000 x16 got=18f0e99d exp=f51b700c
+MISMATCH rand2000 x18 got=dd1eecbd exp=000001e4
+MISMATCH rand2000 x25 got=0da0725d exp=30818784
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,8a796e3263,const_off_by_one,off_by_one,130,32'b0 -> 32'b1,killed,T2,tests,0,13,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=3b8001e4 exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x29 got=eaca973b exp=3fffffff
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,288b7c7fa1,const_off_by_one,off_by_one,131,3'b100 -> 3'b101,killed,T1,tests,2,42,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,b6ed8dd7d9,const_off_by_one,off_by_one,131,3'b100 -> 3'b011,killed,T1,tests,2,20,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7228929ee2,const_off_by_one,off_by_one,132,3'b101 -> 3'b110,killed,T2,tests,0,40,,,,,"MISMATCH rand2000 x1 got=9df3982d exp=f2795235
+MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,1713839204,const_off_by_one,off_by_one,132,3'b101 -> 3'b100,killed,T2,tests,0,14,,,,,"MISMATCH rand2000 x1 got=adf39aaa exp=f2795235
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x27 got=b081859f exp=e86f63fd
+MISMATCH rand2000 x30 got=7fffffff exp=800003bb
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,8e20ec8d44,const_off_by_one,off_by_one,133,3'b110 -> 3'b111,killed,T1,tests,6,26,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+MISMATCH rand1000 x12 got=55555556 exp=33756584
+MISMATCH rand1000 x15 got=204bb25f exp=00000144
+MISMATCH rand1000 x27 got=7c27a2dc exp=00000402
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=6 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,0b75918830,const_off_by_one,off_by_one,133,3'b110 -> 3'b101,killed,T2,tests,0,12,,,,,"MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=40001000 exp=10001000
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+MISMATCH rand2000 x28 got=e86f6437 exp=7fffffff
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,6c8b459b6a,const_off_by_one,off_by_one,134,3'b111 -> 3'b110,killed,T1,tests,4,12,,,,"MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+MISMATCH rand1000 x12 got=55555556 exp=33756584
+MISMATCH rand1000 x15 got=204bb25f exp=00000144
+MISMATCH rand1000 x27 got=7c27a2dc exp=00000402
+RTLGYM_RESULT errors=4 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,0a9bb1d306,const_off_by_one,off_by_one,135,1'b0 -> 1'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,98bcf7330c,const_off_by_one,off_by_one,143,32'hFFFFFFFE -> 32'hffffffff,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,be1f50b112,const_off_by_one,off_by_one,143,32'hFFFFFFFE -> 32'hfffffffd,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,b5470fd012,const_off_by_one,off_by_one,156,2'b00 -> 2'b01,killed,T1,tests,12,54,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x14 got=00000004 exp=00000007
+MISMATCH bubble_sort x15 got=00000160 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,439f9dda10,const_off_by_one,off_by_one,158,3'b001 -> 3'b010,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,3c156ef5f2,const_off_by_one,off_by_one,158,3'b001 -> 3'b000,killed,T2,tests,0,1,,,,,"MISMATCH rand2006 x6 got=00000000 exp=00000029
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,8b62c38b6b,const_off_by_one,off_by_one,158,3'b101 -> 3'b110,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,60960194cd,const_off_by_one,off_by_one,158,3'b101 -> 3'b100,killed,T2,tests,0,4,,,,,"MISMATCH rand2002 x27 got=0000017c exp=000000d6
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ca6bec98b5,const_off_by_one,off_by_one,159,3'b010 -> 3'b011,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,dd3907dd4b,const_off_by_one,off_by_one,159,3'b010 -> 3'b001,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,bbee4da9ba,const_off_by_one,off_by_one,159,1'b0 -> 1'b1,killed,T2,tests,0,22,,,,,"MISMATCH rand2002 x4 got=0000592e exp=057e605f
+MISMATCH rand2002 x16 got=0000016f exp=a28756cd
+MISMATCH rand2002 x19 got=c98a289a exp=080001c4
+MISMATCH rand2002 x26 got=000001dc exp=000000ca
+MISMATCH rand2002 x27 got=0000017c exp=000000d6
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,05dd56eac0,const_off_by_one,off_by_one,161,3'b001 -> 3'b010,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,db5c86491d,const_off_by_one,off_by_one,161,3'b001 -> 3'b000,killed,T2,tests,0,15,,,,,"MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5f1e776fd7,const_off_by_one,off_by_one,162,3'b010 -> 3'b011,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,ed96c5d92e,const_off_by_one,off_by_one,162,3'b010 -> 3'b001,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,f88c073544,const_off_by_one,off_by_one,162,1'b0 -> 1'b1,killed,T1,tests,1,36,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,e8724205ec,const_off_by_one,off_by_one,168,2'b00 -> 2'b01,killed,T1,tests,5,174,,,,"MISMATCH rand1000 mem[0x00001018] got=0000012a exp=80000001
+MISMATCH rand1000 mem[0x0000101c] got=8025f580 exp=8025f571
+MISMATCH rand1000 mem[0x00001088] got=105bef6d exp=f310ef6d
+MISMATCH rand1000 mem[0x000010e0] got=bd24091a exp=cfbd2409
+MISMATCH rand1000 mem[0x000010e4] got=a20ce9cf exp=a20ce979
+RTLGYM_RESULT errors=5 total=96","MISMATCH rand2000 x5 got=f279c819 exp=f27a372f
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x17 got=ffffffff exp=7fffffff
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 x26 got=fe308185 exp=308185a0
+MISMATCH rand2000 mem[0x00001078] got=d6397290 exp=34d63972
+MISMATCH rand2000 mem[0x0000107c] got=4a4aa334 exp=4a4aa3ac
+RTLGYM_RESULT errors=14 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7d50857d2c,const_off_by_one,off_by_one,173,4'b0000 -> 4'b0001,killed,T1,tests,12,194,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,48032f924e,const_off_by_one,off_by_one,174,32'b0 -> 32'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,b8ed7b1c2a,const_off_by_one,off_by_one,177,3'b000 -> 3'b001,killed,T1,tests,1,55,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x0000109c] got=ce34a401 exp=ce340001
+MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,a8176023c1,const_off_by_one,off_by_one,178,4'b0001 -> 4'b0010,killed,T1,tests,1,38,,,,"MISMATCH rand1000 mem[0x00001088] got=005bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a200778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,9d83492945,const_off_by_one,off_by_one,178,4'b0001 -> 4'b0000,killed,T1,tests,1,36,,,,"MISMATCH rand1000 mem[0x00001088] got=f35bef6d exp=f310ef6d
+RTLGYM_RESULT errors=1 total=96","MISMATCH rand2000 mem[0x000010b8] got=a29d778b exp=a29dfd8b
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,18f7c2fb13,const_off_by_one,off_by_one,179,24'b0 -> 24'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,4a79425043,const_off_by_one,off_by_one,181,3'b001 -> 3'b010,killed,T1,tests,2,48,,,,"MISMATCH rand1000 mem[0x00001018] got=a6ad0001 exp=80000001
+MISMATCH rand1000 mem[0x000010e0] got=5d642409 exp=cfbd2409
+RTLGYM_RESULT errors=2 total=96","MISMATCH rand2000 mem[0x00001078] got=e6363972 exp=34d63972
+MISMATCH rand2000 mem[0x0000109c] got=ce34a43e exp=ce340001
+MISMATCH rand2000 mem[0x000010b0] got=4a445235 exp=f2795235
+MISMATCH rand2000 mem[0x000010d0] got=0c250000 exp=00000000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,dbcd92ccce,const_off_by_one,off_by_one,181,3'b001 -> 3'b000,killed,T2,tests,0,20,,,,,"MISMATCH rand2000 mem[0x0000109c] got=ce34a43e exp=ce340001
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,f0cfb5e0ec,const_off_by_one,off_by_one,182,4'b0011 -> 4'b0100,killed,T2,tests,0,20,,,,,"MISMATCH rand2000 mem[0x0000109c] got=ce00a43e exp=ce340001
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,1eaebe4945,const_off_by_one,off_by_one,182,4'b0011 -> 4'b0010,killed,T2,tests,0,20,,,,,"MISMATCH rand2000 mem[0x0000109c] got=ce34003e exp=ce340001
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,080383bba5,const_off_by_one,off_by_one,183,16'b0 -> 16'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,61751c72ba,const_off_by_one,off_by_one,185,3'b010 -> 3'b011,killed,T1,tests,7,35,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,9b9dbd1731,const_off_by_one,off_by_one,185,3'b010 -> 3'b001,killed,T1,tests,7,35,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ef17e6c647,const_off_by_one,off_by_one,186,4'b1111 -> 4'b1110,killed,T1,tests,9,35,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=0000201c exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=0000201c exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,9e885a6905,const_off_by_one,off_by_one,202,3'b000 -> 3'b001,killed,T2,tests,0,14,,,,,"MISMATCH rand2002 x15 got=0000002e exp=0000492e
+MISMATCH rand2002 x24 got=0000002e exp=0000492e
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,73a5f74d61,const_off_by_one,off_by_one,203,3'b001 -> 3'b010,killed,T2,tests,0,30,,,,,"MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x17 got=ffffffff exp=7fffffff
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 x26 got=ffff85a0 exp=308185a0
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,4689da3566,const_off_by_one,off_by_one,203,3'b001 -> 3'b000,killed,T2,tests,0,13,,,,,"MISMATCH rand2002 x15 got=00000000 exp=0000492e
+MISMATCH rand2002 x24 got=00000000 exp=0000492e
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7e2c36cd66,const_off_by_one,off_by_one,204,3'b010 -> 3'b011,killed,T1,tests,5,23,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,69d1cba45f,const_off_by_one,off_by_one,204,3'b010 -> 3'b001,killed,T1,tests,5,23,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,d266cef3ad,const_off_by_one,off_by_one,205,3'b100 -> 3'b101,killed,T2,tests,0,31,,,,,"MISMATCH rand2000 x5 got=f279532f exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,5cb9552af8,const_off_by_one,off_by_one,205,3'b100 -> 3'b011,killed,T2,tests,0,19,,,,,"MISMATCH rand2002 x4 got=0000592e exp=057e605f
+MISMATCH rand2002 x16 got=0000016f exp=a28756cd
+MISMATCH rand2002 x19 got=00000000 exp=080001c4
+MISMATCH rand2002 x26 got=00000000 exp=000000ca
+MISMATCH rand2002 x27 got=00000000 exp=000000d6
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,f6f2060877,const_off_by_one,off_by_one,205,24'b0 -> 24'b1,killed,T2,tests,0,15,,,,,"MISMATCH rand2002 x26 got=000001ca exp=000000ca
+MISMATCH rand2002 x27 got=000001d6 exp=000000d6
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,01101c9fb3,const_off_by_one,off_by_one,206,3'b101 -> 3'b110,killed,T2,tests,0,12,,,,,"MISMATCH rand2000 x5 got=f2795235 exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,a3537060da,const_off_by_one,off_by_one,206,3'b101 -> 3'b100,killed,T2,tests,0,12,,,,,"MISMATCH rand2000 x5 got=f2795235 exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,9474fe6f58,const_off_by_one,off_by_one,206,16'b0 -> 16'b1,killed,T2,tests,0,11,,,,,"MISMATCH rand2000 x5 got=f27b372f exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,d2bfc43fbc,const_off_by_one,off_by_one,207,32'b0 -> 32'b1,survived,,,0,0,,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,e8867d773f,const_off_by_one,off_by_one,210,32'b0 -> 32'b1,survived,,,0,0,False,,,,,
+rv32i_cpu,rtl/rv32i_cpu.sv,7cd8cedbbd,invert_cond,inverted_condition,65,if (!rst_n) -> if (!(...)),killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,91520fbca4,invert_cond,inverted_condition,127,if (branch) -> if (!(...)),killed,T1,tests,36,402,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000108 exp=0000000c
+RTLGYM_RESULT errors=6 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000108 exp=0000000c
+RTLGYM_RESULT errors=6 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,e1a3296df5,invert_cond,inverted_condition,146,if (jump) -> if (!(...)),killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,bf5439f6c5,invert_cond,inverted_condition,148,if (branch_taken) -> if (!(...)),killed,T1,tests,38,405,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00002000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00002000 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7bdd3c08bd,invert_cond,inverted_condition,175,if (mem_write && !trap) -> if (!(...)),killed,T1,tests,12,196,,,,"MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=xxxxxxxx exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffec exp=00001ffc
+MISMATCH bubble_sort x8 got=xxxxxxxx exp=00000000
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort x15 got=xxxxxxxx exp=00000007
+MISMATCH bubble_sort pc got=xxxxxxxx exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,dff0494c38,invert_cond,inverted_condition,214,if (is_lui) -> if (!(...)),killed,T1,tests,36,451,,,,"MISMATCH bubble_sort x1 got=fffffed8 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=fffffed8 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffd0 exp=00001ffc
+MISMATCH bubble_sort x8 got=00000030 exp=00000000
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,7fb2012e16,invert_cond,inverted_condition,215,if (is_auipc) -> if (!(...)),killed,T1,tests,43,473,,,,"MISMATCH bubble_sort x1 got=00000010 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffe0 exp=00001ffc
+MISMATCH bubble_sort x8 got=0000004c exp=00000000
+MISMATCH bubble_sort x10 got=00000284 exp=00000150
+MISMATCH bubble_sort x11 got=00000138 exp=00000008
+MISMATCH bubble_sort x13 got=00000034 exp=00000150
+MISMATCH bubble_sort x14 got=000000ac exp=00000007
+MISMATCH bubble_sort x15 got=000000cd exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=00000010 exp=0000000c
+MISMATCH bubble_sort x2 got=ffffffe0 exp=00001ffc
+MISMATCH bubble_sort x8 got=0000004c exp=00000000
+MISMATCH bubble_sort x10 got=00000284 exp=00000150
+MISMATCH bubble_sort x11 got=00000138 exp=00000008
+MISMATCH bubble_sort x13 got=00000034 exp=00000150
+MISMATCH bubble_sort x14 got=000000ac exp=00000007
+MISMATCH bubble_sort x15 got=000000cd exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ba12f13141,invert_cond,inverted_condition,216,if (jump) -> if (!(...)),killed,T1,tests,43,439,,,,"MISMATCH bubble_sort x1 got=00000114 exp=0000000c
+MISMATCH bubble_sort x2 got=0000011c exp=00001ffc
+MISMATCH bubble_sort x8 got=00000118 exp=00000000
+MISMATCH bubble_sort x10 got=00000138 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000104 exp=00000007
+MISMATCH bubble_sort x15 got=00000100 exp=00000007
+RTLGYM_RESULT errors=9 total=96","MISMATCH bubble_sort x1 got=00000114 exp=0000000c
+MISMATCH bubble_sort x2 got=0000011c exp=00001ffc
+MISMATCH bubble_sort x8 got=00000118 exp=00000000
+MISMATCH bubble_sort x10 got=00000138 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000104 exp=00000007
+MISMATCH bubble_sort x15 got=00000100 exp=00000007
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,39fbf5c27d,invert_cond,inverted_condition,217,if (mem_to_reg) -> if (!(...)),killed,T1,tests,35,361,,,,"MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=000000d0 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=0000013c exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=ffffffdc exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=000000d0 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,3ee2339714,case_swap,decode,129,swap bodies of '3'b000' and '3'b001',killed,T2,tests,0,62,,,,,"MISMATCH rand2000 x4 got=00000001 exp=00000000
+MISMATCH rand2000 x11 got=d5952e77 exp=7fffffff
+MISMATCH rand2000 x12 got=3b800000 exp=80000000
+MISMATCH rand2000 x13 got=189eecbe exp=800001e4
+MISMATCH rand2000 x15 got=3b800000 exp=80000000
+MISMATCH rand2000 x16 got=18f0e99d exp=f51b700c
+MISMATCH rand2000 x17 got=f595aff7 exp=7fffffff
+MISMATCH rand2000 x18 got=dd1eecbe exp=000001e4
+RTLGYM_RESULT errors=12 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,b30e33075a,case_swap,decode,130,swap bodies of '3'b001' and '3'b100',killed,T2,tests,0,24,,,,,"MISMATCH rand2002 x15 got=80000000 exp=0000492e
+MISMATCH rand2002 x16 got=55320178 exp=a28756cd
+MISMATCH rand2002 x20 got=4d320178 exp=9a8756cd
+MISMATCH rand2002 x24 got=80000000 exp=0000492e
+MISMATCH rand2002 x30 got=08000000 exp=55555555
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,2c09650102,case_swap,decode,131,swap bodies of '3'b100' and '3'b101',killed,T1,tests,3,54,,,,"MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96","MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,c70edd816e,case_swap,decode,132,swap bodies of '3'b101' and '3'b110',killed,T2,tests,0,48,,,,,"MISMATCH rand2000 x1 got=9df3982d exp=f2795235
+MISMATCH rand2000 x2 got=00000401 exp=00000403
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=40000000 exp=10000000
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+RTLGYM_RESULT errors=11 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,30cf6d4745,case_swap,decode,133,swap bodies of '3'b110' and '3'b111',killed,T1,tests,6,41,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+MISMATCH rand1000 x12 got=55555556 exp=33756584
+MISMATCH rand1000 x15 got=204bb25f exp=00000144
+MISMATCH rand1000 x27 got=7c27a2dc exp=00000402
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=6 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x21 got=9df38661 exp=fa675433
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=00000000 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 x27 got=0000003a exp=e86f63fd
+RTLGYM_RESULT errors=9 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,e63ab0b544,case_swap,decode,202,swap bodies of '3'b000' and '3'b001',killed,T2,tests,0,14,,,,,"MISMATCH rand2002 x15 got=0000002e exp=0000492e
+MISMATCH rand2002 x24 got=0000002e exp=0000492e
+RTLGYM_RESULT errors=2 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,d3745b2c27,case_swap,decode,203,swap bodies of '3'b001' and '3'b010',killed,T2,tests,0,29,,,,,"MISMATCH rand2000 x13 got=00000001 exp=800001e4
+MISMATCH rand2000 x17 got=ffffffff exp=7fffffff
+MISMATCH rand2000 x23 got=00000d83 exp=10001000
+MISMATCH rand2000 x25 got=00000001 exp=30818784
+MISMATCH rand2000 x26 got=ffff85a0 exp=308185a0
+RTLGYM_RESULT errors=5 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,4fb2a51cfd,case_swap,decode,204,swap bodies of '3'b010' and '3'b100',killed,T1,tests,7,43,,,,"MISMATCH bubble_sort x1 got=00000037 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000050 exp=00000150
+MISMATCH bubble_sort x14 got=00000093 exp=00000007
+MISMATCH bubble_sort x15 got=00000006 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96","MISMATCH bubble_sort x1 got=00000037 exp=0000000c
+MISMATCH bubble_sort x2 got=00001fbc exp=00001ffc
+MISMATCH bubble_sort x8 got=00001fec exp=00000000
+MISMATCH bubble_sort x13 got=00000050 exp=00000150
+MISMATCH bubble_sort x14 got=00000093 exp=00000007
+MISMATCH bubble_sort x15 got=00000006 exp=00000007
+MISMATCH bubble_sort pc got=00000060 exp=0000000c
+RTLGYM_RESULT errors=7 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,ea64ddd960,case_swap,decode,205,swap bodies of '3'b100' and '3'b101',killed,T2,tests,0,28,,,,,"MISMATCH rand2000 x5 got=f279532f exp=f27a372f
+RTLGYM_RESULT errors=1 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,a970eda202,drop_negation,inverted_condition,109,drop '!' at col 26,killed,T1,tests,38,417,,,,"MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96","MISMATCH bubble_sort x1 got=00000000 exp=0000000c
+MISMATCH bubble_sort x2 got=00000000 exp=00001ffc
+MISMATCH bubble_sort x10 got=00000000 exp=00000150
+MISMATCH bubble_sort x11 got=00000000 exp=00000008
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=00000000 exp=00000007
+MISMATCH bubble_sort pc got=00000100 exp=0000000c
+RTLGYM_RESULT errors=8 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,27cd8ba0b3,drop_negation,inverted_condition,132,drop '~' at col 40,killed,T2,tests,0,27,,,,,"MISMATCH rand2000 x1 got=adf39aaa exp=f2795235
+MISMATCH rand2000 x5 got=906cdd19 exp=f27a372f
+MISMATCH rand2000 x27 got=b081859f exp=e86f63fd
+MISMATCH rand2000 x30 got=7fffffff exp=800003bb
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,b2b2bcb5d4,drop_negation,inverted_condition,134,drop '~' at col 40,killed,T1,tests,6,17,,,,"MISMATCH rand1000 x1 got=00000110 exp=6762647c
+MISMATCH rand1000 x11 got=970dca9b exp=ffffffff
+MISMATCH rand1000 x12 got=55555556 exp=33756584
+MISMATCH rand1000 x15 got=204bb25f exp=00000144
+MISMATCH rand1000 x27 got=7c27a2dc exp=00000402
+MISMATCH rand1000 x28 got=7c27a2dc exp=0000014d
+RTLGYM_RESULT errors=6 total=96","MISMATCH rand2000 x2 got=00000000 exp=00000403
+MISMATCH rand2000 x8 got=fffffff4 exp=fffff277
+MISMATCH rand2000 x22 got=80000001 exp=10000000
+MISMATCH rand2000 x23 got=80001001 exp=10001000
+RTLGYM_RESULT errors=4 total=96",
+rv32i_cpu,rtl/rv32i_cpu.sv,4f4c5d8c12,drop_negation,inverted_condition,175,drop '!' at col 26,killed,T1,tests,8,91,,,,"MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96","MISMATCH bubble_sort x2 got=00001fec exp=00001ffc
+MISMATCH bubble_sort x13 got=00000000 exp=00000150
+MISMATCH bubble_sort x14 got=00000000 exp=00000007
+MISMATCH bubble_sort x15 got=ffffffff exp=00000007
+MISMATCH bubble_sort pc got=00000128 exp=0000000c
+RTLGYM_RESULT errors=5 total=96",

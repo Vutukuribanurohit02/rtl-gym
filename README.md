@@ -3,13 +3,27 @@
 An environment that generates hardware-engineering tasks with verified ground truth,
 runs AI agents on them, and scores them so they can't cheat.
 
-**Status: M2** — 40 verified single-fault bug-fix tasks from two real designs, a validated
-scorer, a structural CDC check, a Gym-style environment with per-episode sandboxes, and a
-Claude baseline agent. See [`results/summary.md`](results/summary.md).
+**Status: M3 in progress.** Five task categories with validated scorers, from three real designs
+(ALU, async FIFO, single-cycle RV32I CPU) and four spec blocks, plus a Gym-style environment,
+a Claude baseline, and a bug-localization model. All numbers: [`results/summary.md`](results/summary.md).
+
+| Category | What the agent does | Scored by |
+|---|---|---|
+| `bugfix` T1 | fix one bug; visible tests expose it | hidden tests + equivalence (+ CDC lint) |
+| `bugfix` T2 | fix one bug; visible tests pass | same |
+| `bugfix` T3 | fix 2-3 bugs, count not disclosed, CDC hint withheld | same |
+| `assertion` | write SVA for a black-box module from its spec | mutation score on held-out mutants |
+| `spec2rtl` | implement a block from SPEC.md | hidden traces + PDR/BMC equivalence |
+| `timing` | cut the ALU critical path (sky130 HD) | equivalence + ABC static timing vs target |
 
 Source designs (from [fpga-portfolio](https://github.com/Vutukuribanurohit02/fpga-portfolio)):
 - `alu` — RV32I ALU (project3; same RTL as Tiny Tapeout `ttsky26c-rv32i-alu`), with its 11 SVA properties
 - `async_fifo` — dual-clock Gray-code FIFO, Cummings SNUG 2002 (project2), 5 RTL files
+- `rv32i_cpu` — single-cycle RV32I CPU (project4), 7 RTL files; hidden tests run the compiled
+  bubble-sort program plus random RV32I programs (`designs/rv32i_cpu/progs.py`), comparing
+  x1..x31, PC and data memory against the reference. The random programs were cross-checked
+  against the project's spec-derived Python model (`dii/model.py`): 30/30 agree.
+- spec blocks `updown_counter`, `rr_arbiter`, `crc8`, and `sync_fifo` (UART project)
 
 ## Quickstart
 
@@ -35,9 +49,14 @@ Without Docker:
 ```bash
 sudo apt-get install -y iverilog yosys      # Icarus 12, Yosys >= 0.33
 pip install -e . pytest
-python -m rtlgym.generate --design alu --n 20 --seed 0          # ~1 min
-python -m rtlgym.generate --design async_fifo --n 20 --seed 0   # ~8 min
-python -m rtlgym.selftest                                       # validate the scorer on all tasks
+sh scripts/fetch_sky130.sh                                      # sky130 HD liberty (timing task)
+python -m rtlgym.generate --design alu --n 20 --multi 10 --seed 0          # ~1 min
+python -m rtlgym.generate --design async_fifo --n 20 --multi 10 --seed 0   # ~10 min
+python -m rtlgym.generate --design rv32i_cpu --n 40 --multi 20 --seed 0    # ~1 h
+python -m rtlgym.assertion generate && python -m rtlgym.spec2rtl generate && python -m rtlgym.timing generate
+python -m rtlgym.selftest           # bug-fix scorer on every bug-fix task
+python -m rtlgym.assertion selftest && python -m rtlgym.spec2rtl selftest && python -m rtlgym.timing selftest
+python -m rtlgym.localize dataset && python -m rtlgym.localize eval
 python -m rtlgym.report                                         # results/summary.md from the CSVs
 python -m rtlgym.run --agent oracle --tasks all                 # env check: must solve 40/40
 python -m rtlgym.score --task fifo_bf_0001 --submission tasks/fifo_bf_0001/workspace
@@ -91,6 +110,46 @@ synchronizer from the wrong domain still passes every functional test. On the FI
 enter the destination domain through two flops with no logic before or between them
 (memory reads are exempt; the pointers protect them).
 
+## Harder tiers
+
+`generate.py` labels each single-fault task T1 (visible tests fail) or T2 (visible tests pass;
+only hidden tests or static checks catch it) and selects all T2 tasks first. `--multi N` adds T3
+tasks: 2-3 proven-buggy faults at distinct, non-overlapping sites, re-verified as a combination;
+the prompt says "one or more bugs" and `run_formal` withholds the CDC lint. The self-test adds a
+`partial_fix` case (only one fault fixed) that must not count as solved.
+
+## Assertion tasks (`rtlgym/assertion.py`)
+
+The agent writes immediate SVA for a **black-box** module (spec + port list only, so the RTL
+cannot be copied into the properties). Properties must hold on the real module (Yosys
+`sat -prove-asserts`); the score is the fraction of held-out proven-buggy mutants they catch
+(solved at >= 0.9). Lint rejects `assume`/`restrict` (vacuity), module instances, hierarchical
+references and system tasks. Targets: ALU, CPU decoder, CPU control unit. Oracles in
+`designs/oracle_props/` (the ALU oracle is project3's own 11 properties).
+
+## Spec-to-RTL tasks (`rtlgym/spec2rtl.py`)
+
+The agent implements a block from SPEC.md starting from a port-only stub. Hidden tests compare
+every output on every cycle against the reference under seeded random stimulus with mid-run
+resets (generated testbench, `make_trace_tb`); outputs may be don't-care where the spec says so
+(e.g. a FIFO's `dout` while empty). Equivalence: an AIG miter checked with ABC PDR (unbounded
+proof) and, if PDR is inconclusive, BMC to a fixed depth; the result says which.
+
+## Timing task (`rtlgym/timing.py`)
+
+Start: the ALU with an explicit ripple-carry adder and separate comparators. Goal: critical
+path <= 95% of what Yosys achieves on the behavioral `a + b` ALU (Yosys already builds a
+lookahead adder there, so pasting `+` back in does not pass). Flow: Yosys synth -> ABC map with
+buffering and sizing on sky130 HD tt_025C_1v80 -> ABC static timing (pre-layout estimate).
+Oracle: Kogge-Stone prefix adder shared by ADD/SUB/SLT/SLTU (`designs/oracle_timing/alu.sv`).
+
+## Bug localization (`rtlgym/localize.py`)
+
+Predict the faulty (file, line) from a failing log and the buggy RTL. Dataset: every caught
+mutant of the three designs (sim mismatch lines, or CDC-lint messages). Leave-one-design-out:
+train on two designs, test on the third. Compared: a log/line identifier-overlap heuristic, a
+logistic-regression line ranker, and an LLM prompt (`localize llm --model ...`, needs an API key).
+
 ## Mutation operators
 
 | Operator | Bug class | Example |
@@ -141,6 +200,10 @@ The agent never gets a shell. Each episode has a step and wall-time budget (from
 `task.json`); running out auto-submits. With `--backend docker`, each episode runs in a
 fresh container (`--network none`, 2 CPUs, 2 GB, 256 pids) with only the workspace
 copy mounted, and scoring runs in a separate container with the repo mounted read-only.
+
+`results/runs/v1/` holds the M2 runs on the first 40-task set (single-fault ALU + FIFO only;
+Claude Sonnet solved 40/40). Task IDs were reassigned when the tiers were added, so those runs
+are kept separate from runs on the current task set.
 
 Environment validation (non-LLM agents, every task): `oracle` (writes the reference) must
 solve everything, `noop` (submits the bug) must solve nothing, and `tamper` (edits the

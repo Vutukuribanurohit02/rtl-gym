@@ -3,20 +3,15 @@ on: [push, pull_request]
 jobs:
   selftest:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
-      - run: pip install -e . pytest anthropic
-      - run: python -m rtlgym.generate --design alu --n 20 --seed 0
-      - run: python -m rtlgym.generate --design async_fifo --n 20 --seed 0
+      - run: pip install -e . pytest anthropic numpy scikit-learn
+      - run: QUICK=1 sh scripts/quickstart.sh       # everything except the 1 h CPU generation
       - run: pytest -q
-      - run: python -m rtlgym.selftest
-      - run: |
-          for a in oracle noop tamper; do python -m rtlgym.run --agent $a --tasks all --workers 4; done
-      - run: python -m rtlgym.report
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: results, path: results/ }

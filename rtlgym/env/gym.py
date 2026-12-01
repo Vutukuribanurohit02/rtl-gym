@@ -9,7 +9,8 @@ Actions (a fixed set; the agent never gets a shell):
   read_file   {path}               -> file text (workspace only)
   write_file  {path, content}      -> only the task's editable RTL files
   run_sim                          -> output of the visible tests
-  run_formal                       -> Yosys elaboration check (+ CDC lint for CDC designs)
+  run_formal                       -> Yosys elaboration check (+ CDC lint for CDC designs,
+                                      unless the task withholds it: tools.cdc_lint = false)
   submit                           -> scores the current editable files, ends the episode
 
 Reward is 0 until submit; at submit it is 1.0 if solved else 0.0 (`info["score"]` has the
@@ -122,6 +123,14 @@ class RTLGymEnv:
                 return f"ERROR: '{path}' is not editable. Editable: {sorted(self.editable)}"
             self.sb.write(path, a["content"])
             return f"wrote {len(a['content'])} chars to {path}"
+        cat = self.task.get("category", "bugfix")
+        if cat == "assertion" and kind in ("run_sim", "run_formal"):
+            from ..assertion import probe_reference, probe_visible
+            text = self.sb.read(self.task["editable_files"][0])
+            return (probe_reference if kind == "run_formal" else probe_visible)(self.task_id, text)
+        if cat == "timing" and kind == "run_formal":
+            from ..timing import probe
+            return probe(self.task_id, self.sb.read(self.task["editable_files"][0]))
         if kind == "run_sim":
             rc, out = self.sb.exec("sh tests/run_visible.sh", timeout=300)
             return out.replace("+NONCE=local", "")
@@ -130,7 +139,7 @@ class RTLGymEnv:
             rc, out = self.sb.exec(
                 f"yosys -q -p 'read_verilog -sv {files}; hierarchy -check -top {self.design.TOP}; "
                 f"proc; check -assert' 2>&1 && echo 'ELABORATION: PASS'", timeout=300)
-            if getattr(self.design, "CDC_CHECK", False):
+            if getattr(self.design, "CDC_CHECK", False) and self.task.get("tools", {}).get("cdc_lint", True):
                 rc2, out2 = self.sb.exec(f"python3 -m rtlgym.cdc --top {self.design.TOP} {files}", timeout=300)
                 out = f"{out}\n{out2}"
             return out
@@ -140,7 +149,7 @@ class RTLGymEnv:
         return f"ERROR: unknown action '{kind}'. Valid: {ACTIONS}"
 
     def _submit(self, auto):
-        texts = {rel: self.sb.read(rel) for rel in self.design.RTL}
+        texts = {rel: self.sb.read(rel) for rel in self.task["editable_files"]}
         if self.backend == "docker":
             from .sandbox import IMAGE
             self.result = score_in_docker(self.task_id, texts, IMAGE)

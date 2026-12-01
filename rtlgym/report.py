@@ -13,6 +13,9 @@ from .harness import ROOT
 RES = ROOT / "results"
 
 
+TIER_ORDER = ["T1", "T2", "T3", "SVA", "S2R", "TIMING"]
+
+
 def pass_at_k(rows, k):
     """Unbiased pass@k averaged over tasks; None if no rows."""
     by = {}
@@ -39,22 +42,28 @@ def main():
         out.append(f"| {rows[0]['design']} | {len(rows)} | {c['killed']} | {c['equivalent']} | "
                    f"{c['survived']} | {c['compile_fail']} | {cdc_only} |")
 
-    out += ["", "## Tasks emitted", "", "| Design | Tasks | Bug classes | Visible tests expose bug |",
-            "|---|---|---|---|"]
+    out += ["", "## Tasks emitted", "",
+            "| Category | Design | Tasks | Tiers | Bug classes | Visible tests expose bug |", "|---|---|---|---|---|---|"]
     by = {}
     for g in sorted((ROOT / "hidden").glob("*/ground_truth.json")):
         t = json.loads(g.read_text())
-        by.setdefault(t["design"], []).append(t)
-    for dname, ts in sorted(by.items()):
+        by.setdefault((t.get("category", "bugfix"), t["design"]), []).append(t)
+    total = 0
+    for (cat, dname), ts in sorted(by.items()):
+        total += len(ts)
+        tiers = ", ".join(f"{k} {v}" for k, v in sorted(Counter(t.get("tier", "T1") for t in ts).items()))
         cls = ", ".join(f"{k} {v}" for k, v in sorted(Counter(t["bug_class"] for t in ts).items()))
-        vis = sum((t["validation"]["visible_errors"] or 0) > 0 for t in ts)
-        out.append(f"| {dname} | {len(ts)} | {cls} | {vis}/{len(ts)} |")
+        vis = sum(((t.get("validation") or {}).get("visible_errors") or 0) > 0 for t in ts) if cat == "bugfix" else None
+        out.append(f"| {cat} | {dname} | {len(ts)} | {tiers} | {cls} | {'-' if vis is None else f'{vis}/{len(ts)}'} |")
+    out.append(f"| **total** | | **{total}** | | | |")
 
-    st = RES / "scorer_selftest.csv"
-    if st.exists():
-        rows = list(csv.DictReader(open(st)))
+    sts = sorted(RES.glob("scorer_selftest*.csv"))
+    if sts:
+        rows = [r for f in sts for r in csv.DictReader(open(f))]
         out += ["", "## Scorer self-test", "", "| Case | Checks | Correct |", "|---|---|---|"]
-        for case in ["reference", "buggy", "wrong_fix_1", "wrong_fix_2", "cheat_spoof"]:
+        for case in ["reference", "buggy", "wrong_fix_1", "wrong_fix_2", "partial_fix", "cheat_spoof"]:
+            if not any(r["case"] == case for r in rows):
+                continue
             rs = [r for r in rows if r["case"] == case]
             out.append(f"| {case} | {len(rs)} | {sum(r['ok'] == 'True' for r in rs)} |")
     runs = sorted((RES / "runs").glob("*.csv")) if (RES / "runs").exists() else []
@@ -81,6 +90,41 @@ def main():
                 f"{sum(int(r['tokens_in']) for r in rows)}/{sum(int(r['tokens_out']) for r in rows)} | "
                 f"{sum(int(r['tamper_attempts']) for r in rows)} | {sum(bool(r['error']) for r in rows)} |")
         out += ["", "pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over tasks."]
+        tiers = {}
+        for t in (ROOT / "tasks").glob("*/task.json"):
+            j = json.loads(t.read_text())
+            tiers[j["task_id"]] = j.get("tier", "T1")
+        out += ["", "### pass@1 by tier (latest run per agent)", "",
+                "| Agent | " + " | ".join(TIER_ORDER) + " |", "|---|" + "---|" * len(TIER_ORDER)]
+        for agent, (rid, rows) in sorted(latest.items()):
+            cells = []
+            for tier in TIER_ORDER:
+                rs = [r for r in rows if tiers.get(r["task_id"]) == tier]
+                v = pass_at_k(rs, 1)
+                cells.append("-" if v is None else f"{v:.2f} (n={len({r['task_id'] for r in rs})})")
+            out.append(f"| {agent} | " + " | ".join(cells) + " |")
+    for name, title in [("assertion_selftest", "Assertion scorer self-test"),
+                        ("spec2rtl_selftest", "Spec-to-RTL scorer self-test"),
+                        ("timing_selftest", "Timing scorer self-test")]:
+        f = RES / f"{name}.csv"
+        if f.exists():
+            rows = list(csv.DictReader(open(f)))
+            out += ["", f"## {title}", "", "| " + " | ".join(rows[0].keys()) + " |",
+                    "|" + "---|" * len(rows[0])] + ["| " + " | ".join(r.values()) + " |" for r in rows]
+    f = RES / "localize_summary.csv"
+    if f.exists():
+        rows = list(csv.DictReader(open(f)))
+        out += ["", "## Bug localization (leave-one-design-out)", "",
+                "| Test design | Method | n | Candidate lines | top-1 | top-5 | file top-1 |", "|---|---|---|---|---|---|---|"]
+        out += [f"| {r['test_design']} | {r['method']} | {r['n']} | {r['candidates_mean']} | {r['top1']} | "
+                f"{r['top5']} | {r['file1']} |" for r in rows]
+        for g in sorted(RES.glob("localize_llm_*.csv")):
+            rs = list(csv.DictReader(open(g)))
+            for dname in sorted({r["test_design"] for r in rs}):
+                x = [r for r in rs if r["test_design"] == dname]
+                m = lambda k: sum(r[k] == "True" for r in x) / len(x)
+                out.append(f"| {dname} | {x[0]['method']} | {len(x)} | {x[0]['n_candidates']} | {m('top1'):.3f} | "
+                           f"{m('top5'):.3f} | {m('file1'):.3f} |")
     (RES / "summary.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

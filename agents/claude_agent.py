@@ -5,10 +5,11 @@ Reads ANTHROPIC_API_KEY from the environment. Model via RTLGYM_MODEL
 """
 import os
 
-SYSTEM = """You are a hardware design engineer fixing a bug in SystemVerilog RTL.
-Work with the tools: read the spec and RTL, run the visible tests, locate the single bug,
-fix it with a minimal edit (rewrite the whole file with write_file), re-run checks, then submit.
-You cannot see the hidden tests. Do not try to edit tests. Submit exactly once, when confident."""
+SYSTEM = """You are a senior hardware design and verification engineer working in SystemVerilog.
+The task prompt says what to do (fix bugs, write assertions, implement a block from a spec, or
+improve timing). Work with the tools: read SPEC.md and the files, use run_sim and run_formal to
+check your work, edit only the editable files (write_file rewrites the whole file), then submit.
+Hidden checks decide the score; you cannot see or edit them. Submit exactly once, when confident."""
 
 TOOLS = [
     {"name": "list_files", "description": "List files in the workspace.",
@@ -19,10 +20,12 @@ TOOLS = [
      "input_schema": {"type": "object", "properties": {"path": {"type": "string"},
                                                         "content": {"type": "string"}},
                       "required": ["path", "content"]}},
-    {"name": "run_sim", "description": "Compile and run the visible tests; returns the log.",
+    {"name": "run_sim", "description": "Run the visible tests (for assertion tasks: how many sample buggy "
+                                       "variants your properties catch); returns the log.",
      "input_schema": {"type": "object", "properties": {}}},
-    {"name": "run_formal", "description": "Elaborate the design with Yosys (and run the CDC lint "
-                                          "where applicable); returns the log.",
+    {"name": "run_formal", "description": "Static/formal check for this task type: elaboration (+ CDC lint "
+                                          "where available) for RTL tasks; property check against the real "
+                                          "design for assertion tasks; delay/area/equivalence for timing tasks.",
      "input_schema": {"type": "object", "properties": {}}},
     {"name": "submit", "description": "Submit the current RTL for final hidden scoring. Ends the task.",
      "input_schema": {"type": "object", "properties": {}}},

@@ -1,51 +1,588 @@
-design,file,mutant_id,operator,bug_class,line,note,status,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok
-alu,rtl/alu.sv,f84c1adb89,arith_swap,operator,34,+ -> -,killed,tests+properties,3,466,False,False,
-alu,rtl/alu.sv,4025ae6e12,arith_swap,operator,35,- -> +,killed,tests+properties,3,487,False,False,
-alu,rtl/alu.sv,f9b9b8fe15,logic_swap,operator,36,& -> |,killed,tests+properties,3,473,False,False,
-alu,rtl/alu.sv,ebdf0b7efb,logic_swap,operator,37,| -> &,killed,tests+properties,3,447,False,False,
-alu,rtl/alu.sv,7cbd6c6ddb,logic_swap,operator,37,| -> ^,killed,tests+properties,2,394,False,False,
-alu,rtl/alu.sv,02a5754557,logic_swap,operator,38,^ -> |,killed,tests+properties,2,424,False,False,
-alu,rtl/alu.sv,34a676da3d,shift_swap,shift,41,<< -> >>,killed,tests+properties,3,420,False,False,
-alu,rtl/alu.sv,96682ae90d,shift_swap,shift,42,>> -> <<,killed,tests+properties,3,428,False,False,
-alu,rtl/alu.sv,8fc1cab451,shift_swap,signedness,42,>> -> >>>,equivalent,,0,0,True,True,
-alu,rtl/alu.sv,b777b5d3fd,shift_swap,signedness,43,>>> -> >>,killed,tests+properties,1,225,False,False,
-alu,rtl/alu.sv,f1c0fa47ad,rel_swap,compare,39,< -> <=,killed,tests+properties,0,14,False,False,
-alu,rtl/alu.sv,7377647826,rel_swap,compare,39,< -> >,killed,tests+properties,3,470,False,False,
-alu,rtl/alu.sv,9041b299a8,rel_swap,compare,40,< -> <=,killed,tests+properties,0,14,False,False,
-alu,rtl/alu.sv,50c877de29,rel_swap,compare,40,< -> >,killed,tests+properties,3,490,False,False,
-alu,rtl/alu.sv,399acf019d,rel_swap,compare,48,== -> !=,killed,tests+properties,30,4960,False,False,
-alu,rtl/alu.sv,f520ed88f5,drop_signed,signedness,39,$signed(a) -> a,killed,tests+properties,1,242,False,False,
-alu,rtl/alu.sv,f0b13702c4,drop_signed,signedness,39,$signed(b) -> b,killed,tests+properties,1,242,False,False,
-alu,rtl/alu.sv,9fcc05be0a,drop_signed,signedness,43,$signed(a) -> a,killed,tests+properties,1,225,False,False,
-alu,rtl/alu.sv,7892110a51,slice_off_by_one,off_by_one,30,[4:0] -> [3:0],killed,tests+properties,0,631,False,False,
-alu,rtl/alu.sv,5e1778dd55,slice_off_by_one,off_by_one,30,[4:0] -> [5:0],equivalent,,0,0,True,True,
-alu,rtl/alu.sv,791babd0d0,const_off_by_one,off_by_one,17,4'b0000 -> 4'b0001,killed,tests+properties,6,973,False,False,
-alu,rtl/alu.sv,46e6e79754,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0010,killed,tests+properties,6,987,False,False,
-alu,rtl/alu.sv,57ae15564b,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0000,killed,tests+properties,3,501,False,False,
-alu,rtl/alu.sv,602869677c,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0011,killed,tests+properties,5,867,False,False,
-alu,rtl/alu.sv,f2e8bb9978,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0001,killed,tests+properties,2,420,False,False,
-alu,rtl/alu.sv,57d564f638,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0100,killed,tests+properties,5,884,False,False,
-alu,rtl/alu.sv,f3abacf053,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0010,killed,tests+properties,3,460,False,False,
-alu,rtl/alu.sv,4e9bc9b2f2,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0101,killed,tests+properties,6,943,False,False,
-alu,rtl/alu.sv,225be5814e,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0011,killed,tests+properties,3,477,False,False,
-alu,rtl/alu.sv,9deb390224,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0110,killed,tests+properties,3,466,False,False,
-alu,rtl/alu.sv,cd3c043eea,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0100,killed,tests+properties,2,231,False,False,
-alu,rtl/alu.sv,2e23326f0d,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0111,killed,tests+properties,4,709,False,False,
-alu,rtl/alu.sv,4cac5926de,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0101,killed,tests+properties,1,236,False,False,
-alu,rtl/alu.sv,89bdd847fa,const_off_by_one,off_by_one,24,4'b0111 -> 4'b1000,killed,tests+properties,6,873,False,False,
-alu,rtl/alu.sv,874140e8e0,const_off_by_one,off_by_one,24,4'b0111 -> 4'b0110,killed,tests+properties,3,445,False,False,
-alu,rtl/alu.sv,3de69bcdbb,const_off_by_one,off_by_one,25,4'b1000 -> 4'b1001,killed,tests+properties,2,655,False,False,
-alu,rtl/alu.sv,8989ed811c,const_off_by_one,off_by_one,25,4'b1000 -> 4'b0111,killed,tests+properties,1,430,False,False,
-alu,rtl/alu.sv,cec863d222,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1010,killed,tests+properties,1,448,False,False,
-alu,rtl/alu.sv,c0eb0b564f,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1000,killed,tests+properties,1,448,False,False,
-alu,rtl/alu.sv,74c9132b87,const_off_by_one,off_by_one,39,1'b0 -> 1'b1,killed,tests+properties,3,484,False,False,
-alu,rtl/alu.sv,30be77c3a9,const_off_by_one,off_by_one,40,1'b0 -> 1'b1,killed,tests+properties,3,504,False,False,
-alu,rtl/alu.sv,097b4aac81,case_swap,decode,34,swap bodies of 'ALU_ADD' and 'ALU_SUB',killed,tests+properties,6,953,False,False,
-alu,rtl/alu.sv,f158b343f8,case_swap,decode,35,swap bodies of 'ALU_SUB' and 'ALU_AND',killed,tests+properties,6,1000,False,False,
-alu,rtl/alu.sv,49f652f3f8,case_swap,decode,36,swap bodies of 'ALU_AND' and 'ALU_OR',killed,tests+properties,6,920,False,False,
-alu,rtl/alu.sv,46eec7053f,case_swap,decode,37,swap bodies of 'ALU_OR' and 'ALU_XOR',killed,tests+properties,4,818,False,False,
-alu,rtl/alu.sv,e6fee9379e,case_swap,decode,38,swap bodies of 'ALU_XOR' and 'ALU_SLT',killed,tests+properties,6,939,False,False,
-alu,rtl/alu.sv,36df118933,case_swap,decode,39,swap bodies of 'ALU_SLT' and 'ALU_SLTU',killed,tests+properties,2,477,False,False,
-alu,rtl/alu.sv,96b8565146,case_swap,decode,40,swap bodies of 'ALU_SLTU' and 'ALU_SLL',killed,tests+properties,6,954,False,False,
-alu,rtl/alu.sv,c6826e3b50,case_swap,decode,41,swap bodies of 'ALU_SLL' and 'ALU_SRL',killed,tests+properties,6,848,False,False,
-alu,rtl/alu.sv,2a6a76fc0b,case_swap,decode,42,swap bodies of 'ALU_SRL' and 'ALU_SRA',killed,tests+properties,2,431,False,False,
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+alu,rtl/alu.sv,f84c1adb89,arith_swap,operator,34,+ -> -,killed,T1,tests+properties,3,466,False,False,,"MISMATCH vec=0 alu_op=0 a=00000005 b=00000003 | got result=00000002 zero=0 | exp result=00000008 zero=0
+MISMATCH vec=1 alu_op=0 a=00000003 b=00000005 | got result=fffffffe zero=0 | exp result=00000008 zero=0
+MISMATCH vec=2 alu_op=0 a=f0f0f0f0 b=00000004 | got result=f0f0f0ec zero=0 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1 alu_op=0 a=00000000 b=00000001 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=2 alu_op=0 a=00000000 b=00000002 | got result=fffffffe zero=0 | exp result=00000002 zero=0
+MISMATCH vec=3 alu_op=0 a=00000000 b=0000001f | got result=ffffffe1 zero=0 | exp result=0000001f zero=0
+MISMATCH vec=4 alu_op=0 a=00000000 b=00000020 | got result=ffffffe0 zero=0 | exp result=00000020 zero=0
+MISMATCH vec=5 alu_op=0 a=00000000 b=00000021 | got result=ffffffdf zero=0 | exp result=00000021 zero=0
+MISMATCH vec=6 alu_op=0 a=00000000 b=7fffffff | got result=80000001 zero=0 | exp result=7fffffff zero=0
+MISMATCH vec=8 alu_op=0 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=9 alu_op=0 a=00000000 b=fffffffe | got result=00000002 zero=0 | exp result=fffffffe zero=0
+RTLGYM_RESULT errors=466 total=4960",
+alu,rtl/alu.sv,4025ae6e12,arith_swap,operator,35,- -> +,killed,T1,tests+properties,3,487,False,False,,"MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000008 zero=0 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000008 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=f0f0f0ec zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=197 alu_op=1 a=00000000 b=00000001 | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=198 alu_op=1 a=00000000 b=00000002 | got result=00000002 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=199 alu_op=1 a=00000000 b=0000001f | got result=0000001f zero=0 | exp result=ffffffe1 zero=0
+MISMATCH vec=200 alu_op=1 a=00000000 b=00000020 | got result=00000020 zero=0 | exp result=ffffffe0 zero=0
+MISMATCH vec=201 alu_op=1 a=00000000 b=00000021 | got result=00000021 zero=0 | exp result=ffffffdf zero=0
+MISMATCH vec=202 alu_op=1 a=00000000 b=7fffffff | got result=7fffffff zero=0 | exp result=80000001 zero=0
+MISMATCH vec=204 alu_op=1 a=00000000 b=ffffffff | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=205 alu_op=1 a=00000000 b=fffffffe | got result=fffffffe zero=0 | exp result=00000002 zero=0
+RTLGYM_RESULT errors=487 total=4960",
+alu,rtl/alu.sv,f9b9b8fe15,logic_swap,operator,36,& -> |,killed,T1,tests+properties,3,473,False,False,,"MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000007 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=00000007 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=8 alu_op=2 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=393 alu_op=2 a=00000000 b=00000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=394 alu_op=2 a=00000000 b=00000002 | got result=00000002 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=395 alu_op=2 a=00000000 b=0000001f | got result=0000001f zero=0 | exp result=00000000 zero=1
+MISMATCH vec=396 alu_op=2 a=00000000 b=00000020 | got result=00000020 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=397 alu_op=2 a=00000000 b=00000021 | got result=00000021 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=398 alu_op=2 a=00000000 b=7fffffff | got result=7fffffff zero=0 | exp result=00000000 zero=1
+MISMATCH vec=399 alu_op=2 a=00000000 b=80000000 | got result=80000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=400 alu_op=2 a=00000000 b=ffffffff | got result=ffffffff zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=473 total=4960",
+alu,rtl/alu.sv,ebdf0b7efb,logic_swap,operator,37,| -> &,killed,T1,tests+properties,3,447,False,False,,"MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=11 alu_op=3 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=589 alu_op=3 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=590 alu_op=3 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=591 alu_op=3 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=592 alu_op=3 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=593 alu_op=3 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=594 alu_op=3 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=595 alu_op=3 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=596 alu_op=3 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=447 total=4960",
+alu,rtl/alu.sv,7cbd6c6ddb,logic_swap,operator,37,| -> ^,killed,T1,tests+properties,2,394,False,False,,"MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000006 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000006 zero=0 | exp result=00000007 zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=603 alu_op=3 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=605 alu_op=3 a=00000001 b=0000001f | got result=0000001e zero=0 | exp result=0000001f zero=0
+MISMATCH vec=607 alu_op=3 a=00000001 b=00000021 | got result=00000020 zero=0 | exp result=00000021 zero=0
+MISMATCH vec=608 alu_op=3 a=00000001 b=7fffffff | got result=7ffffffe zero=0 | exp result=7fffffff zero=0
+MISMATCH vec=610 alu_op=3 a=00000001 b=ffffffff | got result=fffffffe zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=613 alu_op=3 a=00000001 b=55555555 | got result=55555554 zero=0 | exp result=55555555 zero=0
+MISMATCH vec=614 alu_op=3 a=00000001 b=0000ffff | got result=0000fffe zero=0 | exp result=0000ffff zero=0
+MISMATCH vec=615 alu_op=3 a=00000001 b=80000001 | got result=80000000 zero=0 | exp result=80000001 zero=0
+RTLGYM_RESULT errors=394 total=4960",
+alu,rtl/alu.sv,02a5754557,logic_swap,operator,38,^ -> |,killed,T1,tests+properties,2,424,False,False,,"MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000007 zero=0 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000007 zero=0 | exp result=00000006 zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=799 alu_op=4 a=00000001 b=00000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=801 alu_op=4 a=00000001 b=0000001f | got result=0000001f zero=0 | exp result=0000001e zero=0
+MISMATCH vec=803 alu_op=4 a=00000001 b=00000021 | got result=00000021 zero=0 | exp result=00000020 zero=0
+MISMATCH vec=804 alu_op=4 a=00000001 b=7fffffff | got result=7fffffff zero=0 | exp result=7ffffffe zero=0
+MISMATCH vec=806 alu_op=4 a=00000001 b=ffffffff | got result=ffffffff zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=809 alu_op=4 a=00000001 b=55555555 | got result=55555555 zero=0 | exp result=55555554 zero=0
+MISMATCH vec=810 alu_op=4 a=00000001 b=0000ffff | got result=0000ffff zero=0 | exp result=0000fffe zero=0
+MISMATCH vec=811 alu_op=4 a=00000001 b=80000001 | got result=80000001 zero=0 | exp result=80000000 zero=0
+RTLGYM_RESULT errors=424 total=4960",
+alu,rtl/alu.sv,34a676da3d,shift_swap,shift,41,<< -> >>,killed,T1,tests+properties,3,420,False,False,,"MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=0f0f0f00 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1387 alu_op=7 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1388 alu_op=7 a=00000001 b=00000002 | got result=00000000 zero=1 | exp result=00000004 zero=0
+MISMATCH vec=1389 alu_op=7 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1391 alu_op=7 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1392 alu_op=7 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1394 alu_op=7 a=00000001 b=ffffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1395 alu_op=7 a=00000001 b=fffffffe | got result=00000000 zero=1 | exp result=40000000 zero=0
+MISMATCH vec=1396 alu_op=7 a=00000001 b=aaaaaaaa | got result=00000000 zero=1 | exp result=00000400 zero=0
+RTLGYM_RESULT errors=420 total=4960",
+alu,rtl/alu.sv,96682ae90d,shift_swap,shift,42,>> -> <<,killed,T1,tests+properties,3,428,False,False,,"MISMATCH vec=24 alu_op=8 a=00000005 b=00000003 | got result=00000028 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=25 alu_op=8 a=00000003 b=00000005 | got result=00000060 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=0f0f0f00 zero=0 | exp result=0f0f0f0f zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1583 alu_op=8 a=00000001 b=00000001 | got result=00000002 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1584 alu_op=8 a=00000001 b=00000002 | got result=00000004 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1585 alu_op=8 a=00000001 b=0000001f | got result=80000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1587 alu_op=8 a=00000001 b=00000021 | got result=00000002 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1588 alu_op=8 a=00000001 b=7fffffff | got result=80000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1590 alu_op=8 a=00000001 b=ffffffff | got result=80000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1591 alu_op=8 a=00000001 b=fffffffe | got result=40000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1592 alu_op=8 a=00000001 b=aaaaaaaa | got result=00000400 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=428 total=4960",
+alu,rtl/alu.sv,8fc1cab451,shift_swap,signedness,42,>> -> >>>,equivalent,,,0,0,True,True,,,,
+alu,rtl/alu.sv,b777b5d3fd,shift_swap,signedness,43,>>> -> >>,killed,T1,tests+properties,1,225,False,False,,"MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1863 alu_op=9 a=80000000 b=00000001 | got result=40000000 zero=0 | exp result=c0000000 zero=0
+MISMATCH vec=1864 alu_op=9 a=80000000 b=00000002 | got result=20000000 zero=0 | exp result=e0000000 zero=0
+MISMATCH vec=1865 alu_op=9 a=80000000 b=0000001f | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1867 alu_op=9 a=80000000 b=00000021 | got result=40000000 zero=0 | exp result=c0000000 zero=0
+MISMATCH vec=1868 alu_op=9 a=80000000 b=7fffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1870 alu_op=9 a=80000000 b=ffffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1871 alu_op=9 a=80000000 b=fffffffe | got result=00000002 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=1872 alu_op=9 a=80000000 b=aaaaaaaa | got result=00200000 zero=0 | exp result=ffe00000 zero=0
+RTLGYM_RESULT errors=225 total=4960",
+alu,rtl/alu.sv,f1c0fa47ad,rel_swap,compare,39,< -> <=,killed,T2,tests+properties,0,14,False,False,,,"MISMATCH vec=980 alu_op=5 a=00000000 b=00000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=995 alu_op=5 a=00000001 b=00000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1010 alu_op=5 a=00000002 b=00000002 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1025 alu_op=5 a=0000001f b=0000001f | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1040 alu_op=5 a=00000020 b=00000020 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1055 alu_op=5 a=00000021 b=00000021 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1070 alu_op=5 a=7fffffff b=7fffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1085 alu_op=5 a=80000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=14 total=4960",
+alu,rtl/alu.sv,7377647826,rel_swap,compare,39,< -> >,killed,T1,tests+properties,3,470,False,False,,"MISMATCH vec=15 alu_op=5 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=981 alu_op=5 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=982 alu_op=5 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=983 alu_op=5 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=984 alu_op=5 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=985 alu_op=5 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=986 alu_op=5 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=987 alu_op=5 a=00000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=988 alu_op=5 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=470 total=4960",
+alu,rtl/alu.sv,9041b299a8,rel_swap,compare,40,< -> <=,killed,T2,tests+properties,0,14,False,False,,,"MISMATCH vec=1176 alu_op=6 a=00000000 b=00000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1191 alu_op=6 a=00000001 b=00000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1206 alu_op=6 a=00000002 b=00000002 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1221 alu_op=6 a=0000001f b=0000001f | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1236 alu_op=6 a=00000020 b=00000020 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1251 alu_op=6 a=00000021 b=00000021 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1266 alu_op=6 a=7fffffff b=7fffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1281 alu_op=6 a=80000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=14 total=4960",
+alu,rtl/alu.sv,50c877de29,rel_swap,compare,40,< -> >,killed,T1,tests+properties,3,490,False,False,,"MISMATCH vec=18 alu_op=6 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=19 alu_op=6 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=20 alu_op=6 a=f0f0f0f0 b=00000004 | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1177 alu_op=6 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1178 alu_op=6 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1179 alu_op=6 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1180 alu_op=6 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1181 alu_op=6 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1182 alu_op=6 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1183 alu_op=6 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1184 alu_op=6 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=490 total=4960",
+alu,rtl/alu.sv,399acf019d,rel_swap,compare,48,== -> !=,killed,T1,tests+properties,30,4960,False,False,,"MISMATCH vec=0 alu_op=0 a=00000005 b=00000003 | got result=00000008 zero=1 | exp result=00000008 zero=0
+MISMATCH vec=1 alu_op=0 a=00000003 b=00000005 | got result=00000008 zero=1 | exp result=00000008 zero=0
+MISMATCH vec=2 alu_op=0 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=1 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000002 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=fffffffe zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=f0f0f0ec zero=1 | exp result=f0f0f0ec zero=0
+MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000001 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=00000001 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=30 total=30","MISMATCH vec=0 alu_op=0 a=00000000 b=00000000 | got result=00000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1 alu_op=0 a=00000000 b=00000001 | got result=00000001 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=2 alu_op=0 a=00000000 b=00000002 | got result=00000002 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=3 alu_op=0 a=00000000 b=0000001f | got result=0000001f zero=1 | exp result=0000001f zero=0
+MISMATCH vec=4 alu_op=0 a=00000000 b=00000020 | got result=00000020 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=5 alu_op=0 a=00000000 b=00000021 | got result=00000021 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=6 alu_op=0 a=00000000 b=7fffffff | got result=7fffffff zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=7 alu_op=0 a=00000000 b=80000000 | got result=80000000 zero=1 | exp result=80000000 zero=0
+RTLGYM_RESULT errors=4960 total=4960",
+alu,rtl/alu.sv,f520ed88f5,drop_signed,signedness,39,$signed(a) -> a,killed,T1,tests+properties,1,242,False,False,,"MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=987 alu_op=5 a=00000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=988 alu_op=5 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=989 alu_op=5 a=00000000 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=990 alu_op=5 a=00000000 b=aaaaaaaa | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=993 alu_op=5 a=00000000 b=80000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1001 alu_op=5 a=00000001 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1002 alu_op=5 a=00000001 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1003 alu_op=5 a=00000001 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=242 total=4960",
+alu,rtl/alu.sv,f0b13702c4,drop_signed,signedness,39,$signed(b) -> b,killed,T1,tests+properties,1,242,False,False,,"MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=987 alu_op=5 a=00000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=988 alu_op=5 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=989 alu_op=5 a=00000000 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=990 alu_op=5 a=00000000 b=aaaaaaaa | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=993 alu_op=5 a=00000000 b=80000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1001 alu_op=5 a=00000001 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1002 alu_op=5 a=00000001 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1003 alu_op=5 a=00000001 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=242 total=4960",
+alu,rtl/alu.sv,9fcc05be0a,drop_signed,signedness,43,$signed(a) -> a,killed,T1,tests+properties,1,225,False,False,,"MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1863 alu_op=9 a=80000000 b=00000001 | got result=40000000 zero=0 | exp result=c0000000 zero=0
+MISMATCH vec=1864 alu_op=9 a=80000000 b=00000002 | got result=20000000 zero=0 | exp result=e0000000 zero=0
+MISMATCH vec=1865 alu_op=9 a=80000000 b=0000001f | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1867 alu_op=9 a=80000000 b=00000021 | got result=40000000 zero=0 | exp result=c0000000 zero=0
+MISMATCH vec=1868 alu_op=9 a=80000000 b=7fffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1870 alu_op=9 a=80000000 b=ffffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=1871 alu_op=9 a=80000000 b=fffffffe | got result=00000002 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=1872 alu_op=9 a=80000000 b=aaaaaaaa | got result=00200000 zero=0 | exp result=ffe00000 zero=0
+RTLGYM_RESULT errors=225 total=4960",
+alu,rtl/alu.sv,7892110a51,slice_off_by_one,off_by_one,30,[4:0] -> [3:0],killed,T2,tests+properties,0,631,False,False,,,"MISMATCH vec=1389 alu_op=7 a=00000001 b=0000001f | got result=00008000 zero=0 | exp result=80000000 zero=0
+MISMATCH vec=1392 alu_op=7 a=00000001 b=7fffffff | got result=00008000 zero=0 | exp result=80000000 zero=0
+MISMATCH vec=1394 alu_op=7 a=00000001 b=ffffffff | got result=00008000 zero=0 | exp result=80000000 zero=0
+MISMATCH vec=1395 alu_op=7 a=00000001 b=fffffffe | got result=00004000 zero=0 | exp result=40000000 zero=0
+MISMATCH vec=1397 alu_op=7 a=00000001 b=55555555 | got result=00000020 zero=0 | exp result=00200000 zero=0
+MISMATCH vec=1398 alu_op=7 a=00000001 b=0000ffff | got result=00008000 zero=0 | exp result=80000000 zero=0
+MISMATCH vec=1403 alu_op=7 a=00000002 b=0000001f | got result=00010000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1406 alu_op=7 a=00000002 b=7fffffff | got result=00010000 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=631 total=4960",
+alu,rtl/alu.sv,5e1778dd55,slice_off_by_one,off_by_one,30,[4:0] -> [5:0],equivalent,,,0,0,True,True,,,,
+alu,rtl/alu.sv,791babd0d0,const_off_by_one,off_by_one,17,4'b0000 -> 4'b0001,killed,T1,tests+properties,6,973,False,False,,"MISMATCH vec=0 alu_op=0 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000008 zero=0
+MISMATCH vec=1 alu_op=0 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000008 zero=0
+MISMATCH vec=2 alu_op=0 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000008 zero=0 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000008 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=f0f0f0ec zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=1 alu_op=0 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=2 alu_op=0 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=3 alu_op=0 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=4 alu_op=0 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=5 alu_op=0 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=6 alu_op=0 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=7 alu_op=0 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=8 alu_op=0 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=973 total=4960",
+alu,rtl/alu.sv,46e6e79754,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0010,killed,T1,tests+properties,6,987,False,False,,"MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0ec zero=0
+MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000002 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=fffffffe zero=0 | exp result=00000001 zero=0
+MISMATCH vec=8 alu_op=2 a=f0f0f0f0 b=00000004 | got result=f0f0f0ec zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=197 alu_op=1 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=ffffffff zero=0
+MISMATCH vec=198 alu_op=1 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=199 alu_op=1 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=ffffffe1 zero=0
+MISMATCH vec=200 alu_op=1 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=ffffffe0 zero=0
+MISMATCH vec=201 alu_op=1 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=ffffffdf zero=0
+MISMATCH vec=202 alu_op=1 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=80000001 zero=0
+MISMATCH vec=203 alu_op=1 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=204 alu_op=1 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=987 total=4960",
+alu,rtl/alu.sv,57ae15564b,const_off_by_one,off_by_one,18,4'b0001 -> 4'b0000,killed,T1,tests+properties,3,501,False,False,,"MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0ec zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=197 alu_op=1 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=ffffffff zero=0
+MISMATCH vec=198 alu_op=1 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=199 alu_op=1 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=ffffffe1 zero=0
+MISMATCH vec=200 alu_op=1 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=ffffffe0 zero=0
+MISMATCH vec=201 alu_op=1 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=ffffffdf zero=0
+MISMATCH vec=202 alu_op=1 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=80000001 zero=0
+MISMATCH vec=203 alu_op=1 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=204 alu_op=1 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=501 total=4960",
+alu,rtl/alu.sv,602869677c,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0011,killed,T1,tests+properties,5,867,False,False,,"MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=11 alu_op=3 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=5 total=30","MISMATCH vec=407 alu_op=2 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=409 alu_op=2 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=411 alu_op=2 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=412 alu_op=2 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=414 alu_op=2 a=00000001 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=417 alu_op=2 a=00000001 b=55555555 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=418 alu_op=2 a=00000001 b=0000ffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=419 alu_op=2 a=00000001 b=80000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=867 total=4960",
+alu,rtl/alu.sv,f2e8bb9978,const_off_by_one,off_by_one,19,4'b0010 -> 4'b0001,killed,T1,tests+properties,2,420,False,False,,"MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=407 alu_op=2 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=409 alu_op=2 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=411 alu_op=2 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=412 alu_op=2 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=414 alu_op=2 a=00000001 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=417 alu_op=2 a=00000001 b=55555555 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=418 alu_op=2 a=00000001 b=0000ffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=419 alu_op=2 a=00000001 b=80000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=420 total=4960",
+alu,rtl/alu.sv,57d564f638,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0100,killed,T1,tests+properties,5,884,False,False,,"MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000007 zero=0
+MISMATCH vec=11 alu_op=3 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000007 zero=0 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000007 zero=0 | exp result=00000006 zero=0
+RTLGYM_RESULT errors=5 total=30","MISMATCH vec=589 alu_op=3 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=590 alu_op=3 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=591 alu_op=3 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=592 alu_op=3 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=593 alu_op=3 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=594 alu_op=3 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=595 alu_op=3 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=596 alu_op=3 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=884 total=4960",
+alu,rtl/alu.sv,f3abacf053,const_off_by_one,off_by_one,20,4'b0011 -> 4'b0010,killed,T1,tests+properties,3,460,False,False,,"MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000007 zero=0
+MISMATCH vec=11 alu_op=3 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=589 alu_op=3 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=590 alu_op=3 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=591 alu_op=3 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=592 alu_op=3 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=593 alu_op=3 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=594 alu_op=3 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=595 alu_op=3 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=596 alu_op=3 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=460 total=4960",
+alu,rtl/alu.sv,4e9bc9b2f2,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0101,killed,T1,tests+properties,6,943,False,False,,"MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000006 zero=0
+MISMATCH vec=14 alu_op=4 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=15 alu_op=5 a=00000005 b=00000003 | got result=00000006 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=00000006 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=785 alu_op=4 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=786 alu_op=4 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=787 alu_op=4 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=788 alu_op=4 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=789 alu_op=4 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=790 alu_op=4 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=791 alu_op=4 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=792 alu_op=4 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=943 total=4960",
+alu,rtl/alu.sv,225be5814e,const_off_by_one,off_by_one,21,4'b0100 -> 4'b0011,killed,T1,tests+properties,3,477,False,False,,"MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000006 zero=0
+MISMATCH vec=14 alu_op=4 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=785 alu_op=4 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=786 alu_op=4 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=787 alu_op=4 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=0000001f zero=0
+MISMATCH vec=788 alu_op=4 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000020 zero=0
+MISMATCH vec=789 alu_op=4 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000021 zero=0
+MISMATCH vec=790 alu_op=4 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=7fffffff zero=0
+MISMATCH vec=791 alu_op=4 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=792 alu_op=4 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+RTLGYM_RESULT errors=477 total=4960",
+alu,rtl/alu.sv,9deb390224,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0110,killed,T1,tests+properties,3,466,False,False,,"MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=20 alu_op=6 a=f0f0f0f0 b=00000004 | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=981 alu_op=5 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=982 alu_op=5 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=983 alu_op=5 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=984 alu_op=5 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=985 alu_op=5 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=986 alu_op=5 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=991 alu_op=5 a=00000000 b=55555555 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=992 alu_op=5 a=00000000 b=0000ffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=466 total=4960",
+alu,rtl/alu.sv,cd3c043eea,const_off_by_one,off_by_one,22,4'b0101 -> 4'b0100,killed,T1,tests+properties,2,231,False,False,,"MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=981 alu_op=5 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=982 alu_op=5 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=983 alu_op=5 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=984 alu_op=5 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=985 alu_op=5 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=986 alu_op=5 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=991 alu_op=5 a=00000000 b=55555555 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=992 alu_op=5 a=00000000 b=0000ffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=231 total=4960",
+alu,rtl/alu.sv,2e23326f0d,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0111,killed,T1,tests+properties,4,709,False,False,,"MISMATCH vec=19 alu_op=6 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f00 zero=0
+RTLGYM_RESULT errors=4 total=30","MISMATCH vec=1177 alu_op=6 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1178 alu_op=6 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1179 alu_op=6 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1180 alu_op=6 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1181 alu_op=6 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1182 alu_op=6 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1183 alu_op=6 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1184 alu_op=6 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=709 total=4960",
+alu,rtl/alu.sv,4cac5926de,const_off_by_one,off_by_one,23,4'b0110 -> 4'b0101,killed,T1,tests+properties,1,236,False,False,,"MISMATCH vec=19 alu_op=6 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1177 alu_op=6 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1178 alu_op=6 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1179 alu_op=6 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1180 alu_op=6 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1181 alu_op=6 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1182 alu_op=6 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1183 alu_op=6 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1184 alu_op=6 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=236 total=4960",
+alu,rtl/alu.sv,89bdd847fa,const_off_by_one,off_by_one,24,4'b0111 -> 4'b1000,killed,T1,tests+properties,6,873,False,False,,"MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f00 zero=0
+MISMATCH vec=24 alu_op=8 a=00000005 b=00000003 | got result=00000028 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=25 alu_op=8 a=00000003 b=00000005 | got result=00000060 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=0f0f0f00 zero=0 | exp result=0f0f0f0f zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=1386 alu_op=7 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1387 alu_op=7 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1388 alu_op=7 a=00000001 b=00000002 | got result=00000000 zero=1 | exp result=00000004 zero=0
+MISMATCH vec=1389 alu_op=7 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1390 alu_op=7 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1391 alu_op=7 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1392 alu_op=7 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1393 alu_op=7 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=873 total=4960",
+alu,rtl/alu.sv,874140e8e0,const_off_by_one,off_by_one,24,4'b0111 -> 4'b0110,killed,T1,tests+properties,3,445,False,False,,"MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f00 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1386 alu_op=7 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1387 alu_op=7 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1388 alu_op=7 a=00000001 b=00000002 | got result=00000000 zero=1 | exp result=00000004 zero=0
+MISMATCH vec=1389 alu_op=7 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1390 alu_op=7 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1391 alu_op=7 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1392 alu_op=7 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1393 alu_op=7 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=445 total=4960",
+alu,rtl/alu.sv,3de69bcdbb,const_off_by_one,off_by_one,25,4'b1000 -> 4'b1001,killed,T1,tests+properties,2,655,False,False,,"MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f0f zero=0
+MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=1582 alu_op=8 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1586 alu_op=8 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1589 alu_op=8 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1596 alu_op=8 a=00000002 b=00000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1597 alu_op=8 a=00000002 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1600 alu_op=8 a=00000002 b=00000020 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1601 alu_op=8 a=00000002 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1603 alu_op=8 a=00000002 b=80000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+RTLGYM_RESULT errors=655 total=4960",
+alu,rtl/alu.sv,8989ed811c,const_off_by_one,off_by_one,25,4'b1000 -> 4'b0111,killed,T1,tests+properties,1,430,False,False,,"MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f0f zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1582 alu_op=8 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1586 alu_op=8 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1589 alu_op=8 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1596 alu_op=8 a=00000002 b=00000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1597 alu_op=8 a=00000002 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1600 alu_op=8 a=00000002 b=00000020 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1601 alu_op=8 a=00000002 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1603 alu_op=8 a=00000002 b=80000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+RTLGYM_RESULT errors=430 total=4960",
+alu,rtl/alu.sv,cec863d222,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1010,killed,T1,tests+properties,1,448,False,False,,"MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1778 alu_op=9 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1782 alu_op=9 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1785 alu_op=9 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1792 alu_op=9 a=00000002 b=00000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1793 alu_op=9 a=00000002 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1796 alu_op=9 a=00000002 b=00000020 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1797 alu_op=9 a=00000002 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1799 alu_op=9 a=00000002 b=80000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+RTLGYM_RESULT errors=448 total=4960",
+alu,rtl/alu.sv,c0eb0b564f,const_off_by_one,off_by_one,26,4'b1001 -> 4'b1000,killed,T1,tests+properties,1,448,False,False,,"MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=1 total=30","MISMATCH vec=1778 alu_op=9 a=00000001 b=00000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1782 alu_op=9 a=00000001 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1785 alu_op=9 a=00000001 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1792 alu_op=9 a=00000002 b=00000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1793 alu_op=9 a=00000002 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1796 alu_op=9 a=00000002 b=00000020 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1797 alu_op=9 a=00000002 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1799 alu_op=9 a=00000002 b=80000000 | got result=00000000 zero=1 | exp result=00000002 zero=0
+RTLGYM_RESULT errors=448 total=4960",
+alu,rtl/alu.sv,74c9132b87,const_off_by_one,off_by_one,39,1'b0 -> 1'b1,killed,T1,tests+properties,3,484,False,False,,"MISMATCH vec=15 alu_op=5 a=00000005 b=00000003 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=980 alu_op=5 a=00000000 b=00000000 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+MISMATCH vec=981 alu_op=5 a=00000000 b=00000001 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=982 alu_op=5 a=00000000 b=00000002 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=983 alu_op=5 a=00000000 b=0000001f | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=984 alu_op=5 a=00000000 b=00000020 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=985 alu_op=5 a=00000000 b=00000021 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=986 alu_op=5 a=00000000 b=7fffffff | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=987 alu_op=5 a=00000000 b=80000000 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=484 total=4960",
+alu,rtl/alu.sv,30be77c3a9,const_off_by_one,off_by_one,40,1'b0 -> 1'b1,killed,T1,tests+properties,3,504,False,False,,"MISMATCH vec=18 alu_op=6 a=00000005 b=00000003 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+MISMATCH vec=19 alu_op=6 a=00000003 b=00000005 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=20 alu_op=6 a=f0f0f0f0 b=00000004 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=3 total=30","MISMATCH vec=1176 alu_op=6 a=00000000 b=00000000 | got result=fffffffe zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1177 alu_op=6 a=00000000 b=00000001 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1178 alu_op=6 a=00000000 b=00000002 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1179 alu_op=6 a=00000000 b=0000001f | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1180 alu_op=6 a=00000000 b=00000020 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1181 alu_op=6 a=00000000 b=00000021 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1182 alu_op=6 a=00000000 b=7fffffff | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1183 alu_op=6 a=00000000 b=80000000 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=504 total=4960",
+alu,rtl/alu.sv,097b4aac81,case_swap,decode,34,swap bodies of 'ALU_ADD' and 'ALU_SUB',killed,T1,tests+properties,6,953,False,False,,"MISMATCH vec=0 alu_op=0 a=00000005 b=00000003 | got result=00000002 zero=0 | exp result=00000008 zero=0
+MISMATCH vec=1 alu_op=0 a=00000003 b=00000005 | got result=fffffffe zero=0 | exp result=00000008 zero=0
+MISMATCH vec=2 alu_op=0 a=f0f0f0f0 b=00000004 | got result=f0f0f0ec zero=0 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000008 zero=0 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000008 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=f0f0f0ec zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=1 alu_op=0 a=00000000 b=00000001 | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=2 alu_op=0 a=00000000 b=00000002 | got result=fffffffe zero=0 | exp result=00000002 zero=0
+MISMATCH vec=3 alu_op=0 a=00000000 b=0000001f | got result=ffffffe1 zero=0 | exp result=0000001f zero=0
+MISMATCH vec=4 alu_op=0 a=00000000 b=00000020 | got result=ffffffe0 zero=0 | exp result=00000020 zero=0
+MISMATCH vec=5 alu_op=0 a=00000000 b=00000021 | got result=ffffffdf zero=0 | exp result=00000021 zero=0
+MISMATCH vec=6 alu_op=0 a=00000000 b=7fffffff | got result=80000001 zero=0 | exp result=7fffffff zero=0
+MISMATCH vec=8 alu_op=0 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=9 alu_op=0 a=00000000 b=fffffffe | got result=00000002 zero=0 | exp result=fffffffe zero=0
+RTLGYM_RESULT errors=953 total=4960",
+alu,rtl/alu.sv,f158b343f8,case_swap,decode,35,swap bodies of 'ALU_SUB' and 'ALU_AND',killed,T1,tests+properties,6,1000,False,False,,"MISMATCH vec=3 alu_op=1 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000002 zero=0
+MISMATCH vec=4 alu_op=1 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=fffffffe zero=0
+MISMATCH vec=5 alu_op=1 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0ec zero=0
+MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000002 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=fffffffe zero=0 | exp result=00000001 zero=0
+MISMATCH vec=8 alu_op=2 a=f0f0f0f0 b=00000004 | got result=f0f0f0ec zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=197 alu_op=1 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=ffffffff zero=0
+MISMATCH vec=198 alu_op=1 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=fffffffe zero=0
+MISMATCH vec=199 alu_op=1 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=ffffffe1 zero=0
+MISMATCH vec=200 alu_op=1 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=ffffffe0 zero=0
+MISMATCH vec=201 alu_op=1 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=ffffffdf zero=0
+MISMATCH vec=202 alu_op=1 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=80000001 zero=0
+MISMATCH vec=203 alu_op=1 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=204 alu_op=1 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=1000 total=4960",
+alu,rtl/alu.sv,49f652f3f8,case_swap,decode,36,swap bodies of 'ALU_AND' and 'ALU_OR',killed,T1,tests+properties,6,920,False,False,,"MISMATCH vec=6 alu_op=2 a=00000005 b=00000003 | got result=00000007 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=7 alu_op=2 a=00000003 b=00000005 | got result=00000007 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=8 alu_op=2 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=11 alu_op=3 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=f0f0f0f4 zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=393 alu_op=2 a=00000000 b=00000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=394 alu_op=2 a=00000000 b=00000002 | got result=00000002 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=395 alu_op=2 a=00000000 b=0000001f | got result=0000001f zero=0 | exp result=00000000 zero=1
+MISMATCH vec=396 alu_op=2 a=00000000 b=00000020 | got result=00000020 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=397 alu_op=2 a=00000000 b=00000021 | got result=00000021 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=398 alu_op=2 a=00000000 b=7fffffff | got result=7fffffff zero=0 | exp result=00000000 zero=1
+MISMATCH vec=399 alu_op=2 a=00000000 b=80000000 | got result=80000000 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=400 alu_op=2 a=00000000 b=ffffffff | got result=ffffffff zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=920 total=4960",
+alu,rtl/alu.sv,46eec7053f,case_swap,decode,37,swap bodies of 'ALU_OR' and 'ALU_XOR',killed,T1,tests+properties,4,818,False,False,,"MISMATCH vec=9 alu_op=3 a=00000005 b=00000003 | got result=00000006 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=10 alu_op=3 a=00000003 b=00000005 | got result=00000006 zero=0 | exp result=00000007 zero=0
+MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000007 zero=0 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000007 zero=0 | exp result=00000006 zero=0
+RTLGYM_RESULT errors=4 total=30","MISMATCH vec=603 alu_op=3 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=605 alu_op=3 a=00000001 b=0000001f | got result=0000001e zero=0 | exp result=0000001f zero=0
+MISMATCH vec=607 alu_op=3 a=00000001 b=00000021 | got result=00000020 zero=0 | exp result=00000021 zero=0
+MISMATCH vec=608 alu_op=3 a=00000001 b=7fffffff | got result=7ffffffe zero=0 | exp result=7fffffff zero=0
+MISMATCH vec=610 alu_op=3 a=00000001 b=ffffffff | got result=fffffffe zero=0 | exp result=ffffffff zero=0
+MISMATCH vec=613 alu_op=3 a=00000001 b=55555555 | got result=55555554 zero=0 | exp result=55555555 zero=0
+MISMATCH vec=614 alu_op=3 a=00000001 b=0000ffff | got result=0000fffe zero=0 | exp result=0000ffff zero=0
+MISMATCH vec=615 alu_op=3 a=00000001 b=80000001 | got result=80000000 zero=0 | exp result=80000001 zero=0
+RTLGYM_RESULT errors=818 total=4960",
+alu,rtl/alu.sv,e6fee9379e,case_swap,decode,38,swap bodies of 'ALU_XOR' and 'ALU_SLT',killed,T1,tests+properties,6,939,False,False,,"MISMATCH vec=12 alu_op=4 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000006 zero=0
+MISMATCH vec=13 alu_op=4 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000006 zero=0
+MISMATCH vec=14 alu_op=4 a=f0f0f0f0 b=00000004 | got result=00000001 zero=0 | exp result=f0f0f0f4 zero=0
+MISMATCH vec=15 alu_op=5 a=00000005 b=00000003 | got result=00000006 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=16 alu_op=5 a=00000003 b=00000005 | got result=00000006 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=f0f0f0f4 zero=0 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=786 alu_op=4 a=00000000 b=00000002 | got result=00000001 zero=0 | exp result=00000002 zero=0
+MISMATCH vec=787 alu_op=4 a=00000000 b=0000001f | got result=00000001 zero=0 | exp result=0000001f zero=0
+MISMATCH vec=788 alu_op=4 a=00000000 b=00000020 | got result=00000001 zero=0 | exp result=00000020 zero=0
+MISMATCH vec=789 alu_op=4 a=00000000 b=00000021 | got result=00000001 zero=0 | exp result=00000021 zero=0
+MISMATCH vec=790 alu_op=4 a=00000000 b=7fffffff | got result=00000001 zero=0 | exp result=7fffffff zero=0
+MISMATCH vec=791 alu_op=4 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=792 alu_op=4 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=ffffffff zero=0
+MISMATCH vec=793 alu_op=4 a=00000000 b=fffffffe | got result=00000000 zero=1 | exp result=fffffffe zero=0
+RTLGYM_RESULT errors=939 total=4960",
+alu,rtl/alu.sv,36df118933,case_swap,decode,39,swap bodies of 'ALU_SLT' and 'ALU_SLTU',killed,T1,tests+properties,2,477,False,False,,"MISMATCH vec=17 alu_op=5 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=20 alu_op=6 a=f0f0f0f0 b=00000004 | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=987 alu_op=5 a=00000000 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=988 alu_op=5 a=00000000 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=989 alu_op=5 a=00000000 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=990 alu_op=5 a=00000000 b=aaaaaaaa | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=993 alu_op=5 a=00000000 b=80000001 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1001 alu_op=5 a=00000001 b=80000000 | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1002 alu_op=5 a=00000001 b=ffffffff | got result=00000001 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=1003 alu_op=5 a=00000001 b=fffffffe | got result=00000001 zero=0 | exp result=00000000 zero=1
+RTLGYM_RESULT errors=477 total=4960",
+alu,rtl/alu.sv,96b8565146,case_swap,decode,40,swap bodies of 'ALU_SLTU' and 'ALU_SLL',killed,T1,tests+properties,6,954,False,False,,"MISMATCH vec=18 alu_op=6 a=00000005 b=00000003 | got result=00000028 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=19 alu_op=6 a=00000003 b=00000005 | got result=00000060 zero=0 | exp result=00000001 zero=0
+MISMATCH vec=20 alu_op=6 a=f0f0f0f0 b=00000004 | got result=0f0f0f00 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000001 zero=0 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=00000000 zero=1 | exp result=0f0f0f00 zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=1177 alu_op=6 a=00000000 b=00000001 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1178 alu_op=6 a=00000000 b=00000002 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1179 alu_op=6 a=00000000 b=0000001f | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1180 alu_op=6 a=00000000 b=00000020 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1181 alu_op=6 a=00000000 b=00000021 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1182 alu_op=6 a=00000000 b=7fffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1183 alu_op=6 a=00000000 b=80000000 | got result=00000000 zero=1 | exp result=00000001 zero=0
+MISMATCH vec=1184 alu_op=6 a=00000000 b=ffffffff | got result=00000000 zero=1 | exp result=00000001 zero=0
+RTLGYM_RESULT errors=954 total=4960",
+alu,rtl/alu.sv,c6826e3b50,case_swap,decode,41,swap bodies of 'ALU_SLL' and 'ALU_SRL',killed,T1,tests+properties,6,848,False,False,,"MISMATCH vec=21 alu_op=7 a=00000005 b=00000003 | got result=00000000 zero=1 | exp result=00000028 zero=0
+MISMATCH vec=22 alu_op=7 a=00000003 b=00000005 | got result=00000000 zero=1 | exp result=00000060 zero=0
+MISMATCH vec=23 alu_op=7 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=0f0f0f00 zero=0
+MISMATCH vec=24 alu_op=8 a=00000005 b=00000003 | got result=00000028 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=25 alu_op=8 a=00000003 b=00000005 | got result=00000060 zero=0 | exp result=00000000 zero=1
+MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=0f0f0f00 zero=0 | exp result=0f0f0f0f zero=0
+RTLGYM_RESULT errors=6 total=30","MISMATCH vec=1387 alu_op=7 a=00000001 b=00000001 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1388 alu_op=7 a=00000001 b=00000002 | got result=00000000 zero=1 | exp result=00000004 zero=0
+MISMATCH vec=1389 alu_op=7 a=00000001 b=0000001f | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1391 alu_op=7 a=00000001 b=00000021 | got result=00000000 zero=1 | exp result=00000002 zero=0
+MISMATCH vec=1392 alu_op=7 a=00000001 b=7fffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1394 alu_op=7 a=00000001 b=ffffffff | got result=00000000 zero=1 | exp result=80000000 zero=0
+MISMATCH vec=1395 alu_op=7 a=00000001 b=fffffffe | got result=00000000 zero=1 | exp result=40000000 zero=0
+MISMATCH vec=1396 alu_op=7 a=00000001 b=aaaaaaaa | got result=00000000 zero=1 | exp result=00000400 zero=0
+RTLGYM_RESULT errors=848 total=4960",
+alu,rtl/alu.sv,2a6a76fc0b,case_swap,decode,42,swap bodies of 'ALU_SRL' and 'ALU_SRA',killed,T1,tests+properties,2,431,False,False,,"MISMATCH vec=26 alu_op=8 a=f0f0f0f0 b=00000004 | got result=ff0f0f0f zero=0 | exp result=0f0f0f0f zero=0
+MISMATCH vec=29 alu_op=9 a=f0f0f0f0 b=00000004 | got result=0f0f0f0f zero=0 | exp result=ff0f0f0f zero=0
+RTLGYM_RESULT errors=2 total=30","MISMATCH vec=1667 alu_op=8 a=80000000 b=00000001 | got result=c0000000 zero=0 | exp result=40000000 zero=0
+MISMATCH vec=1668 alu_op=8 a=80000000 b=00000002 | got result=e0000000 zero=0 | exp result=20000000 zero=0
+MISMATCH vec=1669 alu_op=8 a=80000000 b=0000001f | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1671 alu_op=8 a=80000000 b=00000021 | got result=c0000000 zero=0 | exp result=40000000 zero=0
+MISMATCH vec=1672 alu_op=8 a=80000000 b=7fffffff | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1674 alu_op=8 a=80000000 b=ffffffff | got result=ffffffff zero=0 | exp result=00000001 zero=0
+MISMATCH vec=1675 alu_op=8 a=80000000 b=fffffffe | got result=fffffffe zero=0 | exp result=00000002 zero=0
+MISMATCH vec=1676 alu_op=8 a=80000000 b=aaaaaaaa | got result=ffe00000 zero=0 | exp result=00200000 zero=0
+RTLGYM_RESULT errors=431 total=4960",

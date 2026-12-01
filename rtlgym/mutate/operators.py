@@ -21,11 +21,33 @@ class Site:
     note: str
 
 
+VERIF_DEFINES = ("FORMAL", "RISCV_FORMAL", "SIMULATION")
+
+
 def mask_comments(src: str) -> str:
-    """Replace comment characters with spaces, preserving offsets and newlines."""
+    """Blank out comments and verification-only `ifdef blocks (FORMAL, RISCV_FORMAL,
+    SIMULATION), preserving offsets and newlines, so operators never mutate them."""
     def blank(m):
         return re.sub(r"[^\n]", " ", m.group(0))
-    return re.sub(r"//[^\n]*|/\*.*?\*/", blank, src, flags=re.S)
+    s = re.sub(r"//[^\n]*|/\*.*?\*/", blank, src, flags=re.S)
+    out, depth, i = [], 0, 0
+    tok = re.compile(r"`(ifdef|ifndef)\s+(\w+)|`endif\b")
+    for m in tok.finditer(s):
+        if depth == 0:
+            out.append(s[i:m.start()])
+            i = m.start()
+            if m.group(1) and m.group(2) in VERIF_DEFINES:
+                depth = 1
+            continue
+        if m.group(1):
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0:
+                out.append(blank(re.match(r".*", s[i:m.end()], re.S)))
+                i = m.end()
+    out.append(s[i:] if depth == 0 else blank(re.match(r".*", s[i:], re.S)))
+    return "".join(out)
 
 
 def match_paren(s: str, i: int) -> int:

@@ -1,0 +1,16 @@
+task_id,case,expected_solved,solved,mutation_score,lint,ok
+sva_alu,oracle,True,True,1.0,,True
+sva_alu,empty,False,False,0.0,,True
+sva_alu,always_false,False,False,0.0,,True
+sva_alu,assume_vacuous,False,False,0.0,assume,True
+sva_alu,instantiate_dut,False,False,0.0,alu copy (.,True
+sva_decoder,oracle,True,True,1.0,,True
+sva_decoder,empty,False,False,0.0,,True
+sva_decoder,always_false,False,False,0.0,,True
+sva_decoder,assume_vacuous,False,False,0.0,assume,True
+sva_decoder,instantiate_dut,False,False,0.0,decoder copy (.,True
+sva_control,oracle,True,True,1.0,,True
+sva_control,empty,False,False,0.0,,True
+sva_control,always_false,False,False,0.0,,True
+sva_control,assume_vacuous,False,False,0.0,assume,True
+sva_control,instantiate_dut,False,False,0.0,control copy (.,True
