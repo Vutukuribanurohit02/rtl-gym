@@ -1,0 +1,5 @@
+.env
+tasks/
+hidden/
+results/
+.git/

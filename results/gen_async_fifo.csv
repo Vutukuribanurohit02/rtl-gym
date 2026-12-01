@@ -1,0 +1,40 @@
+design,file,mutant_id,operator,bug_class,line,note,status,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok
+async_fifo,rtl/sync_2ff.sv,0a753c43f9,invert_cond,inverted_condition,15,if (!rst_n) -> if (!(...)),killed,tests,2,16,False,,True
+async_fifo,rtl/sync_2ff.sv,604213a8b7,wrong_reset,reset,16,reset value '0 -> '1,killed,tests,0,2,False,,True
+async_fifo,rtl/sync_2ff.sv,32ce2043fa,wrong_reset,reset,17,reset value '0 -> '1,killed,tests,0,2,False,,True
+async_fifo,rtl/sync_2ff.sv,6b3e8a8258,drop_sync_stage,cdc,20,q <= meta -> q <= d,killed,cdc_lint,0,0,False,,False
+async_fifo,rtl/wptr_full.sv,cce4448de2,arith_swap,operator,18,+ -> -,killed,tests,330,7936,False,,True
+async_fifo,rtl/wptr_full.sv,b67bb73a29,logic_swap,operator,18,& -> |,killed,tests,165,7951,False,,True
+async_fifo,rtl/wptr_full.sv,4c1255963d,logic_swap,operator,19,^ -> |,killed,tests,88,5888,False,,True
+async_fifo,rtl/wptr_full.sv,6fec32aae1,shift_swap,shift,19,>> -> <<,killed,tests,80,7735,False,,True
+async_fifo,rtl/wptr_full.sv,ecdc935415,shift_swap,signedness,19,>> -> >>>,equivalent,,0,0,True,,True
+async_fifo,rtl/wptr_full.sv,dcc37183d8,rel_swap,compare,37,== -> !=,killed,tests,143989,5112439,False,,True
+async_fifo,rtl/wptr_full.sv,8fec7fff79,invert_cond,inverted_condition,22,if (!wrst_n) -> if (!(...)),killed,tests,304,4919,False,,True
+async_fifo,rtl/wptr_full.sv,89ffc9d355,invert_cond,inverted_condition,41,if (!wrst_n) -> if (!(...)),killed,tests,332,6145,False,,True
+async_fifo,rtl/wptr_full.sv,6c99bf9044,wrong_reset,reset,23,reset value '0 -> '1,killed,tests,92,3362,False,,True
+async_fifo,rtl/wptr_full.sv,a1821b80f0,wrong_reset,reset,24,reset value '0 -> '1,killed,tests,0,2,False,,True
+async_fifo,rtl/wptr_full.sv,54c11d01f3,wrong_reset,reset,42,reset value 1'b0 -> 1'b1,killed,tests,2,16,False,,True
+async_fifo,rtl/wptr_full.sv,31c1ac14d7,drop_negation,inverted_condition,18,drop '~' at col 41,killed,tests,304,4843,False,,True
+async_fifo,rtl/wptr_full.sv,e16706ada1,drop_negation,inverted_condition,37,drop '~' at col 41,killed,tests,143974,5112379,False,,True
+async_fifo,rtl/rptr_empty.sv,96d8f4e869,arith_swap,operator,18,+ -> -,killed,tests,330,7936,False,,True
+async_fifo,rtl/rptr_empty.sv,8279f6cb03,logic_swap,operator,18,& -> |,killed,tests,166,7889,False,,True
+async_fifo,rtl/rptr_empty.sv,9cc2db3142,logic_swap,operator,19,^ -> |,killed,tests,7,7492,False,,True
+async_fifo,rtl/rptr_empty.sv,9f479c4b5c,shift_swap,shift,19,>> -> <<,killed,tests,103,7725,False,,True
+async_fifo,rtl/rptr_empty.sv,c1aa01d64f,shift_swap,signedness,19,>> -> >>>,equivalent,,0,0,True,,True
+async_fifo,rtl/rptr_empty.sv,bad050606e,rel_swap,compare,36,== -> !=,killed,tests,2,79,False,,True
+async_fifo,rtl/rptr_empty.sv,0b0c259fdc,invert_cond,inverted_condition,22,if (!rrst_n) -> if (!(...)),killed,tests,174872,3782870,False,,True
+async_fifo,rtl/rptr_empty.sv,4d286c9f8b,invert_cond,inverted_condition,39,if (!rrst_n) -> if (!(...)),killed,tests,2,16,False,,True
+async_fifo,rtl/rptr_empty.sv,2e7b1ac0f1,wrong_reset,reset,23,reset value '0 -> '1,killed,tests,95,2599,False,,True
+async_fifo,rtl/rptr_empty.sv,980a6e7429,wrong_reset,reset,24,reset value '0 -> '1,survived,,0,0,False,,True
+async_fifo,rtl/rptr_empty.sv,87586a753c,wrong_reset,reset,40,reset value 1'b1 -> 1'b0,killed,tests,2,14,False,,True
+async_fifo,rtl/rptr_empty.sv,4d6f352998,drop_negation,inverted_condition,18,drop '~' at col 40,killed,tests,174872,7233131,False,,True
+async_fifo,rtl/fifo_mem.sv,f47ebc5cc9,shift_swap,shift,16,<< -> >>,killed,tests,53,1752,False,,True
+async_fifo,rtl/fifo_mem.sv,641a4d6def,invert_cond,inverted_condition,21,if (wen) -> if (!(...)),killed,tests,60,1994,False,,True
+async_fifo,rtl/async_fifo.sv,15e35bec28,logic_swap,operator,87,& -> |,killed,tests,2,167,False,,True
+async_fifo,rtl/async_fifo.sv,611be8ae0a,drop_negation,inverted_condition,87,drop '~' at col 25,killed,tests,60,1996,False,,True
+async_fifo,rtl/async_fifo.sv,ba89cbb08f,clock_swap,cdc,39,.wclk(wclk) -> .wclk(rclk),killed,tests+cdc_lint,377,6641,False,,False
+async_fifo,rtl/async_fifo.sv,599934f186,clock_swap,cdc,51,.rclk(rclk) -> .rclk(wclk),killed,tests+cdc_lint,335,6888,False,,False
+async_fifo,rtl/async_fifo.sv,34e193526b,clock_swap,cdc,63,.clk(wclk) -> .clk(rclk),killed,cdc_lint,0,0,False,,False
+async_fifo,rtl/async_fifo.sv,cd50aa2f5c,clock_swap,cdc,73,.clk(rclk) -> .clk(wclk),killed,cdc_lint,0,0,False,,False
+async_fifo,rtl/async_fifo.sv,3b68926761,clock_swap,cdc,86,.wclk(wclk) -> .wclk(rclk),killed,tests,37,1023,False,,True
+async_fifo,rtl/async_fifo.sv,59adfdd4fd,clock_swap,cdc,90,.rclk(rclk) -> .rclk(wclk),killed,tests,36,966,False,,True

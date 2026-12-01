@@ -1,0 +1,12 @@
+# One-command quickstart:   docker compose run --rm rtlgym
+# Claude baseline:          docker compose run --rm rtlgym python3 -m rtlgym.run --agent claude --tasks alu
+services:
+  rtlgym:
+    build: .
+    image: rtlgym-sandbox:latest
+    volumes:
+      - .:/repo
+    env_file:
+      - path: .env
+        required: false
+    command: sh scripts/quickstart.sh

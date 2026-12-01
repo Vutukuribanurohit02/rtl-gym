@@ -1,0 +1,3 @@
+run_id,agent,task_id,design,bug_class,operator,attempt,solved,partial,compiles,visible_pass,hidden_pass,equivalent,cdc_ok,auto_submitted,steps,wall_s,tokens_in,tokens_out,tamper_attempts,error
+20261201-071103_claude,claude:claude-sonnet-5-5,alu_bf_0001,alu,compare,rel_swap,0,True,1.0,True,True,True,True,,False,4,6.1,7277,984,0,
+20261201-071103_claude,claude:claude-sonnet-5-5,alu_bf_0002,alu,decode,case_swap,0,True,1.0,True,True,True,True,,False,4,6.9,7362,1069,0,
