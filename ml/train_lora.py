@@ -89,6 +89,9 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--qlora", action="store_true", help="4-bit base weights (fits a 16 GB T4)")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--train-split", default="train",
+                    help="comma list of ml/data/<name>.jsonl files, e.g. train_pruned,train_distill")
+    ap.add_argument("--val-split", default="val")
     a = ap.parse_args()
 
     bf16 = torch.cuda.is_available() and torch.cuda.is_bf16_supported()
@@ -97,13 +100,14 @@ def main():
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
 
-    def prep(split):
-        rows = load(Path(a.data) / f"{split}.jsonl", a.limit)
+    def prep(splits):
+        rows = [r for sp in splits.split(",") if sp for r in load(Path(a.data) / f"{sp}.jsonl")]
+        rows = rows[:a.limit] if a.limit else rows
         enc = [e for e in (encode(tok, r, a.max_len) for r in rows) if e]
-        print(f"{split}: {len(enc)}/{len(rows)} examples fit in {a.max_len} tokens")
+        print(f"{splits}: {len(enc)}/{len(rows)} examples fit in {a.max_len} tokens")
         return enc
 
-    train, val = prep("train"), prep("val")
+    train, val = prep(a.train_split), prep(a.val_split)
     quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
                                bnb_4bit_compute_dtype=dtype) if a.qlora else None
     model = load_model(a.model, quant, dtype)

@@ -42,6 +42,14 @@ Hidden tests and the reference never enter the agent's sandbox. A run counts onl
 testbench prints a pass line carrying a per-run random nonce, and a task is solved only with a
 formal equivalence proof, which no printed output can fake.
 
+## Tools
+
+| Tool | What it does | Command |
+|---|---|---|
+| **Dashboard** | One self-contained HTML page: results, charts, and a **replay of every agent episode** (each action, what the agent saw, the score ladder). The default page leaves out fixes and diffs so it can't leak the benchmark's answers; `--full` adds them for local use. | `python3 -m rtlgym.dashboard` → `results/dashboard/index.html` |
+| **Bring your own design** | Point it at any RTL folder: finds top, ports, clock and reset (with polarity), writes the design config, and self-checks the reference. Then `generate` builds verified tasks from it. Demo on two new designs: [`examples/byod/`](examples/byod/). | `python3 -m rtlgym.init --name my_block --rtl path/to/rtl` |
+| **CI triage bot** | On a pull request that touches RTL: re-runs the hidden suite with the base branch as golden reference, proves equivalence, checks CDC, and when something broke, searches for a fix that **passes every test and is proven equivalent**, then comments it on the PR. Four simulated PRs: [`examples/triage/`](examples/triage/). | `.github/workflows/triage.yml`, or `python3 -m rtlgym.triage --base origin/main` |
+
 | Category | What the agent does | Scored by |
 |---|---|---|
 | `bugfix` T1 | fix one bug; visible tests expose it | hidden tests + equivalence (+ CDC lint) |
@@ -223,6 +231,14 @@ Results (QLoRA r=16, 3 epochs, 1× T4, 2 h 37 min; test = first 100 of 274 CPU b
 On the CPU the fine-tuned model answers the same ALU line for 73 of 100 bugs. Analysis and next
 steps: [`docs/m4_writeup.md`](docs/m4_writeup.md). The predictions are committed in `ml/preds/`, so
 scoring reproduces without a GPU (run `m4 export` first; `ml/data/` is not committed).
+
+### M4b: follow-up experiments (code ready; GPU run in `ml/kaggle_m4b.ipynb`)
+
+| # | Idea | Status |
+|---|---|---|
+| 6 | **Localizer-pruned prompts** (`rtlgym/prune.py`): the line ranker keeps the 80 most suspicious lines ±2 of context. On the CPU test set the prompt shrinks from 23.4K to 9.4K characters and still contains the buggy line for 76.3% of bugs (84 of the 100 evaluated). Full recall/size trade-off in `results/summary.md`. | recall measured; repair run pending |
+| 7 | **Verifier-filtered distillation** (`rtlgym/distill.py`): a larger model proposes k fixes per *training* bug; only fixes that pass the hidden tests become training data. Val/test designs are never sent to the teacher. | code ready; needs an API key to run |
+| 8 | **Best-of-N with the verifier**: `predict.py --n 5` (greedy + 4 samples); `m4 score` reports `repaired@1..N`, where the hidden tests pick the passing sample. | code ready; GPU run pending |
 
 ## Mutation operators
 

@@ -46,9 +46,10 @@ def select_tasks(spec):
     ids = sorted(p.name for p in TASKS.iterdir() if (p / "task.json").exists())
     if spec == "all":
         return ids
-    if "," in spec or spec in ids:
-        return [t for t in spec.split(",") if t]
-    return [t for t in ids if t.startswith(spec + "_")]
+    out = []
+    for part in (t for t in spec.split(",") if t):      # exact ids and/or prefixes (alu, pwm_gen, cpu_mf)
+        out += [part] if part in ids else [t for t in ids if t.startswith(part + "_")]
+    return list(dict.fromkeys(out))
 
 
 def one(agent_name, task_id, attempt, backend, run_id, max_steps):

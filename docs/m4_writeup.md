@@ -147,6 +147,11 @@ and context handling, not the task being impossible.
 
 ## 6. Next steps
 
+Items 1–3 are implemented (`rtlgym/prune.py`, `rtlgym/distill.py`, best-of-N in `ml/predict.py` and
+`rtlgym.m4 score`) and run in `ml/kaggle_m4b.ipynb`. Measured so far, without a GPU: at 80 lines ±2
+of context, pruned CPU prompts average 9.4K characters (from 23.4K) and keep the buggy line for 76.3%
+of the 274 CPU bugs (84 of the first 100), which bounds what the pruned run can repair.
+
 1. **Shrink the CPU prompt with the localizer**: send only the top-k suspicious regions (RTL-Gym's
    bug-localization ranker or a larger model) instead of all 7 files. This targets cause 1 directly.
 2. **Verifier-filtered distillation**: sample several fixes per training bug from a larger model, keep

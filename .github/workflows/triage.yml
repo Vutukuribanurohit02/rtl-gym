@@ -1,0 +1,44 @@
+# RTL-Gym triage bot: on every pull request that touches a design's RTL, re-run the design's hidden
+# suite with the base branch as the golden reference, prove equivalence, and, if the change broke
+# something, search for a fix that passes every test and is proven equivalent. The result is posted
+# as a PR comment. Behavior changes made on purpose: add the label `rtl-behavior-change` to skip.
+name: rtl-triage
+on:
+  pull_request:
+    paths: ["designs/**"]
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  triage:
+    if: ${{ !contains(github.event.pull_request.labels.*.name, 'rtl-behavior-change') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: pip install -e .
+      - name: Triage changed designs
+        id: triage
+        run: |
+          set +e
+          python3 -m rtlgym.triage --base origin/${{ github.base_ref }} --comment comment.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}     # optional: adds an LLM fix proposal
+          RTLGYM_TRIAGE_MODEL: ${{ secrets.ANTHROPIC_API_KEY && 'claude-haiku-5-5' || '' }}
+      - name: Post or update the PR comment
+        if: ${{ hashFiles('comment.md') != '' && github.event.pull_request.head.repo.full_name == github.repository }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh pr comment ${{ github.event.pull_request.number }} --body-file comment.md --edit-last \
+            || gh pr comment ${{ github.event.pull_request.number }} --body-file comment.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: triage, path: "results/triage/" }
+      - name: Fail on regression
+        if: ${{ steps.triage.outputs.code != '0' }}
+        run: exit 1

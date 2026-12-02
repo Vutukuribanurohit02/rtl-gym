@@ -1,0 +1,122 @@
+design,file,mutant_id,operator,bug_class,line,note,status,tier,caught_by,visible_errors,hidden_errors,equivalent,properties_hold,cdc_ok,visible_log,hidden_log,cdc_violations
+prio_enc,rtl/prio_enc.sv,dd9655422d,rel_swap,compare,12,< -> <=,equivalent,,,0,0,True,,,,,
+prio_enc,rtl/prio_enc.sv,643eb1737d,rel_swap,compare,12,< -> >,killed,T1,tests,214,8158,,,,"MISMATCH cyc=1 idx got=0 exp=7
+MISMATCH cyc=1 valid got=0 exp=1
+MISMATCH cyc=2 idx got=0 exp=7
+MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=3 idx got=0 exp=6
+MISMATCH cyc=3 valid got=0 exp=1
+MISMATCH cyc=4 idx got=0 exp=6
+MISMATCH cyc=4 valid got=0 exp=1
+RTLGYM_RESULT errors=214 total=200","MISMATCH cyc=2 idx got=0 exp=7
+MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=5 idx got=0 exp=6
+MISMATCH cyc=5 valid got=0 exp=1
+MISMATCH cyc=6 idx got=0 exp=6
+MISMATCH cyc=6 valid got=0 exp=1
+MISMATCH cyc=10 idx got=0 exp=7
+MISMATCH cyc=10 valid got=0 exp=1
+RTLGYM_RESULT errors=2063 total=2000",
+prio_enc,rtl/prio_enc.sv,ee0541cb6e,slice_off_by_one,off_by_one,14,[2:0] -> [1:0],killed,T1,tests,95,3831,,,,"MISMATCH cyc=1 idx got=3 exp=7
+MISMATCH cyc=2 idx got=3 exp=7
+MISMATCH cyc=3 idx got=2 exp=6
+MISMATCH cyc=4 idx got=2 exp=6
+MISMATCH cyc=8 idx got=3 exp=7
+MISMATCH cyc=12 idx got=3 exp=7
+MISMATCH cyc=13 idx got=2 exp=6
+MISMATCH cyc=15 idx got=3 exp=7
+RTLGYM_RESULT errors=95 total=200","MISMATCH cyc=2 idx got=3 exp=7
+MISMATCH cyc=5 idx got=2 exp=6
+MISMATCH cyc=6 idx got=2 exp=6
+MISMATCH cyc=10 idx got=3 exp=7
+MISMATCH cyc=13 idx got=1 exp=5
+MISMATCH cyc=14 idx got=2 exp=6
+MISMATCH cyc=15 idx got=2 exp=6
+MISMATCH cyc=16 idx got=2 exp=6
+RTLGYM_RESULT errors=962 total=2000",
+prio_enc,rtl/prio_enc.sv,1f87ec8424,slice_off_by_one,off_by_one,14,[2:0] -> [3:0],equivalent,,,0,0,True,,,,,
+prio_enc,rtl/prio_enc.sv,c55b1696ad,const_off_by_one,off_by_one,9,3'd0 -> 3'd1,killed,T1,tests,93,3914,,,,"MISMATCH cyc=0 idx got=1 exp=0
+MISMATCH cyc=5 idx got=1 exp=0
+MISMATCH cyc=6 idx got=1 exp=0
+MISMATCH cyc=7 idx got=1 exp=0
+MISMATCH cyc=9 idx got=1 exp=0
+MISMATCH cyc=10 idx got=1 exp=0
+MISMATCH cyc=11 idx got=1 exp=0
+MISMATCH cyc=17 idx got=1 exp=0
+RTLGYM_RESULT errors=93 total=200","MISMATCH cyc=0 idx got=1 exp=0
+MISMATCH cyc=1 idx got=1 exp=0
+MISMATCH cyc=3 idx got=1 exp=0
+MISMATCH cyc=4 idx got=1 exp=0
+MISMATCH cyc=7 idx got=1 exp=0
+MISMATCH cyc=8 idx got=1 exp=0
+MISMATCH cyc=9 idx got=1 exp=0
+MISMATCH cyc=11 idx got=1 exp=0
+RTLGYM_RESULT errors=967 total=2000",
+prio_enc,rtl/prio_enc.sv,f8f2658b61,const_off_by_one,off_by_one,10,1'b0 -> 1'b1,killed,T1,tests,93,3914,,,,"MISMATCH cyc=0 valid got=1 exp=0
+MISMATCH cyc=5 valid got=1 exp=0
+MISMATCH cyc=6 valid got=1 exp=0
+MISMATCH cyc=7 valid got=1 exp=0
+MISMATCH cyc=9 valid got=1 exp=0
+MISMATCH cyc=10 valid got=1 exp=0
+MISMATCH cyc=11 valid got=1 exp=0
+MISMATCH cyc=17 valid got=1 exp=0
+RTLGYM_RESULT errors=93 total=200","MISMATCH cyc=0 valid got=1 exp=0
+MISMATCH cyc=1 valid got=1 exp=0
+MISMATCH cyc=3 valid got=1 exp=0
+MISMATCH cyc=4 valid got=1 exp=0
+MISMATCH cyc=7 valid got=1 exp=0
+MISMATCH cyc=8 valid got=1 exp=0
+MISMATCH cyc=9 valid got=1 exp=0
+MISMATCH cyc=11 valid got=1 exp=0
+RTLGYM_RESULT errors=967 total=2000",
+prio_enc,rtl/prio_enc.sv,c23c422f46,const_off_by_one,off_by_one,15,1'b1 -> 1'b0,killed,T1,tests,107,4086,,,,"MISMATCH cyc=1 valid got=0 exp=1
+MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=3 valid got=0 exp=1
+MISMATCH cyc=4 valid got=0 exp=1
+MISMATCH cyc=8 valid got=0 exp=1
+MISMATCH cyc=12 valid got=0 exp=1
+MISMATCH cyc=13 valid got=0 exp=1
+MISMATCH cyc=14 valid got=0 exp=1
+RTLGYM_RESULT errors=107 total=200","MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=5 valid got=0 exp=1
+MISMATCH cyc=6 valid got=0 exp=1
+MISMATCH cyc=10 valid got=0 exp=1
+MISMATCH cyc=13 valid got=0 exp=1
+MISMATCH cyc=14 valid got=0 exp=1
+MISMATCH cyc=15 valid got=0 exp=1
+MISMATCH cyc=16 valid got=0 exp=1
+RTLGYM_RESULT errors=1033 total=2000",
+prio_enc,rtl/prio_enc.sv,db7c4d8df0,invert_cond,inverted_condition,11,if (en) -> if (!(...)),killed,T1,tests,400,15884,,,,"MISMATCH cyc=0 idx got=7 exp=0
+MISMATCH cyc=0 valid got=1 exp=0
+MISMATCH cyc=1 idx got=0 exp=7
+MISMATCH cyc=1 valid got=0 exp=1
+MISMATCH cyc=2 idx got=0 exp=7
+MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=3 idx got=0 exp=6
+MISMATCH cyc=3 valid got=0 exp=1
+RTLGYM_RESULT errors=400 total=200","MISMATCH cyc=1 idx got=7 exp=0
+MISMATCH cyc=1 valid got=1 exp=0
+MISMATCH cyc=2 idx got=0 exp=7
+MISMATCH cyc=2 valid got=0 exp=1
+MISMATCH cyc=3 idx got=5 exp=0
+MISMATCH cyc=3 valid got=1 exp=0
+MISMATCH cyc=4 idx got=6 exp=0
+MISMATCH cyc=4 valid got=1 exp=0
+RTLGYM_RESULT errors=3975 total=2000",
+prio_enc,rtl/prio_enc.sv,da5f4e4e3b,invert_cond,inverted_condition,13,if (req[i]) -> if (!(...)),killed,T1,tests,107,4145,,,,"MISMATCH cyc=1 idx got=6 exp=7
+MISMATCH cyc=2 idx got=6 exp=7
+MISMATCH cyc=3 idx got=7 exp=6
+MISMATCH cyc=4 idx got=7 exp=6
+MISMATCH cyc=8 idx got=5 exp=7
+MISMATCH cyc=12 idx got=5 exp=7
+MISMATCH cyc=13 idx got=7 exp=6
+MISMATCH cyc=14 idx got=7 exp=2
+RTLGYM_RESULT errors=107 total=200","MISMATCH cyc=0 idx got=7 exp=0
+MISMATCH cyc=0 valid got=1 exp=0
+MISMATCH cyc=2 idx got=1 exp=7
+MISMATCH cyc=5 idx got=7 exp=6
+MISMATCH cyc=6 idx got=7 exp=6
+MISMATCH cyc=7 idx got=7 exp=0
+MISMATCH cyc=7 valid got=1 exp=0
+MISMATCH cyc=8 idx got=7 exp=0
+RTLGYM_RESULT errors=1049 total=2000",

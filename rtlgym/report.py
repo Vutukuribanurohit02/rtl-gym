@@ -145,6 +145,23 @@ def main():
             label = r["predictions"] + (" (scorer check)" if r["predictions"].startswith("check_") else "")
             out.append(f"| {label} | {r['split']} | {r['n']} | {r['parsed']} | {r['file1']} | {r['line1']} | "
                        f"{r['exact_fix']} | {r['repaired']} |")
+    def csv_table(path, title, note=""):
+        rows = list(csv.DictReader(open(path))) if path.exists() else []
+        if not rows:
+            return []
+        return (["", f"## {title}", ""] + ([note, ""] if note else []) +
+                ["| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])] +
+                ["| " + " | ".join(str(r.get(k, "")) for k in rows[0]) + " |" for r in rows])
+    out += csv_table(RES / "m4_bestofn.csv", "M4: best-of-N with the verifier",
+                     "`repaired@k`: one of the first k samples (sample 0 = greedy) passes the hidden tests.")
+    rec = [r for r in (list(csv.DictReader(open(RES / "prune_recall.csv"))) if (RES / "prune_recall.csv").exists() else [])
+           if r["split"] == "test"]
+    if rec:
+        out += ["", "## M4: localizer-pruned prompts, gold-line recall on the CPU test set", "",
+                "| top-k lines | window | buggy line kept | prompt chars (full prompt) |", "|---|---|---|---|"]
+        out += [f"| {r['k']} | {r['window']} | {r['gold_recall']} | {r['prompt_chars']} ({r['full_prompt_chars']}) |"
+                for r in rec]
+    out += csv_table(RES / "distill_stats.csv", "M4: verifier-filtered distillation (teacher fixes kept only if they repair the bug)")
     (RES / "summary.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

@@ -6,5 +6,9 @@ hidden/
 .env
 results/runs/*.jsonl
 third_party/*.lib
-ml/data/
+ml/data/*
 ml/out/
+results/dashboard/full.html
+!ml/data/train_distill.jsonl
+ml/distill/*.jsonl
+!ml/distill/*_claude-*.jsonl

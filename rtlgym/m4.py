@@ -154,7 +154,7 @@ class Repairer:
         d, ref, work, suite = self._design(ex["design"])
         files = dict(ref)
         buggy_text = re.search(r"=== " + re.escape(ex["gold"]["file"]) + r" ===\n(.*?)(?=\n\n=== |\Z)",
-                               ex["messages"][1]["content"], re.S).group(1)
+                               ex.get("source_user") or ex["messages"][1]["content"], re.S).group(1)
         files[ex["gold"]["file"]] = "\n".join(re.sub(r"^\s*\d+\| ", "", l, count=1)
                                               for l in buggy_text.splitlines()) + "\n"
         target = pred["file"] if pred["file"] in files else next(
@@ -202,6 +202,8 @@ def score(pred_path, split="test", verify=True):
             r["repaired"] = rep.check(ex, pr) if verify else False
         rows.append(r)
     name = Path(pred_path).stem
+    if any("samples" in p for p in preds):                   # best-of-N: the verifier picks a passing sample
+        best_of_n(name, split, preds, exs, rep, verify)
     out = ROOT / "results" / f"m4_{name}.csv"
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
@@ -219,6 +221,40 @@ def score(pred_path, split="test", verify=True):
         w.writeheader()
         w.writerows(old)
     return summ
+
+
+def best_of_n(name, split, preds, exs, rep, verify=True):
+    """repaired@k for k = 1..N: at least one of the first k samples repairs the bug. Sample 0 is
+    the greedy answer, so repaired@1 equals the greedy result. Selection needs no oracle: the
+    same hidden tests a user would run pick the passing sample."""
+    n = max(len(p.get("samples", [p.get("raw", "")])) for p in preds)
+    hits = []
+    for p in preds:
+        ex = exs[p["id"]]
+        samples = p.get("samples", [p.get("raw", "")])
+        row, seen = [], {}
+        for raw in samples:
+            pr = parse(raw)
+            key = None if not pr else (pr["file"], pr["line"], norm(pr["fix"]))
+            if key not in seen:
+                seen[key] = bool(pr) and verify and rep.check(ex, pr)
+            row.append(seen[key])
+        hits.append(row + [row[-1]] * (n - len(row)))
+    res = {"predictions": name, "split": split, "n": len(preds), "samples": n}
+    for k in range(1, n + 1):
+        res[f"repaired@{k}"] = round(sum(any(h[:k]) for h in hits) / len(hits), 3)
+    res["distinct_fixes_per_bug"] = round(sum(len({str(parse(r)) for r in p.get("samples", [])}) for p in preds)
+                                          / len(preds), 2)
+    print(f"{name}: " + " ".join(f"{k}={v}" for k, v in res.items() if k.startswith("repaired")))
+    f = ROOT / "results" / "m4_bestofn.csv"
+    old = [r for r in csv.DictReader(open(f))] if f.exists() else []
+    old = [r for r in old if r["predictions"] != name] + [res]
+    keys = list(dict.fromkeys(k for r in old for k in r))
+    with open(f, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=keys)
+        w.writeheader()
+        w.writerows(old)
+    return res
 
 
 def predict_api(model, split, limit=None, client=None):
