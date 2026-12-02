@@ -142,5 +142,9 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 
 | Predictions | Split | n | parsed | file@1 | line@1 | exact fix | repaired |
 |---|---|---|---|---|---|---|---|
+| base_test | test | 100 | 1.0 | 0.26 | 0.0 | 0.0 | 0.0 |
+| base_val | val | 34 | 0.882 | 0.882 | 0.0 | 0.0 | 0.0 |
+| lora_test | test | 100 | 0.98 | 0.19 | 0.09 | 0.05 | 0.05 |
+| lora_val | val | 34 | 1.0 | 1.0 | 0.765 | 0.765 | 0.765 |
 | check_echo_test (scorer check) | test | 274 | 1.0 | 1.0 | 1.0 | 0.0 | 0.0 |
 | check_gold_test (scorer check) | test | 274 | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 |
