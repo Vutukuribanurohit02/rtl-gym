@@ -57,7 +57,9 @@ def main():
         out.append(f"| {cat} | {dname} | {len(ts)} | {tiers} | {cls} | {'-' if vis is None else f'{vis}/{len(ts)}'} |")
     out.append(f"| **total** | | **{total}** | | | |")
 
-    sts = sorted(RES.glob("scorer_selftest*.csv"))
+    sts = sorted(RES.glob("scorer_selftest_*.csv"))     # one file per design (SELFTEST_PREFIX)
+    if not sts:                                          # older single-file layout
+        sts = sorted(RES.glob("scorer_selftest.csv"))
     if sts:
         rows = [r for f in sts for r in csv.DictReader(open(f))]
         out += ["", "## Scorer self-test", "", "| Case | Checks | Correct |", "|---|---|---|"]

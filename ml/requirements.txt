@@ -1,6 +1,9 @@
 # GPU side of M4 (Kaggle / Colab / HPC). Scoring runs locally in the rtlgym Docker image.
+# Exact versions of each run are recorded in train_meta.json ("versions").
 torch>=2.1
 transformers>=4.44
 peft>=0.12
 accelerate>=0.33
 bitsandbytes>=0.43
+# Recent peft refuses to load adapters when an old torchao (<0.16) is installed
+# (Kaggle preinstalls 0.10). Either upgrade it or remove it: pip uninstall -y torchao

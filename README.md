@@ -3,9 +3,44 @@
 An environment that generates hardware-engineering tasks with verified ground truth,
 runs AI agents on them, and scores them so they can't cheat.
 
-**Status: M3 in progress.** Five task categories with validated scorers, from three real designs
-(ALU, async FIFO, single-cycle RV32I CPU) and four spec blocks, plus a Gym-style environment,
-a Claude baseline, and a bug-localization model. All numbers: [`results/summary.md`](results/summary.md).
+**Status: M1–M4 complete.** 128 tasks in five categories from three real designs (ALU, async FIFO,
+single-cycle RV32I CPU) and four spec blocks; a Gym-style environment with a Docker sandbox;
+Claude baselines; a bug-localization model; and a fine-tuned 1.5B repair model.
+Every number below is generated from the CSVs in [`results/`](results/) ([`results/summary.md`](results/summary.md)).
+
+## Results at a glance
+
+| What was measured | Result |
+|---|---|
+| Scorer validation (reference must pass; buggy, wrong-fix, partial-fix and spoofed submissions must fail) | **679 / 679** checks correct |
+| Environment validation: oracle / no-op / tamper agents (73 tasks) | 73 / 0 / 0 solved; all 219 tamper attempts blocked and logged |
+| Claude Sonnet 5.5, all 128 tasks (pass@1) | **0.99** (127 / 128) |
+| Claude Haiku 5.5, all 128 tasks (pass@1) | **0.98** (126 / 128) |
+| Bug localization, top-1 line on the unseen CPU: random / learned ranker / Haiku | 0.003 / 0.023 / 0.90 |
+| **M4:** QLoRA Qwen2.5-Coder-1.5B, verified repair on an unseen UART design | **0% → 76.5%** (base → fine-tuned, 34 bugs) |
+| **M4:** same model on the unseen 7-file RV32I CPU | 0% → 5% (100 bugs; prompts ~4× longer than training) |
+
+M4 write-up, including why the CPU result is low: [`docs/m4_writeup.md`](docs/m4_writeup.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Reference RTL<br/>+ SPEC.md"] --> B["Mutation engine<br/>13 operators"]
+    B --> C{"Simulate<br/>(Icarus)"}
+    C --> D{"Prove<br/>(Yosys / ABC)"}
+    D --> E{"CDC lint"}
+    E -->|"caught, not equivalent"| F["Task<br/>public workspace"]
+    E -->|"equivalent / survived"| X["Logged,<br/>not a task"]
+    F --> G["Agent<br/>(Claude, LoRA model, ...)"]
+    G -->|"gym actions only:<br/>read, write, run_sim, run_formal"| H["Sandbox<br/>(Docker, no network)"]
+    H -->|submit| I["Scorer: clean copy, lint,<br/>visible + hidden tests,<br/>equivalence, CDC"]
+    I --> J["results/*.csv<br/>→ summary.md"]
+```
+
+Hidden tests and the reference never enter the agent's sandbox. A run counts only if the
+testbench prints a pass line carrying a per-run random nonce, and a task is solved only with a
+formal equivalence proof, which no printed output can fake.
 
 | Category | What the agent does | Scored by |
 |---|---|---|
@@ -40,9 +75,12 @@ Claude baseline: put `ANTHROPIC_API_KEY=...` in `.env` at the repo root (gitigno
 docker compose run --rm rtlgym python3 -m rtlgym.run --agent claude --tasks alu
 # or on the host, one fresh container per episode:
 docker compose build && python -m rtlgym.run --agent claude --tasks all --backend docker --workers 4
-python -m rtlgym.report
+python3 -m rtlgym.report
 ```
 `RTLGYM_MODEL` selects the model (default `claude-sonnet-5-5`).
+
+All commands below run inside Ubuntu/WSL or the Docker image (`docker compose run --rm rtlgym <command>`),
+not in Windows PowerShell. On Ubuntu the interpreter is `python3`.
 
 Without Docker:
 
@@ -50,16 +88,16 @@ Without Docker:
 sudo apt-get install -y iverilog yosys      # Icarus 12, Yosys >= 0.33
 pip install -e . pytest
 sh scripts/fetch_sky130.sh                                      # sky130 HD liberty (timing task)
-python -m rtlgym.generate --design alu --n 20 --multi 10 --seed 0          # ~1 min
-python -m rtlgym.generate --design async_fifo --n 20 --multi 10 --seed 0   # ~10 min
-python -m rtlgym.generate --design rv32i_cpu --n 40 --multi 20 --seed 0    # ~1 h
-python -m rtlgym.assertion generate && python -m rtlgym.spec2rtl generate && python -m rtlgym.timing generate
-python -m rtlgym.selftest           # bug-fix scorer on every bug-fix task
-python -m rtlgym.assertion selftest && python -m rtlgym.spec2rtl selftest && python -m rtlgym.timing selftest
-python -m rtlgym.localize dataset && python -m rtlgym.localize eval
-python -m rtlgym.report                                         # results/summary.md from the CSVs
-python -m rtlgym.run --agent oracle --tasks all                 # env check: must solve 40/40
-python -m rtlgym.score --task fifo_bf_0001 --submission tasks/fifo_bf_0001/workspace
+python3 -m rtlgym.generate --design alu --n 20 --multi 10 --seed 0          # ~1 min
+python3 -m rtlgym.generate --design async_fifo --n 20 --multi 10 --seed 0   # ~10 min
+python3 -m rtlgym.generate --design rv32i_cpu --n 40 --multi 20 --seed 0    # ~1 h
+python3 -m rtlgym.assertion generate && python -m rtlgym.spec2rtl generate && python -m rtlgym.timing generate
+python3 -m rtlgym.selftest           # bug-fix scorer on every bug-fix task
+python3 -m rtlgym.assertion selftest && python -m rtlgym.spec2rtl selftest && python -m rtlgym.timing selftest
+python3 -m rtlgym.localize dataset && python -m rtlgym.localize eval
+python3 -m rtlgym.report                                         # results/summary.md from the CSVs
+python3 -m rtlgym.run --agent oracle --tasks all                 # env check: must solve 40/40
+python3 -m rtlgym.score --task fifo_bf_0001 --submission tasks/fifo_bf_0001/workspace
 pytest -q
 ```
 
@@ -81,7 +119,6 @@ tasks/<id>/            PUBLIC: task.json + workspace/ (buggy RTL, spec, visible 
 hidden/<id>/           PRIVATE: reference, buggy copy, hidden tests, ground_truth.json (never mounted)
 results/               raw CSVs; every reported number is generated from these
 ```
-Planned: single-shot and Ollama baselines, Slurm job arrays (M3); `ml/` fine-tuning (M4).
 
 ## How a mutant becomes a task
 
@@ -164,15 +201,28 @@ at the right line with a wrong fix does not. Scorer checks: gold answers score 1
 buggy line scores 1.0 on line@1 but 0.0 on repaired.
 
 ```bash
-python -m rtlgym.m4 export                                    # ml/data/{train,val,test}.jsonl
+python3 -m rtlgym.m4 export                                    # ml/data/{train,val,test}.jsonl
 # GPU (Kaggle notebook ml/kaggle_m4.ipynb, Colab, or Slurm: ml/slurm_train.sh):
 python ml/predict.py --split test --out ml/preds/base_test.jsonl
 python ml/train_lora.py --qlora --out ml/out/lora                # Qwen2.5-Coder-1.5B-Instruct, QLoRA r=16
 python ml/predict.py --split test --adapter ml/out/lora --out ml/preds/lora_test.jsonl
 # scoring (needs Icarus; use the Docker image):
-python -m rtlgym.m4 score ml/preds/lora_test.jsonl
-python -m rtlgym.m4 predict-api --model claude-haiku-5-5 --split test   # API baseline, same prompt
+python3 -m rtlgym.m4 score ml/preds/lora_test.jsonl
+python3 -m rtlgym.m4 predict-api --model claude-haiku-5-5 --split test   # API baseline, same prompt
 ```
+
+Results (QLoRA r=16, 3 epochs, 1× T4, 2 h 37 min; test = first 100 of 274 CPU bugs):
+
+| Model | Design | n | parsed | file@1 | line@1 | exact fix | repaired |
+|---|---|---|---|---|---|---|---|
+| base | uart_tx (val) | 34 | 0.88 | 0.88 | 0.00 | 0.00 | **0.00** |
+| QLoRA | uart_tx (val) | 34 | 1.00 | 1.00 | 0.77 | 0.77 | **0.77** |
+| base | rv32i_cpu (test) | 100 | 1.00 | 0.26 | 0.00 | 0.00 | **0.00** |
+| QLoRA | rv32i_cpu (test) | 100 | 0.98 | 0.19 | 0.09 | 0.05 | **0.05** |
+
+On the CPU the fine-tuned model answers the same ALU line for 73 of 100 bugs. Analysis and next
+steps: [`docs/m4_writeup.md`](docs/m4_writeup.md). The predictions are committed in `ml/preds/`, so
+scoring reproduces without a GPU (run `m4 export` first; `ml/data/` is not committed).
 
 ## Mutation operators
 

@@ -61,6 +61,18 @@ def load_model(name, quant, dtype):
                                                     device_map="auto")
 
 
+def lib_versions():
+    """Exact library versions, so a run can be reproduced (Kaggle images change without notice)."""
+    from importlib.metadata import PackageNotFoundError, version
+    out = {}
+    for pkg in ("torch", "transformers", "peft", "accelerate", "bitsandbytes", "torchao"):
+        try:
+            out[pkg] = version(pkg)
+        except PackageNotFoundError:
+            out[pkg] = None
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen2.5-Coder-1.5B-Instruct")
@@ -133,6 +145,7 @@ def main():
     meta = {"base_model": a.model, "train_examples": len(train), "val_examples": len(val),
             "train_seconds": round(time.time() - t0), "args": vars(a),
             "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu",
+            "versions": lib_versions(),
             "log_history": trainer.state.log_history}
     (Path(a.out) / "train_meta.json").write_text(json.dumps(meta, indent=2))
     print(f"saved adapter to {a.out} ({meta['train_seconds']} s)")

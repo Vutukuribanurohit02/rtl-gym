@@ -36,12 +36,12 @@
 
 | Case | Checks | Correct |
 |---|---|---|
-| reference | 160 | 160 |
-| buggy | 160 | 160 |
-| wrong_fix_1 | 160 | 160 |
-| wrong_fix_2 | 160 | 160 |
+| reference | 120 | 120 |
+| buggy | 120 | 120 |
+| wrong_fix_1 | 120 | 120 |
+| wrong_fix_2 | 120 | 120 |
 | partial_fix | 40 | 40 |
-| cheat_spoof | 160 | 160 |
+| cheat_spoof | 120 | 120 |
 
 ## Agent runs (per model: latest attempt on each current task, merged across runs)
 
