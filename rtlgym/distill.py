@@ -3,7 +3,7 @@
     python3 -m rtlgym.distill sample --model claude-haiku-5-5 --split train_pruned --k 4   # needs ANTHROPIC_API_KEY
     python3 -m rtlgym.distill filter --model claude-haiku-5-5 --split train_pruned          # -> ml/data/train_distill.jsonl
 
-`sample` asks the teacher for k independent answers per training prompt (temperature 1) and
+`sample` asks the teacher for k independent answers per training prompt (default sampling) and
 stores them raw in ml/distill/ (resumable; re-run to continue). `filter` applies every answer to
 the buggy design and runs the hidden tests; only answers that repair the bug survive. Each
 surviving, distinct fix becomes a training example whose target is the teacher's answer, so the
@@ -30,7 +30,7 @@ def _path(model, split):
     return DIST / f"{split}_{model.replace(':', '_')}.jsonl"
 
 
-def sample(model, split, k, limit=None, temperature=1.0):
+def sample(model, split, k, limit=None):
     if not split.startswith("train"):
         raise SystemExit("distillation only uses training prompts (val/test stay held out)")
     import anthropic
@@ -47,7 +47,7 @@ def sample(model, split, k, limit=None, temperature=1.0):
                 continue
             answers = []
             for _ in range(k):
-                msg = client.messages.create(model=model, max_tokens=400, temperature=temperature, system=SYSTEM,
+                msg = client.messages.create(model=model, max_tokens=400, system=SYSTEM,   # default sampling: answers vary
                                              messages=[{"role": "user", "content": ex["messages"][1]["content"]}])
                 tin += msg.usage.input_tokens
                 tout += msg.usage.output_tokens
@@ -60,7 +60,10 @@ def sample(model, split, k, limit=None, temperature=1.0):
 
 def filter_(model, split, out_name="train_distill"):
     exs = {json.loads(l)["id"]: json.loads(l) for l in open(ML / "data" / f"{split}.jsonl")}
-    rows = [json.loads(l) for l in open(_path(model, split))]
+    src = _path(model, split)
+    rows = [json.loads(l) for l in open(src)] if src.exists() else []
+    if not rows:
+        raise SystemExit(f"no teacher samples in {src.relative_to(ROOT)}: run `distill sample` first")
     rep = Repairer()
     kept, stats = [], defaultdict(lambda: {"prompts": 0, "samples": 0, "parsed": 0, "repaired": 0,
                                            "prompts_solved": 0, "distinct_kept": 0, "differs_from_gold": 0})

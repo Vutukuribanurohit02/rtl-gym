@@ -1,0 +1,11 @@
+design,prompts,samples,parsed,repaired,prompts_solved,distinct_kept,differs_from_gold
+alu,39,156,115,113,33,33,0
+async_fifo,36,144,55,55,19,19,0
+baud_gen,14,56,27,27,9,9,1
+crc8,13,52,50,50,13,14,1
+rr_arbiter,11,44,34,34,10,10,0
+sync_fifo,22,88,80,80,22,22,0
+uart_apb,54,216,81,81,31,32,5
+uart_rx,66,264,61,61,20,21,1
+updown_counter,14,56,50,49,14,15,2
+total,269,1076,553,550,171,175,10
