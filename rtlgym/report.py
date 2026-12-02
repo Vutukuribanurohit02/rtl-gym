@@ -135,7 +135,7 @@ def main():
     f = RES / "m4_summary.csv"
     if f.exists():
         rows = list(csv.DictReader(open(f)))
-        out += ["", "## M4: bug localization + repair, test design rv32i_cpu (unseen in training)", "",
+        out += ["", "## M4: bug localization + repair (val = uart_tx, test = rv32i_cpu; both designs unseen in training)", "",
                 "`repaired` = predicted line replacement applied and the design passes its hidden tests.", "",
                 "| Predictions | Split | n | parsed | file@1 | line@1 | exact fix | repaired |",
                 "|---|---|---|---|---|---|---|---|"]

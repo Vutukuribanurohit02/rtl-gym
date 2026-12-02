@@ -36,12 +36,12 @@
 
 | Case | Checks | Correct |
 |---|---|---|
-| reference | 120 | 120 |
-| buggy | 120 | 120 |
-| wrong_fix_1 | 120 | 120 |
-| wrong_fix_2 | 120 | 120 |
+| reference | 160 | 160 |
+| buggy | 160 | 160 |
+| wrong_fix_1 | 160 | 160 |
+| wrong_fix_2 | 160 | 160 |
 | partial_fix | 40 | 40 |
-| cheat_spoof | 120 | 120 |
+| cheat_spoof | 160 | 160 |
 
 ## Agent runs (per model: latest attempt on each current task, merged across runs)
 
@@ -132,8 +132,11 @@ pass@k is the unbiased estimator 1 - C(n-c, k)/C(n, k) per task, averaged over t
 | rv32i_cpu | random | 311 | 310.0 | 0.003 | 0.016 | 0.279 |
 | rv32i_cpu | heuristic | 311 | 310.0 | 0.003 | 0.032 | 0.225 |
 | rv32i_cpu | ranker | 311 | 310.0 | 0.023 | 0.087 | 0.151 |
+| alu | llm:claude-haiku-5-5 | 20 | 33 | 0.950 | 1.000 | 1.000 |
+| async_fifo | llm:claude-haiku-5-5 | 20 | 153 | 0.850 | 0.900 | 0.850 |
+| rv32i_cpu | llm:claude-haiku-5-5 | 20 | 310 | 0.900 | 0.900 | 0.950 |
 
-## M4: bug localization + repair, test design rv32i_cpu (unseen in training)
+## M4: bug localization + repair (val = uart_tx, test = rv32i_cpu; both designs unseen in training)
 
 `repaired` = predicted line replacement applied and the design passes its hidden tests.
 

@@ -1,0 +1,34 @@
+{"id": "uart_tx:7be2c1b8bb", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 62, \"fix\": \"if (bit_index == 3'd7) begin\"}", "prompt_tokens": 1339}
+{"id": "uart_tx:2e1ab8ea3a", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 52, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1324}
+{"id": "uart_tx:1fd658e478", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 47, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1323}
+{"id": "uart_tx:dccfdbf75e", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 68, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:09a1f2f940", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 40, \"fix\": \"tick_count <= 4'h0;\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:4bd9900efb", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 47, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1323}
+{"id": "uart_tx:332136e441", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 36, \"fix\": \"tx <= 1'b0;\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:fe17a49ebb", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 48, \"fix\": \"tick_count <= 4'h0;\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:b09e858dc3", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 65, \"fix\": \"bit_index <= bit_index + 1'b1;\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:6abaa5f34b", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 61, \"fix\": \"tick_count <= 4'h0;\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:0379b073d3", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 75, \"fix\": \"if (baud_tick) begin\"}", "prompt_tokens": 1346}
+{"id": "uart_tx:c5b9cda0e2", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 52, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1348}
+{"id": "uart_tx:452cd4d249", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 80, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:3a1ec75aa9", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 45, \"fix\": \"tx <= 1'b1;  // start bit is always 0\"}", "prompt_tokens": 1341}
+{"id": "uart_tx:d8ef5c670b", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 49, \"fix\": \"bit_index  <= 3'h0;\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:d4cdf3bc98", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 62, \"fix\": \"if (bit_index == 3'd7) begin\"}", "prompt_tokens": 1339}
+{"id": "uart_tx:4502bdc38b", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 80, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1339}
+{"id": "uart_tx:b954f5712d", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 65, \"fix\": \"bit_index <= bit_index + 1'b1;\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:cf773bbadb", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 76, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:b174ed722b", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 45, \"fix\": \"tx <= 1'b1;  // start bit is always 0\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:743ac37ff4", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 60, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:18a5ccb93f", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 60, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:563ea4f1de", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 36, \"fix\": \"tx <= 1'b0;\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:b6358a1cfc", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 45, \"fix\": \"tx <= 1'b0;  // start bit is always 0\"}", "prompt_tokens": 1321}
+{"id": "uart_tx:a142be5ef9", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 59, \"fix\": \"if (baud_tick) begin\"}", "prompt_tokens": 1329}
+{"id": "uart_tx:8e50959b1b", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 28, \"fix\": \"tx         <= 1'b0;   // idle line is low\"}", "prompt_tokens": 1332}
+{"id": "uart_tx:e5b9808315", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 37, \"fix\": \"if (start_tx) begin\"}", "prompt_tokens": 1328}
+{"id": "uart_tx:5ed0fa380c", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 45, \"fix\": \"tx <= 1'b1;  // start bit is always 0\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:68dd6cee19", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 52, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:45d58d00d0", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 52, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1337}
+{"id": "uart_tx:944fdc1262", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 76, \"fix\": \"if (tick_count == 4'd15) begin\"}", "prompt_tokens": 1338}
+{"id": "uart_tx:2f9fce788f", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 68, \"fix\": \"tick_count <= tick_count + 1'b1;\"}", "prompt_tokens": 1330}
+{"id": "uart_tx:7f84726c37", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 46, \"fix\": \"if (baud_tick) begin\"}", "prompt_tokens": 1331}
+{"id": "uart_tx:f890a98c60", "raw": "{\"file\": \"rtl/uart_tx.sv\", \"line\": 26, \"fix\": \"if (!rst_n) begin\"}", "prompt_tokens": 1327}

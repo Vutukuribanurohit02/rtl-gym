@@ -1,0 +1,100 @@
+{"id": "rv32i_cpu:4025ae6e12", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 35, \"fix\": \"ALU_SUB:  result = a - b;\"}", "prompt_tokens": 9812}
+{"id": "rv32i_cpu:3570718a8a", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9735}
+{"id": "rv32i_cpu:a643ad2814", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b1001, ALU_SRA  = 4'b1000;\"}", "prompt_tokens": 9704}
+{"id": "rv32i_cpu:49c5856ce0", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9722}
+{"id": "rv32i_cpu:ba4b8799b7", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9708}
+{"id": "rv32i_cpu:a2c473a0eb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9813}
+{"id": "rv32i_cpu:120402533c", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9641}
+{"id": "rv32i_cpu:c3fb132a37", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9797}
+{"id": "rv32i_cpu:5501fe6e66", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9611}
+{"id": "rv32i_cpu:624aed876d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9755}
+{"id": "rv32i_cpu:0b210d9f08", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 21, \"fix\": \"ALU_SLT  = 4'b0100, ALU_SLTU = 4'b0111, ALU_SLL  = 4'b0110,\"}", "prompt_tokens": 9669}
+{"id": "rv32i_cpu:c749113203", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 129, \"fix\": \"331: branch_taken = (alu_result == 32'b0);   // BEQ (sub==0)\"}", "prompt_tokens": 9739}
+{"id": "rv32i_cpu:690d9e578f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9773}
+{"id": "rv32i_cpu:cfe644dd47", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9755}
+{"id": "rv32i_cpu:bd84accb4e", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9762}
+{"id": "rv32i_cpu:7377647826", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9638}
+{"id": "rv32i_cpu:34a676da3d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9704}
+{"id": "rv32i_cpu:6aaefcbe9c", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9638}
+{"id": "rv32i_cpu:4a79425043", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 205, \"fix\": \"3'b100:  load_ext = {24'b0, ld_b};\"}", "prompt_tokens": 9742}
+{"id": "rv32i_cpu:f520ed88f5", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9675}
+{"id": "rv32i_cpu:ef17e6c647", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9743}
+{"id": "rv32i_cpu:389937c933", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9612}
+{"id": "rv32i_cpu:b1f0d22223", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 189, \"fix\": \"default: alu_op = ALU_ADD;\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:7a933e97cf", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9809}
+{"id": "rv32i_cpu:c18cf65d5e", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 44, \"fix\": \"ALU_SLL  = 4'b0000,\"}", "prompt_tokens": 9756}
+{"id": "rv32i_cpu:4689da3566", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9644}
+{"id": "rv32i_cpu:6eab7b732e", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9800}
+{"id": "rv32i_cpu:ff991dbbc9", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9611}
+{"id": "rv32i_cpu:0f183be121", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9729}
+{"id": "rv32i_cpu:ef6727e200", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9813}
+{"id": "rv32i_cpu:9d83492945", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9619}
+{"id": "rv32i_cpu:93a2ba8a8f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9765}
+{"id": "rv32i_cpu:1d430682ab", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9813}
+{"id": "rv32i_cpu:530ffaef39", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9812}
+{"id": "rv32i_cpu:ce6ac61f74", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9675}
+{"id": "rv32i_cpu:cec863d222", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9777}
+{"id": "rv32i_cpu:32c88fb156", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 35, \"fix\": \"ALU_SUB:  result = a - b;\"}", "prompt_tokens": 9762}
+{"id": "rv32i_cpu:9e9f37b0a0", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9670}
+{"id": "rv32i_cpu:5cb9552af8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9733}
+{"id": "rv32i_cpu:02aa6e9ebc", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9605}
+{"id": "rv32i_cpu:7bdd3c08bd", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 179, \"fix\": \"data_wdata = {24'b0, rs2_data[7:0]} << (8*byte_off);\"}", "prompt_tokens": 9730}
+{"id": "rv32i_cpu:c0eb0b564f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 26, \"fix\": \"ALU_SRA  = 4'b1001;  // shift right arithmetic (sign-extend)\"}", "prompt_tokens": 9777}
+{"id": "rv32i_cpu:ba12f13141", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9801}
+{"id": "rv32i_cpu:97de6a64a0", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 37, \"fix\": \"imm = {{20{instr[31]}}, instr[31:20]}\";}", "prompt_tokens": 9726}
+{"id": "rv32i_cpu:f6f2060877", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9642}
+{"id": "rv32i_cpu:dcfcfecdec", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 23, \"fix\": \"ALU_SLTU = 4'b0111,  // set less than, unsigned\"}", "prompt_tokens": 9677}
+{"id": "rv32i_cpu:07a9875f42", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:54459c9c5f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9813}
+{"id": "rv32i_cpu:57ae15564b", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 18, \"fix\": \"ALU_SUB  = 4'b0001,\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:3de69bcdbb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 26, \"fix\": \"ALU_SRA  = 4'b1000, ALU_SRA  = 4'b1000;\"}", "prompt_tokens": 9704}
+{"id": "rv32i_cpu:3a41214ea2", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9740}
+{"id": "rv32i_cpu:f6f527d927", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9708}
+{"id": "rv32i_cpu:6a43a85bc8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9740}
+{"id": "rv32i_cpu:89bdd847fa", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 24, \"fix\": \"OP_LOAD   = 7'b0000011,\"}", "prompt_tokens": 9766}
+{"id": "rv32i_cpu:5b5903cab8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9792}
+{"id": "rv32i_cpu:f24a4ac955", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 36, \"fix\": \"ALU_SRL  = 4'b0110, ALU_SRA  = 4'b1000;\"}", "prompt_tokens": 9644}
+{"id": "rv32i_cpu:81b48ed305", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9818}
+{"id": "rv32i_cpu:6130e93903", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9670}
+{"id": "rv32i_cpu:c12b9ac798", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9612}
+{"id": "rv32i_cpu:7fb2012e16", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9794}
+{"id": "rv32i_cpu:b2365c6d85", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9756}
+{"id": "rv32i_cpu:6b8343dd7d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9619}
+{"id": "rv32i_cpu:a3537060da", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 206, \"fix\": \"3'b100:  load_ext = {16'b0, ld_h};            // LHU\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:d266cef3ad", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 206, \"fix\": \"3'b101:  load_ext = {16'b0, ld_h};            // LHU\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:1882729264", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9708}
+{"id": "rv32i_cpu:576897924b", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9708}
+{"id": "rv32i_cpu:b5bd155584", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9768}
+{"id": "rv32i_cpu:937daafb7b", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 18, \"fix\": \"ALU_AND  = 4'b0010,\"}", "prompt_tokens": 9704}
+{"id": "rv32i_cpu:427cb42257", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9613}
+{"id": "rv32i_cpu:dff0494c38", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 214, \"fix\": \"if (is_lui)         rd_data = imm;\"}", "prompt_tokens": 9755}
+{"id": "rv32i_cpu:ad50823cc1", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9659}
+{"id": "rv32i_cpu:db5c86491d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9619}
+{"id": "rv32i_cpu:67f68f52d5", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9619}
+{"id": "rv32i_cpu:a970eda202", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9799}
+{"id": "rv32i_cpu:c2605b1796", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9773}
+{"id": "rv32i_cpu:02a5754557", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 38, \"fix\": \"ALU_XOR:  result = a ^ b;\"}", "prompt_tokens": 9603}
+{"id": "rv32i_cpu:d39d9c3e84", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9748}
+{"id": "rv32i_cpu:5f4722fdb8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9740}
+{"id": "rv32i_cpu:359bda00de", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001,\"}", "prompt_tokens": 9812}
+{"id": "rv32i_cpu:2ac9a08e55", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9765}
+{"id": "rv32i_cpu:57589216b8", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9659}
+{"id": "rv32i_cpu:4cae0bcf96", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9766}
+{"id": "rv32i_cpu:b8ed7b1c2a", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9658}
+{"id": "rv32i_cpu:3362ae5d0c", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9638}
+{"id": "rv32i_cpu:42f924ce8f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9794}
+{"id": "rv32i_cpu:2e23326f0d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 24, \"fix\": \"ALU_SLL  = 4'b0110, ALU_SRL  = 4'b1001, ALU_SRA  = 4'b1000;\"}", "prompt_tokens": 9826}
+{"id": "rv32i_cpu:bd118e4e39", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9800}
+{"id": "rv32i_cpu:974b5f8400", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:50c877de29", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9815}
+{"id": "rv32i_cpu:5590c67ff1", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9768}
+{"id": "rv32i_cpu:48a338e309", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9765}
+{"id": "rv32i_cpu:3662bd4beb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9774}
+{"id": "rv32i_cpu:8a796e3263", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9802}
+{"id": "rv32i_cpu:f45aa0d1eb", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9708}
+{"id": "rv32i_cpu:96682ae90d", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9644}
+{"id": "rv32i_cpu:5e80bfee3f", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 34, \"fix\": \"ALU_ADD  = 4'b0000, ALU_SUB  = 4'b0001, ALU_AND  = 4'b0010, ALU_OR   = 4'b0011,\"}", "prompt_tokens": 9610}
+{"id": "rv32i_cpu:9deb390224", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 23, \"fix\": \"ALU_SLTU  = 4'b0111,  // set less than, unsigned\"}", "prompt_tokens": 9638}
+{"id": "rv32i_cpu:8f0ea65008", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 39, \"fix\": \"ALU_XOR  = 4'b0101, ALU_SLTU = 4'b0110, ALU_SLL  = 4'b0111,\"}", "prompt_tokens": 9683}
+{"id": "rv32i_cpu:defa5fe6ee", "raw": "{\"file\": \"rtl/rv32i_alu.sv\", \"line\": 26, \"fix\": \"ALU_SRA  = 4'b1000, ALU_SRA  = 4'b1001;  // shift right arithmetic (sign-extend)\"}", "prompt_tokens": 9606}
+{"id": "rv32i_cpu:26cceb23dd", "raw": "{\"file\": \"rtl/rv32i_cpu.sv\", \"line\": 129, \"fix\": \"32'b0000 << byte_off\";}", "prompt_tokens": 9730}
